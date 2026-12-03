@@ -1,0 +1,1270 @@
+{
+  "applause_studio": {
+    "id": "applause_studio",
+    "path": "pool/raw/applause/applause_studio.mp3",
+    "bytes": 187296,
+    "sha256": "ce48b403012f1b42ed3a3bf635d6831d75e210f46d583f1f214ff806a2bf888a",
+    "url": "https://cdn.freesound.org/previews/777/777707_5287430-hq.mp3"
+  },
+  "astronomy_wheeler": {
+    "id": "astronomy_wheeler",
+    "path": "pool/raw/narration_reading/astronomy_wheeler.mp3",
+    "bytes": 23168402,
+    "sha256": "9dcd6a3127b96e84394b73bf086e143788d5451d23fb30df693ca667ed5ab5e4",
+    "url": "https://archive.org/download/the_science_history_of_the_universe_vol_1_1510_librivox/histofuniversevol1_01_wheeler_128kb.mp3"
+  },
+  "birds_sutton": {
+    "id": "birds_sutton",
+    "path": "pool/raw/narration_reading/birds_sutton.mp3",
+    "bytes": 15611282,
+    "sha256": "efa3ce4212c8a60f569678d3c5d0827fe116f3b1a3860c36837760eaf27ba4f1",
+    "url": "https://archive.org/download/introbirdsofpa_2311_librivox/birdsofpennsylvania_02_sutton_128kb.mp3"
+  },
+  "cosmos_stems": {
+    "id": "cosmos_stems",
+    "path": "pool/raw/film_stem_pack/cosmos_stems.zip",
+    "bytes": 1511650043,
+    "sha256": "ed147779568516e7f1ad91aca7deea77daf47781260fb55cfefb2a672f481837",
+    "url": "https://studio.blender.org/download-source/files/3e/3e3dd93f9ccb9fa7aa85523e6036e0bd93831703/3e3dd93f9ccb9fa7aa85523e6036e0bd93831703.zip?download=1"
+  },
+  "cullah_i_got_one_thing": {
+    "id": "cullah_i_got_one_thing",
+    "path": "pool/raw/vocal_music/cullah_i_got_one_thing.mp3",
+    "bytes": 4890922,
+    "sha256": "a89e797052a6b32ef0adee527ab4c375c546b51d9ff80b493f177d6b6e2ad477",
+    "url": "https://archive.org/download/pandacd-20-all-the-cullahs-of-the-rainbow/02%20-%20I%20Got%20One%20Thing.mp3"
+  },
+  "cullah_mc_cullah_s_dream": {
+    "id": "cullah_mc_cullah_s_dream",
+    "path": "pool/raw/vocal_music/cullah_mc_cullah_s_dream.mp3",
+    "bytes": 4271714,
+    "sha256": "26cfc6963674e1f72c636e9ab39de5a5c1321f82fe1731ee276786dfe59a0254",
+    "url": "https://archive.org/download/pandacd-20-all-the-cullahs-of-the-rainbow/04%20-MC%20Cullahs%20Dream.mp3"
+  },
+  "cullah_possibilities": {
+    "id": "cullah_possibilities",
+    "path": "pool/raw/vocal_music/cullah_possibilities.mp3",
+    "bytes": 4555303,
+    "sha256": "0e4c0a3722e7fd5e73bf88590d5c49765a54adba728952444e7f49dee8802612",
+    "url": "https://archive.org/download/pandacd-20-all-the-cullahs-of-the-rainbow/03%20-%20Possibilities.mp3"
+  },
+  "doc_aboutban1935": {
+    "id": "doc_aboutban1935",
+    "path": "pool/raw/archive_documentary/doc_aboutban1935.mp3",
+    "bytes": 5308416,
+    "sha256": "df4a5b9c8d8b9db6c5582e246909277f3a5e15156b624d0611a2c76290b088ed",
+    "url": "https://archive.org/download/AboutBan1935/AboutBan1935.mp3"
+  },
+  "doc_atom_and_biological_science": {
+    "id": "doc_atom_and_biological_science",
+    "path": "pool/raw/archive_documentary/doc_atom_and_biological_science.mp3",
+    "bytes": 5517824,
+    "sha256": "0026e1b3b5da1be63d44984fe83865fda5af7516d078806a4e863572f16fd7eb",
+    "url": "https://archive.org/download/atom_and_biological_science/atom_and_biological_science.mp3"
+  },
+  "doc_howawatc1949": {
+    "id": "doc_howawatc1949",
+    "path": "pool/raw/archive_documentary/doc_howawatc1949.mp3",
+    "bytes": 9263104,
+    "sha256": "2fe9543f79ef2287df9cae4895f747d53dae786f90d5d13a81145d30d54f8805",
+    "url": "https://archive.org/download/HowaWatc1949/HowaWatc1949.mp3"
+  },
+  "doc_howmotionpic": {
+    "id": "doc_howmotionpic",
+    "path": "pool/raw/archive_documentary/doc_howmotionpic.mp3",
+    "bytes": 5226496,
+    "sha256": "2f365af6afca8adb5709c410cf2ebc64f7877d299adb70b9bd7d2f40aaa1a0d7",
+    "url": "https://archive.org/download/HowMotionPic/HowMotionPic.mp3"
+  },
+  "doc_howtexti1948": {
+    "id": "doc_howtexti1948",
+    "path": "pool/raw/archive_documentary/doc_howtexti1948.mp3",
+    "bytes": 12073472,
+    "sha256": "34f1b433146fd1fc5793ca57678286940ba1a0190e947f08da306e71dcc07f64",
+    "url": "https://archive.org/download/HowTexti1948/HowTexti1948.mp3"
+  },
+  "doc_howtheea1940": {
+    "id": "doc_howtheea1940",
+    "path": "pool/raw/archive_documentary/doc_howtheea1940.mp3",
+    "bytes": 5587456,
+    "sha256": "fdf6ced282459dc1908445395cfba58f2c84058dd319f2105540ee3217006894",
+    "url": "https://archive.org/download/HowtheEa1940/HowtheEa1940.mp3"
+  },
+  "doc_howtheey1941": {
+    "id": "doc_howtheey1941",
+    "path": "pool/raw/archive_documentary/doc_howtheey1941.mp3",
+    "bytes": 5483520,
+    "sha256": "8d6a7fad51a36275fc7c7aea8b604674f463d64a2221ee201d98e05eb3494db8",
+    "url": "https://archive.org/download/HowtheEy1941/HowtheEy1941.mp3"
+  },
+  "doc_howyouse1936": {
+    "id": "doc_howyouse1936",
+    "path": "pool/raw/archive_documentary/doc_howyouse1936.mp3",
+    "bytes": 3822080,
+    "sha256": "bb6dee95b1ab9a26e91033d27c7285740aa60fb9d15c88c1d7ab18cd1b733078",
+    "url": "https://archive.org/download/HowYouSe1936/HowYouSe1936.mp3"
+  },
+  "doc_isforato1953": {
+    "id": "doc_isforato1953",
+    "path": "pool/raw/archive_documentary/doc_isforato1953.mp3",
+    "bytes": 7058432,
+    "sha256": "1ef77592382c00d80a7c0c5a6f37c79150b6a392a988b779b0cb14d41a7345ce",
+    "url": "https://archive.org/download/isforAto1953/isforAto1953.mp3"
+  },
+  "doc_principles_of_electricity": {
+    "id": "doc_principles_of_electricity",
+    "path": "pool/raw/archive_documentary/doc_principles_of_electricity.mp3",
+    "bytes": 9601536,
+    "sha256": "106d11df78adf25ae54fe9a6bfeb150c99148d44f947d5ea054b9244be01f0f7",
+    "url": "https://archive.org/download/principles_of_electricity/principles_of_electricity.mp3"
+  },
+  "eff_about_face_recognition": {
+    "id": "eff_about_face_recognition",
+    "path": "pool/raw/interview/eff_about_face_recognition.mp3",
+    "bytes": 35110463,
+    "sha256": "a8c75878bbff82adc7bea24b17004a9cdc56fe1db42641649bdde7a29c03a80a",
+    "url": "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/8d50564d-31d3-45bb-b0ab-4b9704d85c8a/audio/09b8cdc9-64ae-4864-883c-0e991cd896f7/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+  },
+  "eff_dr_seuss_warned_us": {
+    "id": "eff_dr_seuss_warned_us",
+    "path": "pool/raw/interview/eff_dr_seuss_warned_us.mp3",
+    "bytes": 28457416,
+    "sha256": "bed8ba30e83803f60dcb29b135ab25367dda01eaccd63aa3fb42ae913c8dbc1f",
+    "url": "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/4264fe11-5fac-4bed-aa20-22a63ea5e721/audio/c015e60a-8f07-4601-be44-4341c11e2853/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+  },
+  "eff_losing_until_we_win_realistic_revolution_in_science_fiction": {
+    "id": "eff_losing_until_we_win_realistic_revolution_in_science_fiction",
+    "path": "pool/raw/interview/eff_losing_until_we_win_realistic_revolution_in_science_fiction.mp3",
+    "bytes": 35917070,
+    "sha256": "5b20e935c639c521247df187b01b7f540f656f9160504ea62067aadac32a63f4",
+    "url": "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/6e0fd809-b0d9-44b7-8a1b-7134f54d9383/audio/2f9e616f-171a-4e5e-ac6b-9325d6190713/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+  },
+  "eff_making_the_invisible_visible": {
+    "id": "eff_making_the_invisible_visible",
+    "path": "pool/raw/interview/eff_making_the_invisible_visible.mp3",
+    "bytes": 17194173,
+    "sha256": "fd5b129a9a1d08bb8058d5ac869e97c666493f39e78040287737fcb4e8d4fce0",
+    "url": "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/04c961d3-fe06-4b98-bf70-067432bacfc3/audio/59d94099-b958-4b37-a7f4-fd1dd4fbcfc3/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+  },
+  "eff_people_with_disabilities_are_the_original_hackers": {
+    "id": "eff_people_with_disabilities_are_the_original_hackers",
+    "path": "pool/raw/interview/eff_people_with_disabilities_are_the_original_hackers.mp3",
+    "bytes": 32150563,
+    "sha256": "dcc141b5383b8fc335437e67edb64c3c0c29ad0d3038619fbb2550c30ae097e2",
+    "url": "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/3a41f44e-6468-48d9-a138-4a208b2f29b9/audio/22035a59-d93c-4d5d-9f31-a904981cffc1/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+  },
+  "eff_safer_sex_work_makes_a_safer_internet": {
+    "id": "eff_safer_sex_work_makes_a_safer_internet",
+    "path": "pool/raw/interview/eff_safer_sex_work_makes_a_safer_internet.mp3",
+    "bytes": 32575208,
+    "sha256": "0efd8674a96c3af5cb4783fdba20f745bd32dd2e5f76951be31de3d31f95e5e2",
+    "url": "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/3f3eb8fb-9e61-4334-a4ab-037e562d3022/audio/f06fbfdb-5418-4221-b258-1463dd3866be/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+  },
+  "eff_so_you_think_you_re_a_critical_thinker": {
+    "id": "eff_so_you_think_you_re_a_critical_thinker",
+    "path": "pool/raw/interview/eff_so_you_think_you_re_a_critical_thinker.mp3",
+    "bytes": 20614973,
+    "sha256": "d5963db5ef4265c2b41a19a05e87654b44aa6d1c68054e6a3fd2e18aa96d977c",
+    "url": "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/3376f266-0f25-49f2-9a35-9df6b5682331/audio/2042abff-4f27-4c56-84d0-4b0ee5819169/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+  },
+  "eff_the_right_to_imagine_your_own_future": {
+    "id": "eff_the_right_to_imagine_your_own_future",
+    "path": "pool/raw/interview/eff_the_right_to_imagine_your_own_future.mp3",
+    "bytes": 12242638,
+    "sha256": "05d7fc7c732c91c987e16fead57fc85740c8b55796e918c5cc95063468240d34",
+    "url": "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/61de2f6f-5a34-4190-b5c7-328a0f785d6f/audio/38ddf1e6-a2e5-41fa-828b-031363d4e7d4/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+  },
+  "eff_who_inserted_the_creepy": {
+    "id": "eff_who_inserted_the_creepy",
+    "path": "pool/raw/interview/eff_who_inserted_the_creepy.mp3",
+    "bytes": 33280538,
+    "sha256": "9fe26dcea6fbb669c10ccc7a66cf05b7ad927db2ff716ae1716444cd9e15e520",
+    "url": "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/1465fa17-86dd-4673-9aad-b14fe8f2f4f4/audio/2621878c-3d61-4447-9018-0b1aa4f241b0/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+  },
+  "elephants_dream": {
+    "id": "elephants_dream",
+    "path": "pool/raw/film_mix/elephants_dream.mp4",
+    "bytes": 67835590,
+    "sha256": "2821d3db4c53cf9028e7c798cf1c1074c7951ed4edbbfedecab0179ef92266f8",
+    "url": "https://archive.org/download/ElephantsDream/ed_1024.mp4"
+  },
+  "eso_fettu": {
+    "id": "eso_fettu",
+    "path": "pool/raw/documentary_stem_pack/eso_fettu.zip",
+    "bytes": 547216788,
+    "sha256": "4e16fbe9c62ab8463f2f9fb484df83b0bee4f3391f6be0484fe04d9f2c6e73dc",
+    "url": "https://www.eso.org/public/archives/videos/broadcastaudio/eso-fettu_split_stereo_en.zip",
+    "source_archive_bytes": 1471867550,
+    "selected_members": [
+      {
+        "member": "eso-fettu_split_stereo_en_Narrationv2.wav",
+        "bytes": 547216588,
+        "crc32": "95e5b851"
+      }
+    ]
+  },
+  "exp_cullah_a_place_i_know": {
+    "id": "exp_cullah_a_place_i_know",
+    "path": "pool/raw/vocal_music/exp_cullah_a_place_i_know.mp3",
+    "bytes": 6614334,
+    "sha256": "090345ce91b8d493f0cbe3d2fc5cb31e0c20b0e167d81b7b3549d491835cb50c",
+    "url": "https://archive.org/download/pandacd-563-cullahnary-school/06%20-%20A%20Place%20I%20Know.mp3"
+  },
+  "exp_cullah_break_the_sun": {
+    "id": "exp_cullah_break_the_sun",
+    "path": "pool/raw/vocal_music/exp_cullah_break_the_sun.mp3",
+    "bytes": 6772062,
+    "sha256": "a36b0bd372b48bf635f7e5028288ef95c31f32fb732655bb420f043ba420723a",
+    "url": "https://archive.org/download/pandacd-563-cullahnary-school/04%20-%20Break%20The%20Sun.mp3"
+  },
+  "exp_cullah_i_m_a_lonely_soul": {
+    "id": "exp_cullah_i_m_a_lonely_soul",
+    "path": "pool/raw/vocal_music/exp_cullah_i_m_a_lonely_soul.mp3",
+    "bytes": 9077836,
+    "sha256": "6939c662bdb0da37f76523b1653ed5536b0d5d104d0467a8628c4d4767c60758",
+    "url": "https://archive.org/download/pandacd-563-cullahnary-school/11%20-%20I%27m%20a%20Lonely%20Soul.mp3"
+  },
+  "exp_cullah_please_bring_me_shelter": {
+    "id": "exp_cullah_please_bring_me_shelter",
+    "path": "pool/raw/vocal_music/exp_cullah_please_bring_me_shelter.mp3",
+    "bytes": 1444167,
+    "sha256": "820b168ea5e9a4268485a62c47ed6b8ab7af3a42151201b7881eaafafd8850d2",
+    "url": "https://archive.org/download/pandacd-563-cullahnary-school/07%20-%20Please%20Bring%20Me%20Shelter.mp3"
+  },
+  "exp_cullah_soul_challenger": {
+    "id": "exp_cullah_soul_challenger",
+    "path": "pool/raw/vocal_music/exp_cullah_soul_challenger.mp3",
+    "bytes": 3896956,
+    "sha256": "85c2a7dcf926ccfdf74c91eed6037291fe7bf1a99e7d7ea216b6f8a9e57cb484",
+    "url": "https://archive.org/download/pandacd-563-cullahnary-school/03%20-%20Soul%20Challenger.mp3"
+  },
+  "exp_cullah_two_eyes": {
+    "id": "exp_cullah_two_eyes",
+    "path": "pool/raw/vocal_music/exp_cullah_two_eyes.mp3",
+    "bytes": 2773996,
+    "sha256": "1442a0447835db2aa762c55114cd0663f9db9d6f2c650f5e27d1090848039602",
+    "url": "https://archive.org/download/pandacd-563-cullahnary-school/09%20-%20Two%20Eyes.mp3"
+  },
+  "exp_cullah_wander_and_ramble": {
+    "id": "exp_cullah_wander_and_ramble",
+    "path": "pool/raw/vocal_music/exp_cullah_wander_and_ramble.mp3",
+    "bytes": 2970845,
+    "sha256": "cdefa896acaee8f98415a03a2732884bfa1d5a0139594afc257588e21360152a",
+    "url": "https://archive.org/download/pandacd-563-cullahnary-school/02%20-%20Wander%20and%20Ramble.mp3"
+  },
+  "exp_josh_woodward_another_drunken_verse": {
+    "id": "exp_josh_woodward_another_drunken_verse",
+    "path": "pool/raw/vocal_music/exp_josh_woodward_another_drunken_verse.mp3",
+    "bytes": 9644160,
+    "sha256": "855f137e444e3c22279d5573d246a6b1f26803e94c1032cf835191c331e792ac",
+    "url": "https://archive.org/download/josh-woodward-sandcastles/JoshWoodward-AnotherDrunkenVerse.mp3"
+  },
+  "exp_josh_woodward_as_i_am": {
+    "id": "exp_josh_woodward_as_i_am",
+    "path": "pool/raw/vocal_music/exp_josh_woodward_as_i_am.mp3",
+    "bytes": 8994759,
+    "sha256": "5dc9fe603c326c2dfe6b4fe1f1ea2ac183aac5b0afe5f7731610985d0ec123e3",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees/JoshWoodward-TheShadeFromOurTrees-06-AsIAm.mp3"
+  },
+  "exp_josh_woodward_as_i_am_novox": {
+    "id": "exp_josh_woodward_as_i_am_novox",
+    "path": "pool/raw/instrumental/exp_josh_woodward_as_i_am_novox.mp3",
+    "bytes": 8910976,
+    "sha256": "628926bc2c1f3c689503d658a4573e739ad58f409462ba4fc11abebda2d8acf1",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-AsIAm-NoVox.mp3"
+  },
+  "exp_josh_woodward_better_days": {
+    "id": "exp_josh_woodward_better_days",
+    "path": "pool/raw/vocal_music/exp_josh_woodward_better_days.mp3",
+    "bytes": 8503424,
+    "sha256": "6368c1c0f225685ace2ae90c905553e9d06e170fdab26c91a48482abff4a8422",
+    "url": "https://archive.org/download/josh-woodward-sandcastles/JoshWoodward-BetterDays.mp3"
+  },
+  "exp_josh_woodward_beyond_the_sky": {
+    "id": "exp_josh_woodward_beyond_the_sky",
+    "path": "pool/raw/vocal_music/exp_josh_woodward_beyond_the_sky.mp3",
+    "bytes": 9388699,
+    "sha256": "42b36c34bca61545a5c4abb95dea26a0db69454d2a4c741f80d5a324ef43bf5a",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees/JoshWoodward-TheShadeFromOurTrees-09-BeyondTheSky.mp3"
+  },
+  "exp_josh_woodward_beyond_the_sky_novox": {
+    "id": "exp_josh_woodward_beyond_the_sky_novox",
+    "path": "pool/raw/instrumental/exp_josh_woodward_beyond_the_sky_novox.mp3",
+    "bytes": 9304192,
+    "sha256": "329792278941631f012b8c0423fb59de58edefd85bf91ff2e50dd9fa1fccdb5e",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-BeyondTheSky-NoVox.mp3"
+  },
+  "exp_josh_woodward_built_to_last": {
+    "id": "exp_josh_woodward_built_to_last",
+    "path": "pool/raw/vocal_music/exp_josh_woodward_built_to_last.mp3",
+    "bytes": 8611968,
+    "sha256": "3b4e63307714ba8090a1cc48935b312cf8ec2cee6f362a17b0b1b35f83f5eef3",
+    "url": "https://archive.org/download/josh-woodward-sandcastles/JoshWoodward-BuiltToLast.mp3"
+  },
+  "exp_josh_woodward_bully_novox": {
+    "id": "exp_josh_woodward_bully_novox",
+    "path": "pool/raw/instrumental/exp_josh_woodward_bully_novox.mp3",
+    "bytes": 9789568,
+    "sha256": "efd9ad92da216bd7b8182ed0498ca73769bcd7f8ee1dad9b9e38609cb30295bd",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-Bully-NoVox.mp3"
+  },
+  "exp_josh_woodward_flickering_flame_novox": {
+    "id": "exp_josh_woodward_flickering_flame_novox",
+    "path": "pool/raw/instrumental/exp_josh_woodward_flickering_flame_novox.mp3",
+    "bytes": 12646528,
+    "sha256": "bf9988bb949d377f836dc2954685e2cc4f44d276b7f1f89ddaa8ca0fb622c520",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-FlickeringFlame-NoVox.mp3"
+  },
+  "exp_josh_woodward_half_life_novox": {
+    "id": "exp_josh_woodward_half_life_novox",
+    "path": "pool/raw/instrumental/exp_josh_woodward_half_life_novox.mp3",
+    "bytes": 10700928,
+    "sha256": "c4f8b0428d1687b83f28c3b8f35cc39e7d9fd1d0fa886abce1f7cc6327fffa3c",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-HalfLife-NoVox.mp3"
+  },
+  "exp_josh_woodward_here_lies": {
+    "id": "exp_josh_woodward_here_lies",
+    "path": "pool/raw/vocal_music/exp_josh_woodward_here_lies.mp3",
+    "bytes": 8718910,
+    "sha256": "5fa3ced636fadff7fa4406103ee67bbdaf40b4d772d0ac5c15546615df54d879",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees/JoshWoodward-TheShadeFromOurTrees-01-HereLies.mp3"
+  },
+  "exp_josh_woodward_here_lies_novox": {
+    "id": "exp_josh_woodward_here_lies_novox",
+    "path": "pool/raw/instrumental/exp_josh_woodward_here_lies_novox.mp3",
+    "bytes": 8634496,
+    "sha256": "d29f283084589bb6902a9e37ba15e04239f522293dfae063bcb5c99eede7344b",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-HereLies-NoVox.mp3"
+  },
+  "exp_josh_woodward_little_miss_lovely_eyes": {
+    "id": "exp_josh_woodward_little_miss_lovely_eyes",
+    "path": "pool/raw/vocal_music/exp_josh_woodward_little_miss_lovely_eyes.mp3",
+    "bytes": 9478272,
+    "sha256": "0d9f56c2321ea244656df4e4b92f335deb58da0c2d96d88dad91d7f9d9b06edd",
+    "url": "https://archive.org/download/josh-woodward-sandcastles/JoshWoodward-LittleMissLovelyEyes.mp3"
+  },
+  "exp_josh_woodward_saboteurs": {
+    "id": "exp_josh_woodward_saboteurs",
+    "path": "pool/raw/vocal_music/exp_josh_woodward_saboteurs.mp3",
+    "bytes": 10449024,
+    "sha256": "a424437644cd989a362627e499c8b945b86dc1eb3ffe5158e9a1807c5708eba0",
+    "url": "https://archive.org/download/josh-woodward-sandcastles/JoshWoodward-Saboteurs.mp3"
+  },
+  "exp_josh_woodward_same_boat": {
+    "id": "exp_josh_woodward_same_boat",
+    "path": "pool/raw/vocal_music/exp_josh_woodward_same_boat.mp3",
+    "bytes": 8189146,
+    "sha256": "7db6d0c27674e934fe265e265086efc8e5d579bf8f57bb9ee5a4f9b4766af15b",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees/JoshWoodward-TheShadeFromOurTrees-04-SameBoat.mp3"
+  },
+  "exp_josh_woodward_same_boat_novox": {
+    "id": "exp_josh_woodward_same_boat_novox",
+    "path": "pool/raw/instrumental/exp_josh_woodward_same_boat_novox.mp3",
+    "bytes": 8104064,
+    "sha256": "cb6dd4db574b4d0658bbd8634479ddace046d6876242a816739f94f03acb5e8d",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-SameBoat-NoVox.mp3"
+  },
+  "exp_josh_woodward_shade_novox": {
+    "id": "exp_josh_woodward_shade_novox",
+    "path": "pool/raw/instrumental/exp_josh_woodward_shade_novox.mp3",
+    "bytes": 9101440,
+    "sha256": "b8e729adf4e05a013cc0270dc9a2bc4313734175ff6697eb0ec3861f30dc3bfa",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-Shade-NoVox.mp3"
+  },
+  "exp_josh_woodward_the_maze_novox": {
+    "id": "exp_josh_woodward_the_maze_novox",
+    "path": "pool/raw/instrumental/exp_josh_woodward_the_maze_novox.mp3",
+    "bytes": 6697088,
+    "sha256": "43650bf75f3a1c9ecbdc39ce76a775e71f485283031f2bc6fb3032ecf5f09920",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-TheMaze-NoVox.mp3"
+  },
+  "exp_josh_woodward_the_rival_within": {
+    "id": "exp_josh_woodward_the_rival_within",
+    "path": "pool/raw/vocal_music/exp_josh_woodward_the_rival_within.mp3",
+    "bytes": 11988409,
+    "sha256": "a9975fdd1e553feb4a2f9c765c49ceb2c9143a911228c33e91c145cb47337fb8",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees/JoshWoodward-TheShadeFromOurTrees-07-TheRivalWithin.mp3"
+  },
+  "exp_josh_woodward_the_rival_within_novox": {
+    "id": "exp_josh_woodward_the_rival_within_novox",
+    "path": "pool/raw/instrumental/exp_josh_woodward_the_rival_within_novox.mp3",
+    "bytes": 11903104,
+    "sha256": "e29a02763166924615c2321cad9f54fdc0b4b63aca32372dd7a0e05458d0baa6",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-TheRivalWithin-NoVox.mp3"
+  },
+  "exp_josh_woodward_vanishing_note": {
+    "id": "exp_josh_woodward_vanishing_note",
+    "path": "pool/raw/vocal_music/exp_josh_woodward_vanishing_note.mp3",
+    "bytes": 11877646,
+    "sha256": "188c354b456052268f7fe79521df8ccb9d673b7169c857388aa2dc98fa3b9be0",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees/JoshWoodward-TheShadeFromOurTrees-11-VanishingNote.mp3"
+  },
+  "exp_josh_woodward_vanishing_note_novox": {
+    "id": "exp_josh_woodward_vanishing_note_novox",
+    "path": "pool/raw/instrumental/exp_josh_woodward_vanishing_note_novox.mp3",
+    "bytes": 11792512,
+    "sha256": "cb80fc0d4c2b51b5bbeba4021944083055151109c281296ba3bcdf493375073c",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-VanishingNote-NoVox.mp3"
+  },
+  "exp_josh_woodward_with_no_goodbye_novox": {
+    "id": "exp_josh_woodward_with_no_goodbye_novox",
+    "path": "pool/raw/instrumental/exp_josh_woodward_with_no_goodbye_novox.mp3",
+    "bytes": 8433792,
+    "sha256": "8355c27ff75aca3cc7f0126fb354b501c19d67a21e9cb82b14152d3abb8b5e1c",
+    "url": "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-WithNoGoodbye-NoVox.mp3"
+  },
+  "film_detour": {
+    "id": "film_detour",
+    "path": "pool/raw/archive_feature/film_detour.mp3",
+    "bytes": 48748838,
+    "sha256": "dafe54271460994f1b9a11dfc1469e7c161186946cc33759a4c57f614295963f",
+    "url": "https://archive.org/download/Detour/Detour.mp3"
+  },
+  "film_his_girl_friday": {
+    "id": "film_his_girl_friday",
+    "path": "pool/raw/archive_feature/film_his_girl_friday.mp3",
+    "bytes": 66117714,
+    "sha256": "cc502972e7d686aa47855bea6fc489b8eb831bb709fe8da0971e71e568937380",
+    "url": "https://archive.org/download/his_girl_friday/his_girl_friday.mp3"
+  },
+  "film_hitch_hiker": {
+    "id": "film_hitch_hiker",
+    "path": "pool/raw/archive_feature/film_hitch_hiker.mp3",
+    "bytes": 51065136,
+    "sha256": "8eec9c03c201b355ea31adefe56613950dc948dea422237d670459c75da89db9",
+    "url": "https://archive.org/download/Hitch_Hiker/Hitch-Hiker.mp3"
+  },
+  "film_impact": {
+    "id": "film_impact",
+    "path": "pool/raw/archive_feature/film_impact.mp3",
+    "bytes": 79016519,
+    "sha256": "b2b6e7365571cbdf0b498c70eda35df0e7138e6c62193a31d99763591c9acefb",
+    "url": "https://archive.org/download/impact/impact.mp3"
+  },
+  "film_meet_john_doe": {
+    "id": "film_meet_john_doe",
+    "path": "pool/raw/archive_feature/film_meet_john_doe.mp3",
+    "bytes": 88544758,
+    "sha256": "fbb20dffa612c9e1e258136469cf022e142736467a97357d205e132b60b2cc5b",
+    "url": "https://archive.org/download/meet_john_doe/meet_john_doe.mp3"
+  },
+  "film_penny_serenade": {
+    "id": "film_penny_serenade",
+    "path": "pool/raw/archive_feature/film_penny_serenade.mp3",
+    "bytes": 85848716,
+    "sha256": "cfba96d2672793707d72631f8cb364af2bdd2e06c0187826c8f777ea09a2c95f",
+    "url": "https://archive.org/download/penny_serenade/penny_serenade.mp3"
+  },
+  "film_scarletstreet": {
+    "id": "film_scarletstreet",
+    "path": "pool/raw/archive_feature/film_scarletstreet.mp3",
+    "bytes": 73110004,
+    "sha256": "7340f937e630c5cf89fce28e4e0340a71b0c36a2612fc2400a16e349f4608c55",
+    "url": "https://archive.org/download/ScarletStreet/Scarlet_Street.mp3"
+  },
+  "film_the_little_shop_of_horrors_mpeg": {
+    "id": "film_the_little_shop_of_horrors_mpeg",
+    "path": "pool/raw/archive_feature/film_the_little_shop_of_horrors_mpeg.mp3",
+    "bytes": 52259996,
+    "sha256": "d55ffeac26e23226daa31e72b013c6937271c134d6b7dfe088b6a15aebd75c06",
+    "url": "https://archive.org/download/The_Little_Shop_of_Horrors.mpeg/The_Little_Shop_of_Horrors.mp3"
+  },
+  "film_thestranger_0": {
+    "id": "film_thestranger_0",
+    "path": "pool/raw/archive_feature/film_thestranger_0.mp3",
+    "bytes": 65741755,
+    "sha256": "c857647a3ec99ca01db317ba75c8bcb69952418c7582bd82681c47982adeeb1c",
+    "url": "https://archive.org/download/TheStranger_0/The_Stranger.mp3"
+  },
+  "gwo_599": {
+    "id": "gwo_599",
+    "path": "pool/raw/podcast/gwo_599.ogg",
+    "bytes": 22512368,
+    "sha256": "a3d2dd5d02a2182943924a919f7c7de0d1e26779bb5a4d554893e4f792aea2b9",
+    "url": "https://gnuworldorder.info/audiophile/gnuWorldOrder_599_ogg.ogg"
+  },
+  "gwo_600": {
+    "id": "gwo_600",
+    "path": "pool/raw/podcast/gwo_600.ogg",
+    "bytes": 22063999,
+    "sha256": "180edc238e2c0f32159fecce23034a1edbf21f4c7a2a084bb83027c1782364c9",
+    "url": "https://gnuworldorder.info/audiophile/gnuWorldOrder_600_ogg.ogg"
+  },
+  "gwo_601": {
+    "id": "gwo_601",
+    "path": "pool/raw/podcast/gwo_601.ogg",
+    "bytes": 24354746,
+    "sha256": "6f2fe327cb7f59ce8e8e0afaaf3b1e455f02eca58a7cb9b1b923bc8959916d38",
+    "url": "https://gnuworldorder.info/audiophile/gnuWorldOrder_601_ogg.ogg"
+  },
+  "gwo_602": {
+    "id": "gwo_602",
+    "path": "pool/raw/podcast/gwo_602.ogg",
+    "bytes": 22933332,
+    "sha256": "86ecc4f38131219e21c4c853dda6248afea4313274cb27d03d9b7e1851e584f2",
+    "url": "https://gnuworldorder.info/audiophile/gnuWorldOrder_602_ogg.ogg"
+  },
+  "gwo_603": {
+    "id": "gwo_603",
+    "path": "pool/raw/podcast/gwo_603.ogg",
+    "bytes": 27754858,
+    "sha256": "0584ea489cde73f8f44700a1921f52dfbcf8be1823ff2b3f8b778bec9a8bd7e4",
+    "url": "https://gnuworldorder.info/audiophile/gnuWorldOrder_603_ogg.ogg"
+  },
+  "hpr3244": {
+    "id": "hpr3244",
+    "path": "pool/raw/interview/hpr3244.mp3",
+    "bytes": 34893126,
+    "sha256": "39206e12c9f8e244e42d64d7616cc4286910c01098e8f6a4108749f4970e6c7f",
+    "url": "https://archive.org/download/hpr3244/hpr3244.mp3"
+  },
+  "hpr3876": {
+    "id": "hpr3876",
+    "path": "pool/raw/podcast/hpr3876.mp3",
+    "bytes": 4476598,
+    "sha256": "81aa6fc1b3189d089de09ca03167cbdf19daf6cc280b9f93c18c2aef267fcadd",
+    "url": "https://archive.org/download/hpr3876/hpr3876.mp3"
+  },
+  "hpr4242": {
+    "id": "hpr4242",
+    "path": "pool/raw/interview/hpr4242.mp3",
+    "bytes": 5916044,
+    "sha256": "f5858019a33af0d34841ed38f1ad962d38591d8f9364cead2082180bdb08aa1d",
+    "url": "https://archive.org/download/hpr4242/hpr4242.mp3"
+  },
+  "hpr4309": {
+    "id": "hpr4309",
+    "path": "pool/raw/interview/hpr4309.mp3",
+    "bytes": 9648572,
+    "sha256": "312409b57e03644f9a6a6685de17806d289991b58d8d7fa53cbf6ab2e8eaf848",
+    "url": "https://archive.org/download/hpr4309/hpr4309.mp3"
+  },
+  "hpr4343": {
+    "id": "hpr4343",
+    "path": "pool/raw/interview/hpr4343.mp3",
+    "bytes": 31179288,
+    "sha256": "6d405ec583691f855e7175533612b6f7a9c69c5c7e48d00e7ff598d7427fe706",
+    "url": "https://archive.org/download/hpr4343/hpr4343.mp3"
+  },
+  "hpr4411": {
+    "id": "hpr4411",
+    "path": "pool/raw/interview/hpr4411.mp3",
+    "bytes": 35248058,
+    "sha256": "16a918f10d44131fda0f0abc74998125e72a94c53fbc45cb38c6d07618e3e9bf",
+    "url": "https://archive.org/download/hpr4411/hpr4411.mp3"
+  },
+  "hpr4472": {
+    "id": "hpr4472",
+    "path": "pool/raw/podcast/hpr4472.mp3",
+    "bytes": 2623067,
+    "sha256": "9695398554402131555b76fa24e5d645e2ba9d45af3e722c99c660586e20c465",
+    "url": "https://archive.org/download/hpr4472/hpr4472.mp3"
+  },
+  "hpr4476": {
+    "id": "hpr4476",
+    "path": "pool/raw/podcast/hpr4476.mp3",
+    "bytes": 6316271,
+    "sha256": "fe74ae8239fe45980ca45489cbbc06453ea4c80a4f6018457c85f7857a125cf0",
+    "url": "https://archive.org/download/hpr4476/hpr4476.mp3"
+  },
+  "hpr4484": {
+    "id": "hpr4484",
+    "path": "pool/raw/podcast/hpr4484.mp3",
+    "bytes": 7500502,
+    "sha256": "7affd36c3ba5f0b0e6eb09b9b874dd4a88f8a574c26fe9fb3cd817a3877ec468",
+    "url": "https://archive.org/download/hpr4484/hpr4484.mp3"
+  },
+  "hpr4498": {
+    "id": "hpr4498",
+    "path": "pool/raw/podcast/hpr4498.mp3",
+    "bytes": 3278139,
+    "sha256": "7f01c34ace4093f85d47401fac82300c13dca2494bfca5ddc977036cc02873e5",
+    "url": "https://archive.org/download/hpr4498/hpr4498.mp3"
+  },
+  "jfk_attorney_general": {
+    "id": "jfk_attorney_general",
+    "path": "pool/raw/telephone/jfk_attorney_general.mp3",
+    "bytes": 2642393,
+    "sha256": "e67c72133697195e75f8cdd94e29235aff612ef5c3ae67ffc450af145b355960",
+    "url": "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/attorney%20general.mp3"
+  },
+  "jfk_deputy_secretary_of_defense": {
+    "id": "jfk_deputy_secretary_of_defense",
+    "path": "pool/raw/telephone/jfk_deputy_secretary_of_defense.mp3",
+    "bytes": 2160402,
+    "sha256": "d4d0320e46c09c3338de7caf83777bc8c763cf8ef35df6fff85534fdd0045689",
+    "url": "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/Deputy%20Secretary%20of%20Defense.mp3"
+  },
+  "jfk_director_of_the_peace_corps": {
+    "id": "jfk_director_of_the_peace_corps",
+    "path": "pool/raw/telephone/jfk_director_of_the_peace_corps.mp3",
+    "bytes": 1563326,
+    "sha256": "08f6919befd941a16973e924d115071b80a33cafbd67ef569f77ec6cba1b6d69",
+    "url": "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/Director%20of%20the%20Peace%20Corps.mp3"
+  },
+  "jfk_governor_ross_barnett": {
+    "id": "jfk_governor_ross_barnett",
+    "path": "pool/raw/telephone/jfk_governor_ross_barnett.mp3",
+    "bytes": 3997399,
+    "sha256": "7eaeae248ec0e0da35e4e1f8dc62bfdedbe25173ab8e8b2969c81cb247012a22",
+    "url": "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/Governor%20Ross%20Barnett.mp3"
+  },
+  "jfk_nasa_astronaut": {
+    "id": "jfk_nasa_astronaut",
+    "path": "pool/raw/telephone/jfk_nasa_astronaut.mp3",
+    "bytes": 981126,
+    "sha256": "3c2343d1cd590c14d4afc010ddf9cea3df72067b2fa4d5b8cf806309bc08c832",
+    "url": "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/NASA%20Astronaut.mp3"
+  },
+  "jfk_president_eisenhower": {
+    "id": "jfk_president_eisenhower",
+    "path": "pool/raw/telephone/jfk_president_eisenhower.mp3",
+    "bytes": 4109043,
+    "sha256": "6c78a1d075159159606eb2ff373a0e1bab41988bdd187acc1f660bc3a2859fc5",
+    "url": "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/President%20Eisenhower.mp3"
+  },
+  "jfk_president_truman": {
+    "id": "jfk_president_truman",
+    "path": "pool/raw/telephone/jfk_president_truman.mp3",
+    "bytes": 1298463,
+    "sha256": "284761178f064114e96bcd75d3abdc4e70e1f0e6346c8ed7dec3fc17882e7ba4",
+    "url": "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/President%20Truman.mp3"
+  },
+  "jfk_secretary_of_defense": {
+    "id": "jfk_secretary_of_defense",
+    "path": "pool/raw/telephone/jfk_secretary_of_defense.mp3",
+    "bytes": 2777518,
+    "sha256": "b5d6c1c7337c92d378b2ea153b6d98d2a661b78d599e5044d0823acf0c7511f2",
+    "url": "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/Secretary%20of%20Defense.mp3"
+  },
+  "jfk_senator_edward_m_kennedy": {
+    "id": "jfk_senator_edward_m_kennedy",
+    "path": "pool/raw/telephone/jfk_senator_edward_m_kennedy.mp3",
+    "bytes": 982028,
+    "sha256": "b65259f07c25242e9d8c8f4fd6274cc0cb2b59735ce5e292f08785de0bc7aa55",
+    "url": "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/Senator%20Edward%20M%20Kennedy.mp3"
+  },
+  "jfk_special_assistant_to_the_president": {
+    "id": "jfk_special_assistant_to_the_president",
+    "path": "pool/raw/telephone/jfk_special_assistant_to_the_president.mp3",
+    "bytes": 2584767,
+    "sha256": "bb42852d9ac1b4642a5fd4210c5e1b458162bf095e51ff9ee5ee02e36ad57765",
+    "url": "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/Special%20Assistant%20to%20the%20President.mp3"
+  },
+  "jj_game": {
+    "id": "jj_game",
+    "path": "pool/raw/game_music_pack/jj_game.zip",
+    "bytes": 49639688,
+    "sha256": "ea189990c0fb9a700187ccc740eda72400341a082305a163867467d96346460d",
+    "url": "https://opengameart.org/sites/default/files/5%20Action%20Chiptunes%20By%20Juhani%20Junkala.zip"
+  },
+  "jj_game2": {
+    "id": "jj_game2",
+    "path": "pool/raw/game_music_pack/jj_game2.zip",
+    "bytes": 32145935,
+    "sha256": "edc6d8a6e48d1449b9f0f44e0fc30f79b2c0124bc6f53eaa0e46050526175a38",
+    "url": "https://opengameart.org/sites/default/files/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%20WAV.zip"
+  },
+  "jj_sfx": {
+    "id": "jj_sfx",
+    "path": "pool/raw/retro_effects_pack/jj_sfx.zip",
+    "bytes": 20582855,
+    "sha256": "6d4519229c6e2c9e09502cd4967940052f68664140549a467615b56bdfd1d031",
+    "url": "https://opengameart.org/sites/default/files/The%20Essential%20Retro%20Video%20Game%20Sound%20Effects%20Collection%20%5B512%20sounds%5D.zip"
+  },
+  "jw_after_the_flames": {
+    "id": "jw_after_the_flames",
+    "path": "pool/raw/vocal_music/jw_after_the_flames.mp3",
+    "bytes": 4187520,
+    "sha256": "1c07e1c7f2eb25cd0024677e8bd6772766ececc2a58a51c240a9a57b09d2f6c4",
+    "url": "https://archive.org/download/jamendo-158415/03-1341628-Josh%20Woodward-After%20the%20Flames.mp3"
+  },
+  "jw_fallow": {
+    "id": "jw_fallow",
+    "path": "pool/raw/vocal_music/jw_fallow.mp3",
+    "bytes": 10489984,
+    "sha256": "b833a6993354453e788c0824adeefe2016d3a02925d24ee10ba1cc44447c2af5",
+    "url": "https://archive.org/download/josh-woodward-fallow/JoshWoodward-Fallow.mp3"
+  },
+  "jw_fallow_novox": {
+    "id": "jw_fallow_novox",
+    "path": "pool/raw/instrumental/jw_fallow_novox.mp3",
+    "bytes": 10489984,
+    "sha256": "e6e9def7fccf7cf17a94072bd4bfa7270b2d138122bb46fc3fa43eb325a61b15",
+    "url": "https://archive.org/download/josh-woodward-fallow/JoshWoodward-Fallow-NoVox.mp3"
+  },
+  "jw_knock": {
+    "id": "jw_knock",
+    "path": "pool/raw/vocal_music/jw_knock.mp3",
+    "bytes": 4062592,
+    "sha256": "75232ee274f7c68263ca132d28678e99816405ceff07a094cc32ae6832e31ce2",
+    "url": "https://archive.org/download/jamendo-158415/02-1341627-Josh%20Woodward-Knock.mp3"
+  },
+  "jw_my_favorite_regret": {
+    "id": "jw_my_favorite_regret",
+    "path": "pool/raw/vocal_music/jw_my_favorite_regret.mp3",
+    "bytes": 4968832,
+    "sha256": "579a8f4497f3b0cc29514e9f33613cdcb7acc9c21f9727c4a0ee67b3797727a0",
+    "url": "https://archive.org/download/jamendo-158415/04-1341629-Josh%20Woodward-My%20Favorite%20Regret.mp3"
+  },
+  "jw_release": {
+    "id": "jw_release",
+    "path": "pool/raw/vocal_music/jw_release.mp3",
+    "bytes": 5267328,
+    "sha256": "b948c45101a7b71d32dbb5db6a87f2af36dce6be7ba53998ee3b57969877bc1d",
+    "url": "https://archive.org/download/jamendo-158415/01-1341625-Josh%20Woodward-Release.mp3"
+  },
+  "jw_the_nest": {
+    "id": "jw_the_nest",
+    "path": "pool/raw/vocal_music/jw_the_nest.mp3",
+    "bytes": 4300672,
+    "sha256": "d63fa37c067530b9d0da9849eca28e77f5a1970b10021f6e8cfbd7d5ee11eb50",
+    "url": "https://archive.org/download/jamendo-158415/06-1341626-Josh%20Woodward-The%20Nest.mp3"
+  },
+  "jw_with_a_whimper": {
+    "id": "jw_with_a_whimper",
+    "path": "pool/raw/vocal_music/jw_with_a_whimper.mp3",
+    "bytes": 6155648,
+    "sha256": "935527151759610ff71b6319ec2adb686b13509c8dd2e8e95296d90d707546f2",
+    "url": "https://archive.org/download/jamendo-158415/08-1341630-Josh%20Woodward-With%20a%20Whimper.mp3"
+  },
+  "kellee_fact_is": {
+    "id": "kellee_fact_is",
+    "path": "pool/raw/vocal_music/kellee_fact_is.mp3",
+    "bytes": 4427073,
+    "sha256": "55e8e0b08f3ce454716135224aa93e25be02a92912c00ff85d170a9763ce0e6c",
+    "url": "https://archive.org/download/vaibhav-archive-music-kellee-maize-j.-glaze-udachi/fact-is-remix-j.-glaze-and-udachi-remix_train-00661-of-00972-81.mp3"
+  },
+  "kellee_owl_time": {
+    "id": "kellee_owl_time",
+    "path": "pool/raw/vocal_music/kellee_owl_time.mp3",
+    "bytes": 4417231,
+    "sha256": "6c081f307e8d0f7dbc2d2d4f56f9c0185e178a2113e6a626a46a1231e74c2543",
+    "url": "https://archive.org/download/vaibhav-archive-music-kellee-maize-j.-glaze-udachi/owl-time-j.-glaze-and-udachi-remix_train-00661-of-00972-79.mp3"
+  },
+  "kenney_digital": {
+    "id": "kenney_digital",
+    "path": "pool/raw/electronic_sfx_pack/kenney_digital.zip",
+    "bytes": 1072810,
+    "sha256": "022f0f4b73da55989567fe2b373c8af89d74f5d015257e293cab497ca606d063",
+    "url": "https://opengameart.org/sites/default/files/Digital_SFX_Set.zip"
+  },
+  "kenney_rpg": {
+    "id": "kenney_rpg",
+    "path": "pool/raw/game_foley_pack/kenney_rpg.zip",
+    "bytes": 690952,
+    "sha256": "3ae398ad63e293f9c450bda22d5d81c3af69c74df66fc1400f33c012c0bbc231",
+    "url": "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip"
+  },
+  "kenney_ui": {
+    "id": "kenney_ui",
+    "path": "pool/raw/electronic_sfx_pack/kenney_ui.zip",
+    "bytes": 1425902,
+    "sha256": "66026b9e39859b85964dbb3ee7a2d1fc46a6a406bb3e97c8b0defee0e25fb369",
+    "url": "https://opengameart.org/sites/default/files/UI_SFX_Set.zip"
+  },
+  "km_8bit_dungeon_boss": {
+    "id": "km_8bit_dungeon_boss",
+    "path": "pool/raw/instrumental/km_8bit_dungeon_boss.mp3",
+    "bytes": 6882549,
+    "sha256": "5f46f0195e2b166c9f9c672b9334515ff17e9d00cb4bf44edc085148fc5d6555",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/8bit%20Dungeon%20Boss.mp3"
+  },
+  "km_8bit_dungeon_level": {
+    "id": "km_8bit_dungeon_level",
+    "path": "pool/raw/instrumental/km_8bit_dungeon_level.mp3",
+    "bytes": 8698870,
+    "sha256": "af18e489795198a425786e72914b5fb9982901664bd14c81d780c52d17a1682d",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/8bit%20Dungeon%20Level.mp3"
+  },
+  "km_a_very_brady_special": {
+    "id": "km_a_very_brady_special",
+    "path": "pool/raw/instrumental/km_a_very_brady_special.mp3",
+    "bytes": 15667126,
+    "sha256": "5b7d3a5df96e66723d7c3a25fa3c387714e13ac6872a7106b55b72ee289a1f71",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/A%20Very%20Brady%20Special.mp3"
+  },
+  "km_airport_lounge": {
+    "id": "km_airport_lounge",
+    "path": "pool/raw/instrumental/km_airport_lounge.mp3",
+    "bytes": 12309016,
+    "sha256": "e20d316b541c72690a3b0311c9f3d40fd00717359ab7567d7df82a9316c1dec4",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Airport%20Lounge.mp3"
+  },
+  "km_almost_in_f": {
+    "id": "km_almost_in_f",
+    "path": "pool/raw/instrumental/km_almost_in_f.mp3",
+    "bytes": 78644096,
+    "sha256": "9c35f03fd6a747baed3f6a7e0a39fe43483f174ad80aaad73cc18e8472c50641",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Almost%20in%20F.mp3"
+  },
+  "km_artifact": {
+    "id": "km_artifact",
+    "path": "pool/raw/instrumental/km_artifact.mp3",
+    "bytes": 8580409,
+    "sha256": "63cae0c12179231efa87a74676de62873531c2aaa306fef0471a123ccbc6cece",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Artifact.mp3"
+  },
+  "km_carefree": {
+    "id": "km_carefree",
+    "path": "pool/raw/instrumental/km_carefree.mp3",
+    "bytes": 6566713,
+    "sha256": "8433b770a630d9b1594fd484442c677907ece899a4d149954cd2e74fd733e311",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3"
+  },
+  "km_cipher": {
+    "id": "km_cipher",
+    "path": "pool/raw/instrumental/km_cipher.mp3",
+    "bytes": 9252699,
+    "sha256": "d3d0614535a61d748e2fd8d5117fc4d781022a7624794802a2462d8af3fdd522",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cipher2.mp3"
+  },
+  "km_clean_soul": {
+    "id": "km_clean_soul",
+    "path": "pool/raw/instrumental/km_clean_soul.mp3",
+    "bytes": 12271405,
+    "sha256": "458868c225cf8f6dbaf17300aa2e0839386991be8581d0218554699297d7581c",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clean%20Soul.mp3"
+  },
+  "km_comfortable_mystery": {
+    "id": "km_comfortable_mystery",
+    "path": "pool/raw/instrumental/km_comfortable_mystery.mp3",
+    "bytes": 7808360,
+    "sha256": "43cea2c91a80524d3fdaee00c0823d8e3b001a40332253f8d0b3ea8b36ff73a4",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Comfortable%20Mystery.mp3"
+  },
+  "km_concentration": {
+    "id": "km_concentration",
+    "path": "pool/raw/instrumental/km_concentration.mp3",
+    "bytes": 57373808,
+    "sha256": "cf0bf5d2fb3dbaf6dd2e8db07fff3b31eee9d3d1d121f99f68c01209ef03e4b5",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Concentration.mp3"
+  },
+  "km_controlled_chaos": {
+    "id": "km_controlled_chaos",
+    "path": "pool/raw/instrumental/km_controlled_chaos.mp3",
+    "bytes": 14092660,
+    "sha256": "2272606eca85243b723eeba82bb2b2c078f0c753c931103f768c233bb34987f0",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Controlled%20Chaos.mp3"
+  },
+  "km_daily_beetle": {
+    "id": "km_daily_beetle",
+    "path": "pool/raw/instrumental/km_daily_beetle.mp3",
+    "bytes": 10141967,
+    "sha256": "2d90413d404ab509e7424d531c34f6b1ad281d8a36346df130a5e4c707841faa",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Daily%20Beetle.mp3"
+  },
+  "km_deep_and_dirty": {
+    "id": "km_deep_and_dirty",
+    "path": "pool/raw/instrumental/km_deep_and_dirty.mp3",
+    "bytes": 17698398,
+    "sha256": "e8b195c23f301a4a62ec64d3b8f50f5000312f11b3b64a10891217344aac5b14",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deep%20and%20Dirty.mp3"
+  },
+  "km_deliberate_thought": {
+    "id": "km_deliberate_thought",
+    "path": "pool/raw/instrumental/km_deliberate_thought.mp3",
+    "bytes": 7224606,
+    "sha256": "243d5543c930bf54e95868bab9da860e67ce8835e3698881fda287bc58cc343f",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deliberate%20Thought.mp3"
+  },
+  "km_devonshire_waltz_andante": {
+    "id": "km_devonshire_waltz_andante",
+    "path": "pool/raw/instrumental/km_devonshire_waltz_andante.mp3",
+    "bytes": 7764276,
+    "sha256": "589c04c03bf467fc365165745a406d9c09061576825a603c656005948bcc53a5",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Devonshire%20Waltz%20Andante.mp3"
+  },
+  "km_dream_culture": {
+    "id": "km_dream_culture",
+    "path": "pool/raw/instrumental/km_dream_culture.mp3",
+    "bytes": 8576659,
+    "sha256": "f12cbb52bd4b92bd6cf8a343645567c119627e9cbf98108a3eb6ac2cc275ee46",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dream%20Culture.mp3"
+  },
+  "km_eastminster": {
+    "id": "km_eastminster",
+    "path": "pool/raw/instrumental/km_eastminster.mp3",
+    "bytes": 16204039,
+    "sha256": "ef63babef67f8a86c112d76d931ff1ac7428661a59f8c2b4cc103a47c3716499",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eastminster.mp3"
+  },
+  "km_easy_lemon": {
+    "id": "km_easy_lemon",
+    "path": "pool/raw/instrumental/km_easy_lemon.mp3",
+    "bytes": 5057420,
+    "sha256": "2486b8ecfe4575f9ab31613a2c03c2ee45e6e5280301d05b4dd7237c9e1c2531",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Easy%20Lemon.mp3"
+  },
+  "km_ever_mindful": {
+    "id": "km_ever_mindful",
+    "path": "pool/raw/instrumental/km_ever_mindful.mp3",
+    "bytes": 51172130,
+    "sha256": "d09c03710d225e0978015cc62eed56cfa7405f589474ebd17f1591b152f1ad9a",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ever%20Mindful.mp3"
+  },
+  "km_firebrand": {
+    "id": "km_firebrand",
+    "path": "pool/raw/instrumental/km_firebrand.mp3",
+    "bytes": 14346477,
+    "sha256": "8f6fb4a1ad14e5bf874d10e755f4485d460a948b709b1e8c08b61e89bfe3f9b1",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Firebrand.mp3"
+  },
+  "km_fluidscape": {
+    "id": "km_fluidscape",
+    "path": "pool/raw/instrumental/km_fluidscape.mp3",
+    "bytes": 73006890,
+    "sha256": "27de6242dd2aee74d05276babcc626870ceccec815726f48e940f2236aaccb83",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fluidscape.mp3"
+  },
+  "km_fretless": {
+    "id": "km_fretless",
+    "path": "pool/raw/instrumental/km_fretless.mp3",
+    "bytes": 10756351,
+    "sha256": "e3e640d27169941829ca5b63e3f65412e9c3829d991925be3abae3fc9b6664db",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fretless.mp3"
+  },
+  "km_funkorama": {
+    "id": "km_funkorama",
+    "path": "pool/raw/instrumental/km_funkorama.mp3",
+    "bytes": 8199078,
+    "sha256": "6be229815d85a0b99382b944d31098b882702c04ac7ad899e44ab7f8ba89b5ad",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Funkorama.mp3"
+  },
+  "km_fuzzball_parade": {
+    "id": "km_fuzzball_parade",
+    "path": "pool/raw/instrumental/km_fuzzball_parade.mp3",
+    "bytes": 12544962,
+    "sha256": "35725bb9950d64d9a2fc4af28b91cf39f77db77c4203f22561e48e769328d1cd",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fuzzball%20Parade.mp3"
+  },
+  "km_grand_dark_waltz_allegretto": {
+    "id": "km_grand_dark_waltz_allegretto",
+    "path": "pool/raw/instrumental/km_grand_dark_waltz_allegretto.mp3",
+    "bytes": 8999872,
+    "sha256": "9a6969020e45c64274c31776fc7a9e2702f4e56b316fad3f8b1336094b620bd5",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Grand%20Dark%20Waltz%20Allegretto.mp3"
+  },
+  "km_half_mystery": {
+    "id": "km_half_mystery",
+    "path": "pool/raw/instrumental/km_half_mystery.mp3",
+    "bytes": 17179084,
+    "sha256": "38eb3ed04e3e6ff2f3cbdb2dfb448d4b603da34ab6b016e39c0f36a9f286b2e7",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Half%20Mystery.mp3"
+  },
+  "km_hand_balance_redux": {
+    "id": "km_hand_balance_redux",
+    "path": "pool/raw/instrumental/km_hand_balance_redux.mp3",
+    "bytes": 17650390,
+    "sha256": "fc87106baf0af53240146204bd8e76bbb994f037852052fde0672f4ceebe975f",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hand%20Balance%20Redux.mp3"
+  },
+  "km_hyperfun": {
+    "id": "km_hyperfun",
+    "path": "pool/raw/instrumental/km_hyperfun.mp3",
+    "bytes": 7468630,
+    "sha256": "ac3dcc688f183717cf3001a3250c2625ccaa2e97676aa9ab5cb3a8583b8611e1",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hyperfun.mp3"
+  },
+  "km_jazz_brunch": {
+    "id": "km_jazz_brunch",
+    "path": "pool/raw/instrumental/km_jazz_brunch.mp3",
+    "bytes": 10341722,
+    "sha256": "9e980a5a5ff7663d7f5ac22209190f34f1df465c5a6b588dd2c0bcbfc217e380",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Jazz%20Brunch.mp3"
+  },
+  "km_kalimba_relaxation_music": {
+    "id": "km_kalimba_relaxation_music",
+    "path": "pool/raw/instrumental/km_kalimba_relaxation_music.mp3",
+    "bytes": 17257632,
+    "sha256": "96e24b49f4da2956bb626f1d7465b7cd7a0dc1e35565870c001e850b2140c6a0",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Kalimba%20Relaxation%20Music.mp3"
+  },
+  "km_local_forecast": {
+    "id": "km_local_forecast",
+    "path": "pool/raw/instrumental/km_local_forecast.mp3",
+    "bytes": 6611177,
+    "sha256": "c0b120cb91a62468f5024162c8942dd2310696c076b6a1df2b88892350575b87",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Local%20Forecast.mp3"
+  },
+  "km_long_road_ahead": {
+    "id": "km_long_road_ahead",
+    "path": "pool/raw/instrumental/km_long_road_ahead.mp3",
+    "bytes": 5847166,
+    "sha256": "91997574f6b18918a6e93e543c42b047ae7179d2643b2a4d706e5338ad75eef7",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Road%20Ahead.mp3"
+  },
+  "km_meditation_impromptu_01": {
+    "id": "km_meditation_impromptu_01",
+    "path": "pool/raw/instrumental/km_meditation_impromptu_01.mp3",
+    "bytes": 7042622,
+    "sha256": "ac1332a12fe020cbeee206c7f33a82e29109d5ce63636e3302454e3bdfc36187",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2001.mp3"
+  },
+  "km_mesmerize": {
+    "id": "km_mesmerize",
+    "path": "pool/raw/instrumental/km_mesmerize.mp3",
+    "bytes": 13572535,
+    "sha256": "fd6a372b816bb9117cbd81167f258e71add16fec072b711aa7bdb89aa9acc277",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mesmerize.mp3"
+  },
+  "km_monkeys_spinning_monkeys": {
+    "id": "km_monkeys_spinning_monkeys",
+    "path": "pool/raw/instrumental/km_monkeys_spinning_monkeys.mp3",
+    "bytes": 5005207,
+    "sha256": "a5bb345c23849ad0786aa0bc5157a9f2d4039660fe00282e55754d475f36dc14",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Monkeys%20Spinning%20Monkeys.mp3"
+  },
+  "km_nightdreams": {
+    "id": "km_nightdreams",
+    "path": "pool/raw/instrumental/km_nightdreams.mp3",
+    "bytes": 12662239,
+    "sha256": "728939b60b59e21698f7b02be90f75b0b1fbce7eff3fb6fef67651ea3f7bc34f",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Nightdreams.mp3"
+  },
+  "km_northern_glade": {
+    "id": "km_northern_glade",
+    "path": "pool/raw/instrumental/km_northern_glade.mp3",
+    "bytes": 5732363,
+    "sha256": "2521e2e76b8dd781ea04a8811a0fb76faaaace1ee2d44e22164fe55de9e0cb7c",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Magic%20Scout%20-%20Nothern%20Glade.mp3"
+  },
+  "km_pamgaea": {
+    "id": "km_pamgaea",
+    "path": "pool/raw/instrumental/km_pamgaea.mp3",
+    "bytes": 6744939,
+    "sha256": "9f0ad72567c49d9e1ab895937bef03058a6fc1cfcc20ba7fdd4b681f3c7b5586",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pamgaea.mp3"
+  },
+  "km_pixelland": {
+    "id": "km_pixelland",
+    "path": "pool/raw/instrumental/km_pixelland.mp3",
+    "bytes": 7483713,
+    "sha256": "889fd6f06fd077689d512d4169a0efc4a61b717af73ac64ecca361eb5a4c4b7d",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pixelland.mp3"
+  },
+  "km_realizer": {
+    "id": "km_realizer",
+    "path": "pool/raw/instrumental/km_realizer.mp3",
+    "bytes": 12410170,
+    "sha256": "6ec41cbd5fef962ec258492693c6cc050c6b27403dbbca1f42dd48af8eba409e",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Realizer.mp3"
+  },
+  "km_silver_flame": {
+    "id": "km_silver_flame",
+    "path": "pool/raw/instrumental/km_silver_flame.mp3",
+    "bytes": 12662240,
+    "sha256": "efb5dcb03ab755667307aaf9ac9180c09e9a5de9baf1725fba6256eb9617a231",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Silver%20Flame.mp3"
+  },
+  "km_sneaky_snitch": {
+    "id": "km_sneaky_snitch",
+    "path": "pool/raw/instrumental/km_sneaky_snitch.mp3",
+    "bytes": 5466943,
+    "sha256": "db1710333d68a215277f77e4e17e1a64bf4ed38f87c70f8d0f56b16b6aa4f884",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sneaky%20Snitch.mp3"
+  },
+  "km_soaring": {
+    "id": "km_soaring",
+    "path": "pool/raw/instrumental/km_soaring.mp3",
+    "bytes": 12163985,
+    "sha256": "64a48cda484b0f341dd3dae42994c54c54ab142dad75cce0fb9c5b224d10692c",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Soaring.mp3"
+  },
+  "km_space_jazz": {
+    "id": "km_space_jazz",
+    "path": "pool/raw/instrumental/km_space_jazz.mp3",
+    "bytes": 7392261,
+    "sha256": "51924be4565a2f101f4daa45998aa4c3577dab05ba5d1067ffb7bc57583ad503",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Space%20Jazz.mp3"
+  },
+  "km_symmetry": {
+    "id": "km_symmetry",
+    "path": "pool/raw/instrumental/km_symmetry.mp3",
+    "bytes": 14646251,
+    "sha256": "b87ec5f401416826506858b0a6c585976535abdc7b2056c79ca48c8ec07f9a3d",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Symmetry.mp3"
+  },
+  "km_the_britons": {
+    "id": "km_the_britons",
+    "path": "pool/raw/instrumental/km_the_britons.mp3",
+    "bytes": 12271315,
+    "sha256": "00e766ef7a2635b1e7c116bfff794cb3485c17730ec26c114a9b3fb21d7a837d",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Britons.mp3"
+  },
+  "km_unwritten_return": {
+    "id": "km_unwritten_return",
+    "path": "pool/raw/instrumental/km_unwritten_return.mp3",
+    "bytes": 9892021,
+    "sha256": "1d8036f3d6374ab807f0b55a05f026e515ee8a41527ecbc3548007559765e70a",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unwritten%20Return.mp3"
+  },
+  "km_wallpaper": {
+    "id": "km_wallpaper",
+    "path": "pool/raw/instrumental/km_wallpaper.mp3",
+    "bytes": 8804339,
+    "sha256": "9fa810e5193c88f1b360537366f210f16c2588106d5292f0659e9957fa274f96",
+    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wallpaper.mp3"
+  },
+  "lbj_bundy": {
+    "id": "lbj_bundy",
+    "path": "pool/raw/telephone/lbj_bundy.wav",
+    "bytes": 40337452,
+    "sha256": "5ef8f58f50ab3f1dfefbc8eaf9b3cb01135e9341daeea14600e196397ea3a452",
+    "url": "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2018-08/clip_lbj_wh6405_10_3522_Bundy.wav"
+  },
+  "lbj_conference": {
+    "id": "lbj_conference",
+    "path": "pool/raw/telephone/lbj_conference.mp3",
+    "bytes": 15166797,
+    "sha256": "cb1f9b0e7bd14e8ac30cf2bf1b4bafee0b154deababcc3b3e59d17ecaa096e55",
+    "url": "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2021-07/187903-aud-tel-wh-13547.mp3"
+  },
+  "lbj_dirksen": {
+    "id": "lbj_dirksen",
+    "path": "pool/raw/telephone/lbj_dirksen.mp3",
+    "bytes": 14429517,
+    "sha256": "b7ed2a09e1692f2fa34698c03062a61d1f5ec8702aa78e8726d2180f0a3748b7",
+    "url": "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2021-08/187903-aud-tel-wh-13614.mp3"
+  },
+  "lbj_kennedy": {
+    "id": "lbj_kennedy",
+    "path": "pool/raw/telephone/lbj_kennedy.wav",
+    "bytes": 21780552,
+    "sha256": "74a6a1a97bb53bbdca83bb24c2ec69ed9621dd440f731f5d4aa9deb8f43feeed",
+    "url": "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2018-08/clip_lbj_wh6405_10_3539_R_Kennedy.wav"
+  },
+  "lbj_mcnamara_july": {
+    "id": "lbj_mcnamara_july",
+    "path": "pool/raw/telephone/lbj_mcnamara_july.wav",
+    "bytes": 45318188,
+    "sha256": "e52f1250f35bd892c67d5ac3bda7dbde3c083d37c7fb694f47fc7673ca9efd9a",
+    "url": "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2018-08/clip_lbj_wh6507_01_8302_McNamara.wav"
+  },
+  "lbj_mcnamara_sept": {
+    "id": "lbj_mcnamara_sept",
+    "path": "pool/raw/telephone/lbj_mcnamara_sept.wav",
+    "bytes": 34760748,
+    "sha256": "eee4d05e4e1eb131099696f2b7646c78508c01846dfc57ef53b87bb0e5210a9f",
+    "url": "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2018-08/clip_lbj_wh6409_11_5593_McNamara_0.wav"
+  },
+  "lbj_medicare": {
+    "id": "lbj_medicare",
+    "path": "pool/raw/telephone/lbj_medicare.mp3",
+    "bytes": 1864098,
+    "sha256": "e70810d1f9f99c9fe3a379da5298f481e4f725a7704cd7465a93635197a68a57",
+    "url": "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2018-07/Medicare_audio_for_web.mp3"
+  },
+  "lbj_mlk": {
+    "id": "lbj_mlk",
+    "path": "pool/raw/telephone/lbj_mlk.mp3",
+    "bytes": 3406261,
+    "sha256": "941f09c99a931dcfd47c5c8c196b63528e7ebe0878a17bd226390cc48702209f",
+    "url": "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2017-10/Audio_lbj_mlk_01151965_No6737.mp3"
+  },
+  "lbj_russell": {
+    "id": "lbj_russell",
+    "path": "pool/raw/telephone/lbj_russell.wav",
+    "bytes": 19469764,
+    "sha256": "20427b27907fe45d4e17a7ead3714fac65dabcb11b31e33451196287179c7844",
+    "url": "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2018-08/clip_lbj_wh6405_10_3519.wav"
+  },
+  "lbj_truman": {
+    "id": "lbj_truman",
+    "path": "pool/raw/telephone/lbj_truman.wav",
+    "bytes": 11786240,
+    "sha256": "936626c3e8af36dfe42dd8adef9bb3a9fa573b3187564215fa4d4dafa65eb8ff",
+    "url": "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2018-08/clip_lbj_wh6502_03_6847_Truman.wav"
+  },
+  "ocean_hull": {
+    "id": "ocean_hull",
+    "path": "pool/raw/narration_reading/ocean_hull.mp3",
+    "bytes": 4305904,
+    "sha256": "60b5aeeb3f1a3320c3f4051ca12fb86c849b274a71e2831d1cfc381b5ee05b5d",
+    "url": "https://archive.org/download/atom_and_ocean_2201_librivox/atomandocean_02_hull_128kb.mp3"
+  },
+  "room_apartment": {
+    "id": "room_apartment",
+    "path": "pool/raw/room_tone/room_apartment.mp3",
+    "bytes": 2523456,
+    "sha256": "9bf61e9c3eb115ad410ea5c60a8f44db9ab29484a5fc3cdfbf59e3cd39e0bc68",
+    "url": "https://cdn.freesound.org/previews/860/860933_9079786-hq.mp3"
+  },
+  "sintel_me": {
+    "id": "sintel_me",
+    "path": "pool/raw/film_me/sintel_me.flac",
+    "bytes": 74266467,
+    "sha256": "777f238aed789a0e3a25f8ba156fae182c11a61568c1aa87b7a8bc3b15807785",
+    "url": "https://media.xiph.org/sintel/sintel-m+e-st.flac"
+  },
+  "sintel_mix": {
+    "id": "sintel_mix",
+    "path": "pool/raw/film_mix/sintel_mix.flac",
+    "bytes": 71533398,
+    "sha256": "49b279400b6fcad23f6a8862ae65a2a22f21f249cd7576b09991880da221412b",
+    "url": "https://media.xiph.org/sintel/sintel-master-st.flac"
+  },
+  "sintel_trailer": {
+    "id": "sintel_trailer",
+    "path": "pool/raw/trailer/sintel_trailer.flac",
+    "bytes": 4692805,
+    "sha256": "171d95acdb59882b4b8fb39cc1463920a859a78d3772bca532059c9ee02d48a6",
+    "url": "https://media.xiph.org/sintel/sintel_trailer-audio.flac"
+  },
+  "spring_credits": {
+    "id": "spring_credits",
+    "path": "pool/raw/source_credits/spring_credits.zip",
+    "bytes": 4116552,
+    "sha256": "5d1766f9cdb1f31b848c34f465638c45db231791d69e648048bd354765b3a4c9",
+    "url": "https://studio.blender.org/download-source/files/28/28c5879fc2774f21afc627b72a6a7345/28c5879fc2774f21afc627b72a6a7345.zip?download=1"
+  },
+  "spring_fx": {
+    "id": "spring_fx",
+    "path": "pool/raw/film_stem_pack/spring_fx.zip",
+    "bytes": 110981419,
+    "sha256": "2f4ead918c49bf87efc11fb348534552b773df6278de7ee5d1ed54cc5ad25ba1",
+    "url": "https://studio.blender.org/download-source/files/b6/b63f4d59017f44e393dae0bdfd48a797/b63f4d59017f44e393dae0bdfd48a797.zip?download=1"
+  },
+  "tos_me": {
+    "id": "tos_me",
+    "path": "pool/raw/film_me/tos_me.aif",
+    "bytes": 211392550,
+    "sha256": "ba05dc3ae9f869170819ef9f74401e6c01ccc4afa9e8c926a076bea7b29741e0",
+    "url": "https://download.blender.org/demo/movies/ToS/TOS_MUSIC+FX_NO_DIALOGUE.aif"
+  },
+  "tos_mix": {
+    "id": "tos_mix",
+    "path": "pool/raw/film_mix/tos_mix.aif",
+    "bytes": 211392550,
+    "sha256": "b4384d67647237d4a92915187caf1b8bded342d0d5c49cb19ff13aae1c602ac8",
+    "url": "https://download.blender.org/demo/movies/ToS/TOS_DVDSTEREOMIX.aif"
+  },
+  "ubuntu_14_27": {
+    "id": "ubuntu_14_27",
+    "path": "pool/raw/podcast/ubuntu_14_27.mp3",
+    "bytes": 28825030,
+    "sha256": "8eb5d4a4d3b2bac0dec626d8a29f58ef15415802a32e75fa2a1a149c4ba38d6c",
+    "url": "https://static.ubuntupodcast.org/ubuntupodcast/s14/e27/ubuntupodcast_s14e27.mp3"
+  },
+  "ubuntu_14_28": {
+    "id": "ubuntu_14_28",
+    "path": "pool/raw/podcast/ubuntu_14_28.mp3",
+    "bytes": 28604553,
+    "sha256": "42ef334e4a9359f6162c9c3e651dee3e98120f9d9ddb0ca24b739bd64398e8e4",
+    "url": "https://static.ubuntupodcast.org/ubuntupodcast/s14/e28/ubuntupodcast_s14e28.mp3"
+  },
+  "ubuntu_14_29": {
+    "id": "ubuntu_14_29",
+    "path": "pool/raw/podcast/ubuntu_14_29.mp3",
+    "bytes": 31408523,
+    "sha256": "cf59de2c0994114affd19614b9e456e76af7363d7ca2074ac14d36d65208f527",
+    "url": "https://static.ubuntupodcast.org/ubuntupodcast/s14/e29/ubuntupodcast_s14e29.mp3"
+  },
+  "ubuntu_14_30": {
+    "id": "ubuntu_14_30",
+    "path": "pool/raw/podcast/ubuntu_14_30.mp3",
+    "bytes": 31433619,
+    "sha256": "063cfe433f1e636b3785a06fcf709a1c4a2416658808fa54d2a598900f1281f4",
+    "url": "https://static.ubuntupodcast.org/ubuntupodcast/s14/e30/ubuntupodcast_s14e30.mp3"
+  }
+}

@@ -1,0 +1,7 @@
+# Keep release checksums valid on all systems, including pre-existing CSV and CMD line endings.
+* -text
+# Hydrate full binary files with Git LFS if distributing through a repository.
+pool/raw/** filter=lfs diff=lfs merge=lfs -text
+pool/prepared/** filter=lfs diff=lfs merge=lfs -text
+runs/*/audio/** filter=lfs diff=lfs merge=lfs -text
+tools/quality_model/*.onnx filter=lfs diff=lfs merge=lfs -text

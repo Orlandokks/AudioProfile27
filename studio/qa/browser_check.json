@@ -1,0 +1,37 @@
+{
+  "desktop": {
+    "rows": 23,
+    "assets": 844,
+    "waveBins": 144,
+    "samples": 368
+  },
+  "mobile": {
+    "width": 390,
+    "content": 390
+  },
+  "uploaded": "up_6212df4820c0f38bb0c5b3a8_instrumental",
+  "duplicateReused": true,
+  "fileEntry": [
+    "进入工作台",
+    "扩充样本试听",
+    "首批样本试听"
+  ],
+  "videoAsset": "up_bafd9e076181eda2eb1c2304_film_mix",
+  "videoJob": "studio_20261130_031443_a9a7a3",
+  "job": "studio_20261130_031408_79a92b",
+  "download_hash": "76ba6f348d747f2ccc5ab643a4c41626e3967e68f8c782f7cc2d985d92c35cfc",
+  "recipe_hash": "e6f4f70dd742f9173ea10d2949a984117ddf13025e26ccf44560a1f658b1264b",
+  "playhead": 0.253344,
+  "range_http_status": 206,
+  "too_short_message": "第 27 行的「连续长音乐」缺少可用的 301 秒连续片段。可增加素材、缩短该行可调时长，或改为自动选材。",
+  "untrusted_write_status": 403,
+  "video_seconds": 55.0,
+  "replayed_identically": true,
+  "generated_qa": {
+    "expected": 1,
+    "passed": 1,
+    "errors": [],
+    "device_profile_measured": false
+  },
+  "tested_separately": true
+}

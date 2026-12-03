@@ -1,0 +1,13 @@
+name: audio-profile27
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - ffmpeg>=6,<9
+  - pip
+  - pip:
+      - numpy==1.26.4
+      - soundfile==0.13.1
+      - "onnxruntime==1.32.0; sys_platform != 'darwin' or platform_machine != 'x86_64'"
+      - "onnxruntime==1.19.2; sys_platform == 'darwin' and platform_machine == 'x86_64'"

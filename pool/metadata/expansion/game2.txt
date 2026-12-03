@@ -1,0 +1,1123 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML+RDFa 1.0//EN"
+  "http://www.w3.org/MarkUp/DTD/xhtml-rdfa-1.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" version="XHTML+RDFa 1.0" dir="ltr"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/terms/"
+  xmlns:foaf="http://xmlns.com/foaf/0.1/"
+  xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+  xmlns:sioc="http://rdfs.org/sioc/ns#"
+  xmlns:sioct="http://rdfs.org/sioc/types#"
+  xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+  xmlns:xsd="http://www.w3.org/2001/XMLSchema#">
+
+<head profile="http://www.w3.org/1999/xhtml/vocab">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="shortcut icon" href="https://opengameart.org/sites/all/themes/oga/opengameart2_favicon.ico" type="image/vnd.microsoft.icon" />
+<meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible" />
+<meta name="description" content="Beware, these are seriously catchy! Works especially well with lighthearted platformers. Seamlessly looping. Both OGG and WAV versions available!" />
+<meta name="generator" content="Drupal 7 (http://drupal.org)" />
+<link rel="canonical" href="https://opengameart.org/content/4-chiptunes-adventure" />
+<link rel="shortlink" href="https://opengameart.org/node/74001" />
+<meta property="og:site_name" content="OpenGameArt.org" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://opengameart.org/content/4-chiptunes-adventure" />
+<meta property="og:title" content="4 Chiptunes (Adventure)" />
+<meta property="og:description" content="Beware, these are seriously catchy! Works especially well with lighthearted platformers. Seamlessly looping. Both OGG and WAV versions available!" />
+<meta property="og:updated_time" content="2025-11-18T08:29:20-08:00" />
+<meta property="og:image" content="https://opengameart.org/sites/default/files/styles/audio_with_background/public/audio_preview/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%201.%20Stage%201.ogg.png" />
+<meta property="article:published_time" content="2017-05-26T02:19:48-07:00" />
+<meta property="article:modified_time" content="2025-11-18T08:29:20-08:00" />
+<meta name="dcterms.title" content="4 Chiptunes (Adventure)" />
+<meta name="dcterms.creator" content="SubspaceAudio" />
+<meta name="dcterms.description" content="Beware, these are seriously catchy! Works especially well with lighthearted platformers. Seamlessly looping. Both OGG and WAV versions available!" />
+<meta name="dcterms.publisher" content="OpenGameArt.org" />
+<meta name="dcterms.date" content="2017-05-26T02:19-07:00" />
+<meta name="dcterms.type" content="Sound" />
+<meta name="dcterms.format" content="text/html" />
+  <title>4 Chiptunes (Adventure) | OpenGameArt.org</title>
+  <style type="text/css" media="all">
+@import url("https://opengameart.org/modules/system/system.base.css?to8ytr");
+@import url("https://opengameart.org/modules/system/system.menus.css?to8ytr");
+@import url("https://opengameart.org/modules/system/system.messages.css?to8ytr");
+@import url("https://opengameart.org/modules/system/system.theme.css?to8ytr");
+</style>
+<style type="text/css" media="all">
+@import url("https://opengameart.org/sites/all/modules/comment_notify/comment_notify.css?to8ytr");
+@import url("https://opengameart.org/modules/comment/comment.css?to8ytr");
+@import url("https://opengameart.org/modules/field/theme/field.css?to8ytr");
+@import url("https://opengameart.org/sites/all/modules/logintoboggan/logintoboggan.css?to8ytr");
+@import url("https://opengameart.org/modules/node/node.css?to8ytr");
+@import url("https://opengameart.org/modules/search/search.css?to8ytr");
+@import url("https://opengameart.org/modules/user/user.css?to8ytr");
+@import url("https://opengameart.org/modules/forum/forum.css?to8ytr");
+@import url("https://opengameart.org/sites/all/modules/views/css/views.css?to8ytr");
+</style>
+<style type="text/css" media="all">
+@import url("https://opengameart.org/sites/all/modules/ctools/css/ctools.css?to8ytr");
+@import url("https://opengameart.org/sites/all/modules/oga/cctag/cctag.css?to8ytr");
+@import url("https://opengameart.org/sites/all/modules/oga/lightbox/css/jquery.lightbox-0.5.css?to8ytr");
+@import url("https://opengameart.org/sites/all/modules/compact_forms/compact_forms.css?to8ytr");
+@import url("https://opengameart.org/sites/all/modules/ds/layouts/ds_3col_stacked_fluid/ds_3col_stacked_fluid.css?to8ytr");
+@import url("https://opengameart.org/sites/all/modules/ds/layouts/ds_2col_stacked/ds_2col_stacked.css?to8ytr");
+</style>
+<style type="text/css" media="all">
+@import url("https://opengameart.org/sites/all/themes/oga/oga_theme.css?to8ytr");
+@import url("https://opengameart.org/sites/all/themes/oga/oga_no_side_bar/oga_theme_no_side_bar.css?to8ytr");
+</style>
+  <script type="text/javascript" src="https://opengameart.org/misc/jquery.js?v=1.4.4"></script>
+<script type="text/javascript" src="https://opengameart.org/misc/jquery-extend-3.4.0.js?v=1.4.4"></script>
+<script type="text/javascript" src="https://opengameart.org/misc/jquery-html-prefilter-3.5.0-backport.js?v=1.4.4"></script>
+<script type="text/javascript" src="https://opengameart.org/misc/jquery.once.js?v=1.2"></script>
+<script type="text/javascript" src="https://opengameart.org/misc/drupal.js?to8ytr"></script>
+<script type="text/javascript" src="https://opengameart.org/misc/jquery.cookie.js?v=1.0"></script>
+<script type="text/javascript" src="https://opengameart.org/misc/form-single-submit.js?v=7.103"></script>
+<script type="text/javascript" src="https://opengameart.org/sites/all/modules/entityreference/js/entityreference.js?to8ytr"></script>
+<script type="text/javascript" src="https://opengameart.org/sites/all/modules/authcache/authcache.js?to8ytr"></script>
+<script type="text/javascript" src="https://opengameart.org/sites/all/modules/oga/lightbox/js/jquery.lightbox-0.5.js?to8ytr"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+var lightbox_path="/sites/all/modules/oga/lightbox";jQuery(document).ready(function () { jQuery("a.preview-lightbox").lightBox(); });
+//--><!]]>
+</script>
+<script type="text/javascript" src="https://opengameart.org/sites/all/modules/compact_forms/compact_forms.js?to8ytr"></script>
+<script type="text/javascript" src="https://opengameart.org/sites/all/modules/oga/ajax_dlcount/ajax_dlcount.js?to8ytr"></script>
+<script type="text/javascript" src="https://opengameart.org/sites/all/themes/oga/oga_theme.js?to8ytr"></script>
+<script type="text/javascript">
+<!--//--><![CDATA[//><!--
+jQuery.extend(Drupal.settings, {"basePath":"\/","pathPrefix":"","setHasJsCookie":0,"ajaxPageState":{"theme":"oga_theme_no_side_bar","theme_token":"yNeokwta0SZVMYE2HLWeCbtB43OirMSqV2v-mgBtv0k","js":{"misc\/jquery.js":1,"misc\/jquery-extend-3.4.0.js":1,"misc\/jquery-html-prefilter-3.5.0-backport.js":1,"misc\/jquery.once.js":1,"misc\/drupal.js":1,"misc\/jquery.cookie.js":1,"misc\/form-single-submit.js":1,"sites\/all\/modules\/entityreference\/js\/entityreference.js":1,"sites\/all\/modules\/authcache\/authcache.js":1,"sites\/all\/modules\/oga\/lightbox\/js\/jquery.lightbox-0.5.js":1,"0":1,"sites\/all\/modules\/compact_forms\/compact_forms.js":1,"sites\/all\/modules\/oga\/ajax_dlcount\/ajax_dlcount.js":1,"sites\/all\/themes\/oga\/oga_theme.js":1},"css":{"modules\/system\/system.base.css":1,"modules\/system\/system.menus.css":1,"modules\/system\/system.messages.css":1,"modules\/system\/system.theme.css":1,"sites\/all\/modules\/comment_notify\/comment_notify.css":1,"modules\/comment\/comment.css":1,"modules\/field\/theme\/field.css":1,"sites\/all\/modules\/logintoboggan\/logintoboggan.css":1,"modules\/node\/node.css":1,"modules\/search\/search.css":1,"modules\/user\/user.css":1,"modules\/forum\/forum.css":1,"sites\/all\/modules\/views\/css\/views.css":1,"sites\/all\/modules\/ctools\/css\/ctools.css":1,"sites\/all\/modules\/oga\/cctag\/cctag.css":1,"sites\/all\/modules\/oga\/lightbox\/css\/jquery.lightbox-0.5.css":1,"sites\/all\/modules\/compact_forms\/compact_forms.css":1,"sites\/all\/modules\/ds\/layouts\/ds_3col_stacked_fluid\/ds_3col_stacked_fluid.css":1,"sites\/all\/modules\/ds\/layouts\/ds_2col_stacked\/ds_2col_stacked.css":1,"sites\/all\/themes\/oga\/oga_theme.css":1,"sites\/all\/themes\/oga\/oga_no_side_bar\/oga_theme_no_side_bar.css":1}},"authcache":{"q":"node\/74001","cp":{"path":"\/","domain":".opengameart.org","secure":true},"cl":23.148148148148},"compactForms":{"forms":["user-login-form"],"stars":2},"urlIsAjaxTrusted":{"\/art-search":true,"\/content\/4-chiptunes-adventure?destination=node\/74001":true}});
+//--><!]]>
+</script>
+</head>
+<body class="html not-front not-logged-in no-sidebars page-node page-node- page-node-74001 node-type-art domain-opengameart-org" >
+  <div id="skip-link">
+    <a href="#main-content" class="element-invisible element-focusable">Skip to main content</a>
+  </div>
+    
+<noscript><style>
+node_art_form_group_author_information {
+  display: block !important;
+}
+</style></noscript>
+
+<div id='page'>
+  <div id='topright'>  <div class="region region-topright">
+    <div id="block-user-login" class="block block-user">
+
+    <h2>User login</h2>
+  
+  <div class="content">
+    <form action="/content/4-chiptunes-adventure?destination=node/74001" method="post" id="user-login-form" accept-charset="UTF-8"><div><div class="form-item form-type-textfield form-item-name">
+  <label for="edit-name">Username or e-mail <span class="form-required" title="This field is required.">*</span></label>
+ <input type="text" id="edit-name" name="name" value="" size="15" maxlength="60" class="form-text required" />
+</div>
+<div class="form-item form-type-password form-item-pass">
+  <label for="edit-pass">Password <span class="form-required" title="This field is required.">*</span></label>
+ <input type="password" id="edit-pass" name="pass" size="15" maxlength="128" class="form-text required" />
+</div>
+<div class="item-list"><ul><li class="first"><a href="/user/register" title="Create a new user account.">Create new account</a></li>
+<li class="last"><a href="/user/password" title="Request new password via e-mail.">Request new password</a></li>
+</ul></div><input type="hidden" name="form_build_id" value="form-xUefvwX3j0psu-skpd5S_LQbHXzy6jlYXl9Q32VtVqU" />
+<input type="hidden" name="form_id" value="user_login_block" />
+<div class="form-actions form-wrapper" id="edit-actions"><input type="submit" id="edit-submit" name="op" value="Log in" class="form-submit" /></div></div></form>  </div>
+</div>
+<div id="block-oga-register" class="block block-oga">
+
+    
+  <div class="content">
+    <a href='#' onclick='window.location="/user/register?human=1"'>Register</a>  </div>
+</div>
+  </div>
+</div>
+  <a href='/' id='maintitle'></a>
+
+  <div id='menubar'>
+      <div class="region region-menubar">
+    <div id="block-menu-block-menubar" class="block block-menu-block">
+
+    
+  <div class="content">
+    <div class="menu-block-wrapper menu-block-menubar menu-name-main-menu parent-mlid-0 menu-level-1">
+  <ul class="menu"><li class="first leaf menu-mlid-173"><a href="/">Home</a></li>
+<li class="expanded menu-mlid-486"><a href="/latest" title="">Browse</a><ul class="menu"><li class="first leaf menu-mlid-487"><a href="/art-search-advanced?keys=&amp;field_art_type_tid%5B%5D=9&amp;sort_by=count&amp;sort_order=DESC" title="Browse Popular 2d Art">2D Art</a></li>
+<li class="leaf menu-mlid-488"><a href="/art-search-advanced?keys=&amp;field_art_type_tid%5B%5D=10&amp;sort_by=count&amp;sort_order=DESC" title="Browse popular 3D art">3D Art</a></li>
+<li class="leaf menu-mlid-1819"><a href="/art-search-advanced?keys=&amp;field_art_type_tid%5B%5D=7273&amp;sort_by=count&amp;sort_order=DESC" title="Browse popular concept art">Concept Art</a></li>
+<li class="leaf menu-mlid-492"><a href="/art-search-advanced?keys=&amp;field_art_type_tid%5B%5D=14&amp;sort_by=count&amp;sort_order=DESC" title="Browse popular textures">Textures</a></li>
+<li class="leaf menu-mlid-490"><a href="/art-search-advanced?keys=&amp;field_art_type_tid%5B%5D=12&amp;sort_by=count&amp;sort_order=DESC" title="Browse popular music">Music</a></li>
+<li class="leaf menu-mlid-491"><a href="/art-search-advanced?keys=&amp;field_art_type_tid%5B%5D=13&amp;sort_by=count&amp;sort_order=DESC" title="Browse popular sound effects">Sound Effects</a></li>
+<li class="leaf menu-mlid-489"><a href="/art-search-advanced?keys=&amp;field_art_type_tid%5B%5D=11&amp;sort_by=count&amp;sort_order=DESC" title="Browse popular documents">Documents</a></li>
+<li class="last leaf menu-mlid-1464"><a href="/forums/featured-tutorials" title="">Featured Tutorials</a></li>
+</ul></li>
+<li class="leaf menu-mlid-485"><a href="/node/add/art" title="">Submit Art</a></li>
+<li class="expanded menu-mlid-1059"><a href="/collections">Collect</a><ul class="menu"><li class="first leaf menu-mlid-1060"><a href="/my-collections">My Collections</a></li>
+<li class="last leaf menu-mlid-1062"><a href="/collections" title="">Art Collections</a></li>
+</ul></li>
+<li class="expanded menu-mlid-322"><a href="/forums/art-discussion">Forums</a></li>
+<li class="leaf menu-mlid-673"><a href="/content/faq" title="Frequently Asked Questions">FAQ</a></li>
+<li class="expanded menu-mlid-2335"><a href="/leaderboards/total" title="">Leaderboards</a><ul class="menu"><li class="first expanded menu-mlid-2343"><a href="/leaderboards/total" title="">All Time</a><ul class="menu"><li class="first leaf menu-mlid-2336"><a href="/leaderboards/total" title="">Total Points</a></li>
+<li class="leaf menu-mlid-2338"><a href="/leaderboards/comments" title="">Comments</a></li>
+<li class="leaf menu-mlid-2337"><a href="/leaderboards/favorites" title="">Favorites (All)</a></li>
+<li class="leaf menu-mlid-2344"><a href="/leaderboards/2d" title="">Favorites (2D)</a></li>
+<li class="leaf menu-mlid-2345"><a href="/leaderboards/3d" title="">Favorites (3D)</a></li>
+<li class="leaf menu-mlid-2346"><a href="/leaderboards/concept" title="">Favorites (Concept Art)</a></li>
+<li class="leaf menu-mlid-2347"><a href="/leaderboards/music" title="">Favorites (Music)</a></li>
+<li class="leaf menu-mlid-2348"><a href="/leaderboards/sound" title="">Favorites (Sound)</a></li>
+<li class="last leaf menu-mlid-2349"><a href="/leaderboards/textures" title="">Favorites (Textures)</a></li>
+</ul></li>
+<li class="last expanded menu-mlid-2350"><a href="/weekly-leaderboards/total" title="">Weekly</a><ul class="menu"><li class="first leaf menu-mlid-2351"><a href="/weekly-leaderboards/total" title="">Total Points</a></li>
+<li class="leaf menu-mlid-2352"><a href="/weekly-leaderboards/comments" title="">Comments</a></li>
+<li class="leaf menu-mlid-2353"><a href="/weekly-leaderboards/favorites" title="">Favorites (All)</a></li>
+<li class="leaf menu-mlid-2354"><a href="/weekly-leaderboards/2d" title="">Favorites (2D)</a></li>
+<li class="leaf menu-mlid-2355"><a href="/weekly-leaderboards/3d" title="">Favorites (3D)</a></li>
+<li class="leaf menu-mlid-2356"><a href="/weekly-leaderboards/concept" title="">Favorites (Concept Art)</a></li>
+<li class="leaf menu-mlid-2357"><a href="/weekly-leaderboards/music" title="">Favorites (Music)</a></li>
+<li class="leaf menu-mlid-2358"><a href="/weekly-leaderboards/sound" title="">Favorites (Sound)</a></li>
+<li class="last leaf menu-mlid-2359"><a href="/weekly-leaderboards/textures" title="">Favorites (Textures)</a></li>
+</ul></li>
+</ul></li>
+<li class="last leaf menu-mlid-3683"><a href="https://www.patreon.com/opengameart" title="">❤ Donate</a></li>
+</ul></div>
+  </div>
+</div>
+<div id="block-block-5" class="block block-block">
+
+    
+  <div class="content">
+    <a href='/'><img src='/sites/default/files/archive/sara-logo.png' title='Sara' /></a>  </div>
+</div>
+  </div>
+    <div id='menubar-right'>
+        <div class="region region-menubar-right">
+    <div id="block-views-exp-art-search-art" class="block block-views">
+
+    
+  <div class="content">
+    <form action="/art-search" method="get" id="views-exposed-form-art-search-art" accept-charset="UTF-8"><div><div class="views-exposed-form">
+  <div class="views-exposed-widgets clearfix">
+          <div id="edit-keys-wrapper" class="views-exposed-widget views-widget-filter-keys">
+                  <label for="edit-keys">
+            Search          </label>
+                        <div class="views-widget">
+          <div class="form-item form-type-textfield form-item-keys">
+ <input title="Enter the terms you wish to search for." type="text" id="edit-keys" name="keys" value="" size="15" maxlength="128" class="form-text" />
+</div>
+        </div>
+              </div>
+                    <div class="views-exposed-widget views-submit-button">
+      <input type="submit" id="edit-submit-art" value="Search" class="form-submit" />    </div>
+      </div>
+</div>
+</div></form>  </div>
+</div>
+  </div>
+    </div>
+  </div>
+
+  <div id='maincontent'>
+    <div id='right' class='nosidebar'>
+            
+            <div class='tabs'></div>
+            
+                    <div class="region region-content">
+    <div id="block-system-main" class="block block-system">
+
+    
+  <div class="content">
+    <div class="ds-2col-stacked node node-art view-mode-full clearfix">
+
+  
+      <div class="group-header">
+      <div class="field field-name-title field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even" property="dc:title"><h2>4 Chiptunes (Adventure)</h2></div></div></div>    </div>
+  
+      <div class="group-left left-column">
+      <div class="field field-name-author-submitter field-type-ds field-label-above"><div class="field-label">Author:&nbsp;</div><div class="field-items"><div class="field-item even"><span class='username'><a href="/users/subspaceaudio">SubspaceAudio</a></span></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">Friday, May 26, 2017 - 02:19</div></div></div><div class="field field-name-field-art-type field-type-taxonomy-term-reference field-label-above"><div class="field-label">Art Type:&nbsp;</div><div class="field-items"><div class="field-item even"><a href="/art-search-advanced?field_art_type_tid%5B%5D=12" typeof="skos:Concept" property="rdfs:label skos:prefLabel" datatype="">Music</a></div></div></div><div class="field field-name-field-art-tags field-type-taxonomy-term-reference field-label-above"><div class="field-label">Tags:&nbsp;</div><div class="field-items"><div class="field-item even"><a href="/art-search-advanced?field_art_tags_tid=chiptune" typeof="skos:Concept" property="rdfs:label skos:prefLabel" datatype="">chiptune</a></div><div class="field-item odd"><a href="/art-search-advanced?field_art_tags_tid=retro" typeof="skos:Concept" property="rdfs:label skos:prefLabel" datatype="">retro</a></div><div class="field-item even"><a href="/art-search-advanced?field_art_tags_tid=NES" typeof="skos:Concept" property="rdfs:label skos:prefLabel" datatype="">NES</a></div><div class="field-item odd"><a href="/art-search-advanced?field_art_tags_tid=snes" typeof="skos:Concept" property="rdfs:label skos:prefLabel" datatype="">snes</a></div><div class="field-item even"><a href="/art-search-advanced?field_art_tags_tid=C64" typeof="skos:Concept" property="rdfs:label skos:prefLabel" datatype="">C64</a></div><div class="field-item odd"><a href="/art-search-advanced?field_art_tags_tid=Amiga" typeof="skos:Concept" property="rdfs:label skos:prefLabel" datatype="">Amiga</a></div><div class="field-item even"><a href="/art-search-advanced?field_art_tags_tid=Platformer" typeof="skos:Concept" property="rdfs:label skos:prefLabel" datatype="">Platformer</a></div><div class="field-item odd"><a href="/art-search-advanced?field_art_tags_tid=adventure" typeof="skos:Concept" property="rdfs:label skos:prefLabel" datatype="">adventure</a></div></div></div><div class="field field-name-field-art-licenses field-type-taxonomy-term-reference field-label-above"><div class="field-label">License(s):&nbsp;</div><div class="field-items"><div class="field-item even"><div class='license-icon'><a href='http://creativecommons.org/publicdomain/zero/1.0/' target='_blank'><img src='https://opengameart.org/sites/default/files/license_images/cc0.png' alt='' title=''><div class='license-name'>CC0</div></a></div></div></div></div><div class="field field-name-collect field-type-ds field-label-above"><div class="field-label">Collections:&nbsp;</div><div class="field-items"><div class="field-item even"><div class='collect-container'><ul><li><a href="/content/8-bit-stuff">8 bit stuff</a></li><li><a href="/content/adventure-1">adventure</a></li><li><a href="/content/bgm">BGM</a></li><li><a href="/content/cafe-0">Cafe</a></li><li><a href="/content/cc0-retro-music">CC0 - Retro Music</a></li><li><a href="/content/cc0-search">CC0 search</a></li><li><a href="/content/cf-inspiration">CF Inspiration</a></li><li><a href="/content/chiptune-1">Chiptune</a></li><li><a href="/content/egg-hunter-collection">Egg Hunter collection</a></li><li><a href="/content/galactagirl">Galactagirl</a></li><li><a href="/content/game-music-and-asset-ideas">Game Music and Asset Ideas</a></li><li><a href="/content/goblin-adventure">Goblin Adventure</a></li><li><a href="/content/heritage-inventory">Heritage Inventory</a></li><li><a href="/content/hype">Hype</a></li><li><a href="/content/match-3-game">Match 3 Game</a></li><li><a href="/content/mega-man-clone">Mega Man Clone</a></li><li><a href="/content/menu-2">Menu</a></li><li><a href="/content/music-7">Music</a></li><li><a href="/content/music-8">Music</a></li><li><a href="/content/music-i-may-use">Music I May Use</a></li><li><a href="/content/music-8-16bit">music-8-16bit</a></li><li><a href="/content/nice-chiptunes">Nice Chiptunes</a></li><li><a href="/content/opengameart-spring-2020">OpenGameArt Spring 2020</a></li><li><a href="/content/pixel-art-11">pixel art</a></li><li><a href="/content/platformer-game-project">Platformer Game Project</a></li><li><a href="/content/qnd001-assets">QnD001 Assets</a></li><li><a href="/content/salivs-summer-uoga-jam-3">Saliv&#039;s Summer uOGA Jam 3</a></li><li><a href="/content/sandwich-platformer-assets-used">Sandwich Platformer Assets Used</a></li><li><a href="/content/seeks-collection-of-cool-cuts">Seeks&#039; Collection of Cool Cuts</a></li><li><a href="/content/snotboy">Snotboy</a></li><li><a href="/content/thing-game-assets">Thing game assets?</a></li><li><a href="/content/witch-shop">Witch Shop</a></li><li><a href="/content/yonder-girl">YONDER GIRL</a></li></ul></div></div></div></div><div class="field field-name-favorites field-type-ds field-label-inline clearfix"><div class="field-label">Favorites:&nbsp;</div><div class="field-items"><div class="field-item even">177</div></div></div>    </div>
+  
+      <div class="group-right right-column">
+      <div class="field field-name-field-art-preview field-type-file field-label-above"><div class="field-label">Preview:&nbsp;</div><div class="field-items"><div class="field-item even"><div class='art_preview_multiple audio-preview' data-display-type='art_preview_multiple'><div class='audio-preview-container display-type-medium'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/medium/public/audio_preview/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%201.%20Stage%201.ogg.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%201.%20Stage%201.ogg' data-mp3-url='https://opengameart.org/sites/default/files/audio_preview/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%201.%20Stage%201.ogg.mp3'></div></div></div></div><div class="field-item odd"><div class='art_preview_multiple audio-preview' data-display-type='art_preview_multiple'><div class='audio-preview-container display-type-medium'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/medium/public/audio_preview/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%202.%20Stage%202.ogg.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%202.%20Stage%202.ogg' data-mp3-url='https://opengameart.org/sites/default/files/audio_preview/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%202.%20Stage%202.ogg.mp3'></div></div></div></div><div class="field-item even"><div class='art_preview_multiple audio-preview' data-display-type='art_preview_multiple'><div class='audio-preview-container display-type-medium'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/medium/public/audio_preview/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%203.%20Boss%20Fight.ogg.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%203.%20Boss%20Fight.ogg' data-mp3-url='https://opengameart.org/sites/default/files/audio_preview/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%203.%20Boss%20Fight.ogg.mp3'></div></div></div></div><div class="field-item odd"><div class='art_preview_multiple audio-preview' data-display-type='art_preview_multiple'><div class='audio-preview-container display-type-medium'><img class='audio-image' src='https://opengameart.org/sites/default/files/styles/medium/public/audio_preview/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%204.%20Stage%20Select.ogg.png'><div class='play-button' data-ogg-url='https://opengameart.org/sites/default/files/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%204.%20Stage%20Select.ogg' data-mp3-url='https://opengameart.org/sites/default/files/audio_preview/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%204.%20Stage%20Select.ogg.mp3'></div></div></div></div></div></div><div class="field field-name-body field-type-text-with-summary field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Beware, these are seriously catchy! Works especially well with lighthearted platformers. Seamlessly looping. Both OGG and WAV versions available!</p>
+<p> </p>
+<p>This music is part of the 400 Indie Game Music Loops pack available from:<br /><a href="https://subspaceaudio.itch.io/indie-game-music-loops">https://subspaceaudio.itch.io/indie-game-music-loops</a></p>
+<p>If you also need sound effects for your game, there's the gigantic 1000 Retro Sound Effects pack available from itch.io:<br /><a href="https://subspaceaudio.itch.io/1000-retro-sound-effects">https://subspaceaudio.itch.io/1000-retro-sound-effects</a></p>
+<p>Want to get SERIOUS about sound effects?<br />There's also the astronomical 6000 Retro Sound Effects collection available from itch.io to cover all your retro sound needs for life:</p>
+<p><a href="https://subspaceaudio.itch.io/6000-retro-sound-effects">https://subspaceaudio.itch.io/6000-retro-sound-effects</a></p>
+<p> </p>
+<p>Thanks for listening!</p>
+</div></div></div><div class="field field-name-field-art-files field-type-file field-label-above"><div class="field-label">File(s):&nbsp;</div><div class="field-items"><div class="field-item even"><span class="file"><img class="file-icon" alt="Juhani Junkala [Chiptune Adventures] OGG.zip" title="application/zip" src="/modules/file/icons/package-x-generic.png" /> <a href="https://opengameart.org/sites/default/files/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%20OGG.zip" type="application/zip; length=8103420" data-fid="97385" target="_blank" download="Juhani Junkala [Chiptune Adventures] OGG.zip">Juhani Junkala [Chiptune Adventures] OGG.zip</a> 8.1 Mb <span class="dlcount">[<span class="dlcount-number" id="dlcount-97385">6436</span> download(s)]</span></span></div><div class="field-item odd"><span class="file"><img class="file-icon" alt="Juhani Junkala [Chiptune Adventures] WAV.zip" title="application/zip" src="/modules/file/icons/package-x-generic.png" /> <a href="https://opengameart.org/sites/default/files/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%20WAV.zip" type="application/zip; length=32145935" data-fid="97386" target="_blank" download="Juhani Junkala [Chiptune Adventures] WAV.zip">Juhani Junkala [Chiptune Adventures] WAV.zip</a> 32.1 Mb <span class="dlcount">[<span class="dlcount-number" id="dlcount-97386">6586</span> download(s)]</span></span></div></div></div><ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  
+      <div class="group-footer">
+      <div id="comments" class="comment-wrapper">
+          <h2 class="title">Comments</h2>
+      
+  <a id="comment-59454"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/ericdl" title="View user profile." class="username" xml:lang="" about="/users/ericdl" typeof="sioc:UserAccount" property="foaf:name" datatype="">ericdl</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 10 years 7 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">05/27/2017 - 16:07</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Great work, thank you!</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-59470"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/chasersgaming" title="View user profile." class="username" xml:lang="" about="/users/chasersgaming" typeof="sioc:UserAccount" property="foaf:name" datatype="">Chasersgaming</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 12 years 2 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">05/28/2017 - 10:34</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div><div class="field field-name-ds-user-picture field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><a href="/users/chasersgaming"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_48x48/public/pictures/picture-17586-1563224485.png?itok=8eoAHHyx" alt="Chasersgaming&#039;s picture" title="Chasersgaming&#039;s picture" /></a></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>I love these, this is fantastic stuff, great job, and thanks for sharing CCO. :)</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-59510"></a>
+<div class="ds-3col-stacked-fluid comment comment-by-node-author view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/subspaceaudio" title="View user profile." class="username" xml:lang="" about="/users/subspaceaudio" typeof="sioc:UserAccount" property="foaf:name" datatype="">SubspaceAudio</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 11 years 4 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">05/30/2017 - 09:58</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Thanks for the feedback! I hope you find these useful.</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-59559"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/amaweks" title="View user profile." class="username" xml:lang="" about="/users/amaweks" typeof="sioc:UserAccount" property="foaf:name" datatype="">Amaweks</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 9 years 6 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">06/01/2017 - 05:31</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div><div class="field field-name-ds-user-picture field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><a href="/users/amaweks"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_48x48/public/pictures/picture-46305-1495019337.png?itok=YtcL-Q7A" alt="Amaweks&#039;s picture" title="Amaweks&#039;s picture" /></a></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Fantastic, loved this chipotunes of your, gongratulations! A love these short 8 bit loops. Even been shorter the're catch and have a nice progression. When i hear all i can Think is that they match with one of my latest pixel art pack: <a href="https://opengameart.org/content/8-color-full-game-sprite-tiles">https://opengameart.org/content/8-color-full-game-sprite-tiles</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-59567"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/sauware" title="View user profile." class="username" xml:lang="" about="/users/sauware" typeof="sioc:UserAccount" property="foaf:name" datatype="">sauware</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 9 years 6 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">06/01/2017 - 20:04</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>What programs do you use?</p>
+<p>Great work!!!</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-60146"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/hr78" title="View user profile." class="username" xml:lang="" about="/users/hr78" typeof="sioc:UserAccount" property="foaf:name" datatype="">HR78</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 11 years 7 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">07/03/2017 - 13:03</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div><div class="field field-name-ds-user-picture field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><a href="/users/hr78"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_48x48/public/pictures/picture-23141-1641560896.png?itok=G2wrC9Ze" alt="HR78&#039;s picture" title="HR78&#039;s picture" /></a></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Thanks a lot for sharing!</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-64970"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/genderfreak" title="View user profile." class="username" xml:lang="" about="/users/genderfreak" typeof="sioc:UserAccount" property="foaf:name" datatype="">genderfreak</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 9 years 4 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">12/28/2017 - 13:05</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>These are some neat chiptunes</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-67687"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/dafu" title="View user profile." class="username" xml:lang="" about="/users/dafu" typeof="sioc:UserAccount" property="foaf:name" datatype="">dafu</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 11 years 11 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">04/05/2018 - 19:45</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Fantastic music!</p>
+<p>Used 2 of the tracks in this WebGL game:</p>
+<p><a href="https://pixeltrollgames.itch.io/brickbust">https://pixeltrollgames.itch.io/brickbust</a></p>
+<p>Thank you!</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-68680"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/mikedabomb" title="View user profile." class="username" xml:lang="" about="/users/mikedabomb" typeof="sioc:UserAccount" property="foaf:name" datatype="">MikeDaBomb</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 8 years 6 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">05/13/2018 - 18:39</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div><div class="field field-name-ds-user-picture field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><a href="/users/mikedabomb"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_48x48/public/pictures/picture-56249-1526261100.png?itok=KJk0yeAE" alt="MikeDaBomb&#039;s picture" title="MikeDaBomb&#039;s picture" /></a></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>I really like your soundtracks, Juhani Junkala.</p>
+<p>I used a few of your songs in a short game I made for a school project.</p>
+<p><a href="https://radrockmike.itch.io/spaceman-class-project">https://radrockmike.itch.io/spaceman-class-project</a></p>
+<p>And recently, I decided to take part in a casual game jam and used a couple of your songs in that project.</p>
+<p><a href="https://radrockmike.itch.io/radical-enforcer-x">https://radrockmike.itch.io/radical-enforcer-x</a></p>
+<p>They're both free games of course, more like demos since they're short...</p>
+<p>Thought I'd finally get around to creating an account here lol. I really am a big fan of your music you upload here and on youtube, I've actually taken the time to listen through everything you've posted. Keep it up, man! I really mean it, your songs are amazing, especially the chiptune/8 bit inspired ones. Its truly an honor to have CCO licensed pieces to play around with, especially from an experienced and distinguished professional such as yourself. Again, thanks for sharing and good luck with your future endeavors!</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-69759"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/jdm0079" title="View user profile." class="username" xml:lang="" about="/users/jdm0079" typeof="sioc:UserAccount" property="foaf:name" datatype="">jdm0079</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 8 years 9 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">06/24/2018 - 15:08</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>These are aso awesome! I used two of these for Liz &amp; Laz: The Control Cubes. Thank you! <a href="http://whatnot.bombdotcom.net/liz-laz-the-control-cubes/">http://whatnot.bombdotcom.net/liz-laz-the-control-cubes/</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-70103"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/tanbh0009" title="View user profile." class="username" xml:lang="" about="/users/tanbh0009" typeof="sioc:UserAccount" property="foaf:name" datatype="">tanbh0009</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 8 years 6 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">07/04/2018 - 04:37</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Amazing Chiptunes, it gave my game life.</p>
+<p><a href="https://play.google.com/store/apps/details?id=com.Boon.UnfairPlatformer">https://play.google.com/store/apps/details?id=com.Boon.UnfairPlatformer</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-70777"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/tanbh0009" title="View user profile." class="username" xml:lang="" about="/users/tanbh0009" typeof="sioc:UserAccount" property="foaf:name" datatype="">tanbh0009</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 8 years 6 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">07/24/2018 - 23:21</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Hey Subspaceaudio! My game was played by a big russian youtuber , i heard from a reddit user said that at the end of the video he commented that the music(your music) is good! Here the link:</p>
+<p><a href="https://youtu.be/EBA0SKfMlWM">https://youtu.be/EBA0SKfMlWM</a></p>
+<p>here is the link for the pc version if you want to check the game out:</p>
+<p><a href="https://tanboonhing.itch.io/unfair-rage-platformer">https://tanboonhing.itch.io/unfair-rage-platformer</a></p>
+<p> </p>
+<p>also i credited you in the game credits btw</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-71192"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/pro-sensory" title="View user profile." class="username" xml:lang="" about="/users/pro-sensory" typeof="sioc:UserAccount" property="foaf:name" datatype="">Pro Sensory</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 9 years 10 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">08/08/2018 - 19:38</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div><div class="field field-name-ds-user-picture field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><a href="/users/pro-sensory"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_48x48/public/pictures/picture-43365-1567774482.png?itok=dVEk3Vpx" alt="Pro Sensory&#039;s picture" title="Pro Sensory&#039;s picture" /></a></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>I plan on using this for my game <a href="https://gamejolt.com/games/space-plus-plus/359184">https://gamejolt.com/games/space-plus-plus/359184</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-71947"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/cdaringe" title="View user profile." class="username" xml:lang="" about="/users/cdaringe" typeof="sioc:UserAccount" property="foaf:name" datatype="">cdaringe</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 8 years 3 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">09/01/2018 - 10:01</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>i'll post back my game.  these beats are dope!</p>
+<p> </p>
+<p><a href="https://www.youtube.com/watch?v=dHv76yc1iXc">https://www.youtube.com/watch?v=dHv76yc1iXc</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-73097"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/terryseamus" title="View user profile." class="username" xml:lang="" about="/users/terryseamus" typeof="sioc:UserAccount" property="foaf:name" datatype="">terryseamus</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 8 years 1 month ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">10/16/2018 - 09:24</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Amazing!!!</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-79440"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/kiel97" title="View user profile." class="username" xml:lang="" about="/users/kiel97" typeof="sioc:UserAccount" property="foaf:name" datatype="">Kiel97</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 8 years 5 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">06/12/2019 - 11:12</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Awesome soundtracks! I used Stage 1 and Stage Select for my Bialjam2019 entry. Feel free to play! :) </p>
+<p><a href="https://kiel97.itch.io/shades-and-cape">https://kiel97.itch.io/shades-and-cape</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-80357"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/alimanam" title="View user profile." class="username" xml:lang="" about="/users/alimanam" typeof="sioc:UserAccount" property="foaf:name" datatype="">Alimanam</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 7 years 10 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">07/14/2019 - 04:23</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>It is great! I love it</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-82406"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/blooapple" title="View user profile." class="username" xml:lang="" about="/users/blooapple" typeof="sioc:UserAccount" property="foaf:name" datatype="">Blooapple</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 7 years 2 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">11/20/2019 - 13:13</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div><div class="field field-name-ds-user-picture field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><a href="/users/blooapple"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_48x48/public/pictures/picture-70086-1569578237.png?itok=P2JSYiy9" alt="Blooapple&#039;s picture" title="Blooapple&#039;s picture" /></a></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Love Boss Fight</p>
+<p>i used it in my game</p>
+<p><a href="https://www.newgrounds.com/portal/view/741284">https://www.newgrounds.com/portal/view/741284</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-82753"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/wolfknight299" title="View user profile." class="username" xml:lang="" about="/users/wolfknight299" typeof="sioc:UserAccount" property="foaf:name" datatype="">WolfKnight299</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 8 years 2 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">12/15/2019 - 19:14</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div><div class="field field-name-ds-user-picture field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><a href="/users/wolfknight299"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_48x48/public/pictures/picture-59699-1538225381.png?itok=4A0EYdmd" alt="WolfKnight299&#039;s picture" title="WolfKnight299&#039;s picture" /></a></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Hey man, love the music you put out and extremely grateful that its free. I've recently used this pack in my new game for submission into the Yogscast Game Jam. Feel free to check it out: <a href="https://mark-auman.itch.io/give-and-you-shall-receive">https://mark-auman.itch.io/give-and-you-shall-receive</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-84401"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/ifritmitsuma" title="View user profile." class="username" xml:lang="" about="/users/ifritmitsuma" typeof="sioc:UserAccount" property="foaf:name" datatype="">ifritmitsuma</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 6 years 8 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">03/20/2020 - 15:34</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>I'm currently working on a hobby project of creating a Sega Master System II mini.</p>
+<p>I used Stage 1 for the game selection menu. It fits perfectly. Once I have it a bit more robust I'll put a video link.</p>
+<p>Thank you so much, I'll be puttin your name in the credits!</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-89573"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/potatohead-0" title="View user profile." class="username" xml:lang="" about="/users/potatohead-0" typeof="sioc:UserAccount" property="foaf:name" datatype="">potato_head</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 5 years 10 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">01/25/2021 - 05:36</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>thanks</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-90266"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/durion" title="View user profile." class="username" xml:lang="" about="/users/durion" typeof="sioc:UserAccount" property="foaf:name" datatype="">durion</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 8 years 2 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">02/27/2021 - 12:52</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Hi ! I used your music in my game. Check it out !</p>
+<p><a href="https://rober-baca.itch.io/zack-odyssey">https://rober-baca.itch.io/zack-odyssey</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-91016"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/mr-ric" title="View user profile." class="username" xml:lang="" about="/users/mr-ric" typeof="sioc:UserAccount" property="foaf:name" datatype="">Mr Ric</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 9 years 10 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">04/11/2021 - 22:29</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div><div class="field field-name-ds-user-picture field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><a href="/users/mr-ric"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_48x48/public/pictures/picture-42920-1484954482.png?itok=tsNL9xBB" alt="Mr Ric&#039;s picture" title="Mr Ric&#039;s picture" /></a></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Hi! I too used your music in my game :)</p>
+<p>It's a small rhythm game demo</p>
+<p><a href="https://mr-ricj.itch.io/quarandance-demo">https://mr-ricj.itch.io/quarandance-demo</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-91757"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/fazedevwater" title="View user profile." class="username" xml:lang="" about="/users/fazedevwater" typeof="sioc:UserAccount" property="foaf:name" datatype="">FazeDevWater</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 5 years 6 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">05/29/2021 - 11:54</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>I used some of these in the demo for my 2D adventure game   <a href="https://davidt075403.itch.io/grape-quest-alpha">https://davidt075403.itch.io/grape-quest-alpha</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-91758"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/fazedevwater" title="View user profile." class="username" xml:lang="" about="/users/fazedevwater" typeof="sioc:UserAccount" property="foaf:name" datatype="">FazeDevWater</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 5 years 6 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">05/29/2021 - 11:55</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>I used some of these in the demo for my 2D adventure game   <a href="https://davidt075403.itch.io/grape-quest-alpha">https://davidt075403.itch.io/grape-quest-alpha</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-92416"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/splusk2006" title="View user profile." class="username" xml:lang="" about="/users/splusk2006" typeof="sioc:UserAccount" property="foaf:name" datatype="">splusk2006</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 5 years 4 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">07/09/2021 - 09:55</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Thanks a lot. Fantastic works!</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-92691"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/bonder" title="View user profile." class="username" xml:lang="" about="/users/bonder" typeof="sioc:UserAccount" property="foaf:name" datatype="">bonder</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 5 years 4 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">07/29/2021 - 21:55</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div><div class="field field-name-ds-user-picture field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><a href="/users/bonder"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_48x48/public/pictures/picture-93499-1627149062.png?itok=sTN7mYbZ" alt="bonder&#039;s picture" title="bonder&#039;s picture" /></a></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Hi there!  </p>
+<p>You might like to hear your music and sound effects in my new game, Ollie Up! </p>
+<p>It's hosted at <a href="https://www.bingbop.club">https://www.bingbop.club</a></p>
+<p>It's not done yet, but I wanted to share with you here.</p>
+<p>Loved working with your music and sound effects! :)</p>
+<p>--Bruce</p>
+<p> </p>
+<p> </p>
+<p> </p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-93252"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/sparrow666" title="View user profile." class="username" xml:lang="" about="/users/sparrow666" typeof="sioc:UserAccount" property="foaf:name" datatype="">sparrow666</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 11 years 6 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">09/05/2021 - 13:25</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div><div class="field field-name-ds-user-picture field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><a href="/users/sparrow666"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_48x48/public/pictures/picture-24544-1551522848.png?itok=PGQyK68S" alt="sparrow666&#039;s picture" title="sparrow666&#039;s picture" /></a></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Amazing stuff bud, these are great! used them for my jam <a href="https://itch.io/jam/stop-waiting-for-godot">https://itch.io/jam/stop-waiting-for-godot</a></p>
+<p><a href="https://practicalgamedev.itch.io/fire-tank">https://practicalgamedev.itch.io/fire-tank</a></p>
+<p>password: thisisntright</p>
+<p> </p>
+<p> </p>
+</div></div></div><div class="field field-name-field-forum-attachments field-type-image field-label-above"><div class="field-label">Attachments:&nbsp;</div><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/fire_tank.png" width="1021" height="600" alt="" /></div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-95565"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/pingudroid" title="View user profile." class="username" xml:lang="" about="/users/pingudroid" typeof="sioc:UserAccount" property="foaf:name" datatype="">pingudroid</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 4 years 10 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">01/29/2022 - 04:48</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div><div class="field field-name-ds-user-picture field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><a href="/users/pingudroid"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_48x48/public/pictures/picture-99382-1662976938.png?itok=_wIKDqtR" alt="pingudroid&#039;s picture" title="pingudroid&#039;s picture" /></a></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Hi! Thank you very much for this music! I used two of these themes for a voxel action platformer I made as a class project, in case you'd like to know. It's called <a href="https://pingudroid.itch.io/magic-penguin-vs-giant-chicken" target="_blank">Magic Penguin vs Giant Chicken</a>. I used one for the main game and the other for the final boss music. They're really neat and fit the game well.</p>
+<p>Thank you and best wishes!</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-95570"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/wolfgang" title="View user profile." class="username" xml:lang="" about="/users/wolfgang" typeof="sioc:UserAccount" property="foaf:name" datatype="">Wolfgang_</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 13 years 6 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">01/29/2022 - 11:15</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div><div class="field field-name-ds-user-picture field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><a href="/users/wolfgang"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_48x48/public/pictures/picture-7417-1681537196.png?itok=jEtCTdeH" alt="Wolfgang_&#039;s picture" title="Wolfgang_&#039;s picture" /></a></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>This is great stuff.</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-96190"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/atoastedcrumpet" title="View user profile." class="username" xml:lang="" about="/users/atoastedcrumpet" typeof="sioc:UserAccount" property="foaf:name" datatype="">aToastedCrumpet</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 6 years 11 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">03/03/2022 - 11:57</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>An excellent set of tracks! I've used this in my most recent game <a href="https://atoastedcrumpet.itch.io/multisweeper">Multisweeper</a>. Stage 1 has the right level of whimsical fun I was looking for, whereas Stage 2 has that bit more insensity that worked nicely for the more manic game modes. It's quite hard to find track that convey "innocent fun", but these really hit the mark!</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-98692"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/kellybetty" title="View user profile." class="username" xml:lang="" about="/users/kellybetty" typeof="sioc:UserAccount" property="foaf:name" datatype="">KellyBetty</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 4 years 3 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">08/08/2022 - 00:41</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>This is awesome, thank you so much!! &lt;33</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-98908"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/gustavohitz" title="View user profile." class="username" xml:lang="" about="/users/gustavohitz" typeof="sioc:UserAccount" property="foaf:name" datatype="">gustavohitz</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 5 years 4 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">08/22/2022 - 15:29</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Hey Juhani! I participated in my first game jam this weekend and used your songs in my game. I think they fit perfectly. Great job!</p>
+<p> </p>
+<p><a href="https://itch.io/jam/kenney-jam-2022/rate/1671581">https://itch.io/jam/kenney-jam-2022/rate/1671581</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-101241"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/ninja6734" title="View user profile." class="username" xml:lang="" about="/users/ninja6734" typeof="sioc:UserAccount" property="foaf:name" datatype="">ninja_6734_</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 3 years 10 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">02/09/2023 - 07:24</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>such a generous license I'll give you credits for sure </p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-103647"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/startux" title="View user profile." class="username" xml:lang="" about="/users/startux" typeof="sioc:UserAccount" property="foaf:name" datatype="">StarTux</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 5 years 3 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">09/08/2023 - 06:57</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Thank you very much for the retro music! I used it in my spring themed Minecraft build video: <a href="https://youtu.be/6_NvzjhVTls">https://youtu.be/6_NvzjhVTls</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-105332"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/jorax" title="View user profile." class="username" xml:lang="" about="/users/jorax" typeof="sioc:UserAccount" property="foaf:name" datatype="">JORAX</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 2 years 9 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">03/21/2024 - 23:34</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Hi there - love the songs and I picked one for the end game credits for my very first game that is coming out on Steam soon. I've credited you of course!</p>
+<p><a href="https://store.steampowered.com/app/2848390/Nine_Lives_Ninja_Explore/">Nine Lives Ninja: Explore! on Steam (steampowered.com)</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-105601"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/burnerknight" title="View user profile." class="username" xml:lang="" about="/users/burnerknight" typeof="sioc:UserAccount" property="foaf:name" datatype="">Burnerknight</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 3 years 1 month ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">04/22/2024 - 06:15</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div><div class="field field-name-ds-user-picture field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><a href="/users/burnerknight"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_48x48/public/pictures/picture-118668-1696220980.png?itok=wJAqmqHz" alt="Burnerknight&#039;s picture" title="Burnerknight&#039;s picture" /></a></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>I used the Stage 1 track in this Trijam entry called <em>Odd Things Found</em>. Thanks for providing great music for everyone!</p>
+<p><a href="https://burnerknight-studios.itch.io/odd-things-found">Odd Things Found by Burnerknight Studios (itch.io)</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-106322"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/miqosger" title="View user profile." class="username" xml:lang="" about="/users/miqosger" typeof="sioc:UserAccount" property="foaf:name" datatype="">MiqosGER</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 3 years 1 week ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">07/12/2024 - 14:15</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Great BGM!</p>
+<p>I implemented it in my Non-Profit Game.<br /><a href="https://miqosger.itch.io/byron-bay">https://miqosger.itch.io/byron-bay</a></p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-106692"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/dochhh" title="View user profile." class="username" xml:lang="" about="/users/dochhh" typeof="sioc:UserAccount" property="foaf:name" datatype="">DocHHH</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 3 years 3 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">07/30/2024 - 17:00</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>YO MY FRIEND I'M GETTING HARDCORE DUCKTALES (NES) VIBES FROM A COUPLE OF THESE TRACKS. STAGE SELECT FER SHORE DHOE. LOVE IT, THANK YOU.</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-106964"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/pizza-propeller" title="View user profile." class="username" xml:lang="" about="/users/pizza-propeller" typeof="sioc:UserAccount" property="foaf:name" datatype="">Pizza Propeller</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 2 years 2 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">09/05/2024 - 18:03</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div><div class="field field-name-ds-user-picture field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><a href="/users/pizza-propeller"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_48x48/public/pictures/picture-129510-1725583710.png?itok=-TPq30Ls" alt="Pizza Propeller&#039;s picture" title="Pizza Propeller&#039;s picture" /></a></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>I used Stage 1 and Stage 2 in my first game <a href="https://pizzapropeller.itch.io/speedy-greedy-relay ">https://pizzapropeller.itch.io/speedy-greedy-relay </a>  </p>
+<p>Thank you for sharing your music under public domain.  I loved your tunes =)</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-107144"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/hasancrm" title="View user profile." class="username" xml:lang="" about="/users/hasancrm" typeof="sioc:UserAccount" property="foaf:name" datatype="">HasanCRM</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 2 years 1 month ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">10/01/2024 - 10:49</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Hello. Im using these pieces in my new Tetris game named "TetroCube" on Android (yet). Thank you very much</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-108861"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/hazmat-harry" title="View user profile." class="username" xml:lang="" about="/users/hazmat-harry" typeof="sioc:UserAccount" property="foaf:name" datatype="">Hazmat Harry</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 1 year 11 months ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">04/24/2025 - 09:14</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div><div class="field field-name-ds-user-picture field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><a href="/users/hazmat-harry"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_48x48/public/pictures/picture-132717-1769533399.png?itok=gey38Boy" alt="Hazmat Harry&#039;s picture" title="Hazmat Harry&#039;s picture" /></a></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Awesome! I'm going to use some of these tracks in my escape game called "OverReactor"! thanks! (It'll be a bit before its released) :)</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+<a id="comment-113076"></a>
+<div class="ds-3col-stacked-fluid comment view-mode-full group-two-sidebars group-sidebar-left group-sidebar-right clearfix">
+
+  
+  
+      <div class="group-left left-side-left">
+      <span rel="sioc:has_creator"><a href="/users/patientduck394" title="View user profile." class="username" xml:lang="" about="/users/patientduck394" typeof="sioc:UserAccount" property="foaf:name" datatype="">patientduck394</a></span><div class="field field-name-date-joined field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><small><em>joined 2 months 3 weeks ago</em></small></div></div></div><div class="field field-name-post-date field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even">09/07/2026 - 12:06</div></div></div>    </div>
+  
+      <div class="group-middle left-side-right">
+      <div class="field field-name-art-comment-type-icon field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_64x64/public/comment_type_images/oga-icon-comment.png?itok=Yw-R2vKM" alt="" /></div></div></div><div class="field field-name-ds-user-picture field-type-ds field-label-hidden"><div class="field-items"><div class="field-item even"><a href="/users/patientduck394"><img typeof="foaf:Image" src="https://opengameart.org/sites/default/files/styles/icon_48x48/public/pictures/picture-160897-1788743542.jpg?itok=HziYtBVB" alt="patientduck394&#039;s picture" title="patientduck394&#039;s picture" /></a></div></div></div>    </div>
+  
+      <div class="group-right right-side">
+      <div class="field field-name-comment-body field-type-text-long field-label-hidden"><div class="field-items"><div class="field-item even" property="content:encoded"><p>Wait a sec, this song is in Bloxels! (check out the app, this is not promotion or anything)</p>
+</div></div></div>    </div>
+  
+      <div class="group-footer">
+      <ul class="links inline"><li class="comment_forbidden first last"><span><a href="/user/login?destination=node/74001%23comment-form">Log in</a> or <a href="/user/register?destination=node/74001%23comment-form">register</a> to post comments</span></li>
+</ul>    </div>
+  </div>
+
+  </div>
+    </div>
+  </div>
+  </div>
+</div>
+  </div>
+    </div>
+  </div>
+</div>
+  </body>
+</html>

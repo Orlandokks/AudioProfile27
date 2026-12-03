@@ -1,0 +1,127 @@
+{
+  "tested_on": "2026-11-30",
+  "native_host": {
+    "os": "Darwin",
+    "arch": "arm64",
+    "os_version": "26.5.2",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "soundfile": "0.13.1",
+    "onnxruntime": "1.32.0",
+    "ffmpeg": "ffmpeg version 8.1.2 Copyright (c) 2000-2026 the FFmpeg developers"
+  },
+  "fresh_install": "environment.yml in a separate conda prefix",
+  "native_doctor": {
+    "flac_48khz_stereo_decoded": true,
+    "local_yamnet_cpu_shape": [
+      1,
+      521
+    ],
+    "model_sha256": "d3835ffbbd4a1bb3e777f0ca217b5007907f5171dd5d17c4236b95b2af8f908e",
+    "runs_pool_studio_writable": true
+  },
+  "moved_folder_and_native_replay": {
+    "rows": 23,
+    "selectable": 844,
+    "published_wavs": 368,
+    "moved_folder": true,
+    "separate_port_for_other_project": true,
+    "second_launch_reused_this_folder": true,
+    "web_generation_row19_db": 1.0,
+    "generated_wav_matches_recipe": true,
+    "streamed_wav_http": 206,
+    "exact_replays": {
+      "baseline_05_27/R19_001": "d3cef1e2d6d02d24df5596524460418fbabffb16fa53616e69626a70e5fa9cfc",
+      "expansion_05_27/R27_016": "f3e647686d6b888e61f7e1463945153c2d43866cd89782cd70b08d94cab6b5d9",
+      "new_web_generation/R19_001": "b9d5b761670bf622e8a00c065ff9b818b2c89953999bf510ab1a122313a74786"
+    }
+  },
+  "browser": {
+    "stock_catalog": {
+      "rows": 23,
+      "assets": 844,
+      "waveBins": 144,
+      "samples": 368
+    },
+    "mobile_width": {
+      "width": 390,
+      "content": 390
+    },
+    "offline_playback": {
+      "baseline_05_27": {
+        "case": "R27_006",
+        "seconds": 548,
+        "filesInRow": 6,
+        "played": true
+      },
+      "expansion_05_27": {
+        "case": "R27_016",
+        "seconds": 510,
+        "filesInRow": 10,
+        "played": true
+      }
+    },
+    "uploaded_flac_combined_with_published_speech": true,
+    "duplicate_upload_reused": true,
+    "render_from_mp4_seconds": 55.0,
+    "downloaded_wav_sha256": "76ba6f348d747f2ccc5ab643a4c41626e3967e68f8c782f7cc2d985d92c35cfc",
+    "downloaded_recipe_sha256": "09889ee6bc4068281ac7c486952cf31cc5547d9bfe0dd04a211974d3a1b81a97",
+    "real_waveform_and_seek": true,
+    "short_source_feedback": "第 27 行的「连续长音乐」缺少可用的 301 秒连续片段。可增加素材、缩短该行可调时长，或改为自动选材。",
+    "generated_qa": {
+      "expected": 1,
+      "passed": 1,
+      "errors": [],
+      "device_profile_measured": false
+    }
+  },
+  "transfer_tool_and_lock": {
+    "valid_transfer": true,
+    "same_size_corruption_detected": true,
+    "lfs_pointer_detected": true,
+    "missing_file_detected": true,
+    "concurrent_writer_rejected": true,
+    "lock_released_for_retry": true
+  },
+  "other_platforms_dependency_resolution_only": {
+    "linux-64": {
+      "conda": {
+        "python": "3.11.9",
+        "pip": "26.2.2",
+        "ffmpeg": "6.1.1"
+      },
+      "python_package_wheels": {
+        "numpy": "numpy-1.26.4-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+        "soundfile": "soundfile-0.13.1-py2.py3-none-manylinux_2_28_x86_64.whl",
+        "onnxruntime": "onnxruntime-1.32.0-cp311-cp311-manylinux_2_28_x86_64.whl"
+      },
+      "native_execution": false
+    },
+    "osx-64": {
+      "conda": {
+        "python": "3.11.18",
+        "pip": "26.2.2",
+        "ffmpeg": "8.1.2"
+      },
+      "python_package_wheels": {
+        "numpy": "numpy-1.26.4-cp311-cp311-macosx_10_9_x86_64.whl",
+        "soundfile": "soundfile-0.13.1-py2.py3-none-macosx_10_9_x86_64.whl",
+        "onnxruntime": "onnxruntime-1.19.2-cp311-cp311-macosx_11_0_universal2.whl"
+      },
+      "native_execution": false
+    },
+    "win-64": {
+      "conda": {
+        "python": "3.11.18",
+        "pip": "26.2.2",
+        "ffmpeg": "8.1.2"
+      },
+      "python_package_wheels": {
+        "numpy": "numpy-1.26.4-cp311-cp311-win_amd64.whl",
+        "soundfile": "soundfile-0.13.1-py2.py3-none-win_amd64.whl",
+        "onnxruntime": "onnxruntime-1.32.0-cp311-cp311-win_amd64.whl"
+      },
+      "native_execution": false
+    }
+  }
+}

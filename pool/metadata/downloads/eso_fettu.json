@@ -1,0 +1,15 @@
+{
+  "id": "eso_fettu",
+  "path": "pool/raw/documentary_stem_pack/eso_fettu.zip",
+  "bytes": 547216788,
+  "sha256": "4e16fbe9c62ab8463f2f9fb484df83b0bee4f3391f6be0484fe04d9f2c6e73dc",
+  "url": "https://www.eso.org/public/archives/videos/broadcastaudio/eso-fettu_split_stereo_en.zip",
+  "source_archive_bytes": 1471867550,
+  "selected_members": [
+    {
+      "member": "eso-fettu_split_stereo_en_Narrationv2.wav",
+      "bytes": 547216588,
+      "crc32": "95e5b851"
+    }
+  ]
+}

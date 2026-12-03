@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<!--[if lt IE 7 ]> <html class="no-js ie6" lang="en-GB"> <![endif]--><!--[if IE 7 ]>    <html class="no-js ie7" lang="en-GB"> <![endif]--><!--[if IE 8 ]>    <html class="no-js ie8" lang="en-GB"> <![endif]--><!--[if (gte IE 9)|!(IE)]><!--><html class="no-js" lang="en-GB"> <!--<![endif]-->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<title>Ubuntu Podcast</title>
+<link rel="icon" type="image/png">
+<link rel="profile" href="https://gmpg.org/xfn/11">
+<link rel="pingback" href="./xmlrpc.php">
+<meta name="robots" content="max-image-preview:large">
+<link rel="dns-prefetch" href="//secure.gravatar.com">
+<link rel="dns-prefetch" href="//stats.wp.com">
+<link rel="dns-prefetch" href="//v0.wordpress.com">
+<script type="text/javascript">
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/14.0.0\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/14.0.0\/svg\/","svgExt":".svg","source":{"concatemoji":".\/\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.2.2"}};
+/*! This file is auto-generated */
+!function(e,a,t){var n,r,o,i=a.createElement("canvas"),p=i.getContext&&i.getContext("2d");function s(e,t){p.clearRect(0,0,i.width,i.height),p.fillText(e,0,0);e=i.toDataURL();return p.clearRect(0,0,i.width,i.height),p.fillText(t,0,0),e===i.toDataURL()}function c(e){var t=a.createElement("script");t.src=e,t.defer=t.type="text/javascript",a.getElementsByTagName("head")[0].appendChild(t)}for(o=Array("flag","emoji"),t.supports={everything:!0,everythingExceptFlag:!0},r=0;r<o.length;r++)t.supports[o[r]]=function(e){if(p&&p.fillText)switch(p.textBaseline="top",p.font="600 32px Arial",e){case"flag":return s("🏳️‍⚧️","🏳️​⚧️")?!1:!s("🇺🇳","🇺​🇳")&&!s("🏴󠁧󠁢󠁥󠁮󠁧󠁿","🏴​󠁧​󠁢​󠁥​󠁮​󠁧​󠁿");case"emoji":return!s("🫱🏻‍🫲🏿","🫱🏻​🫲🏿")}return!1}(o[r]),t.supports.everything=t.supports.everything&&t.supports[o[r]],"flag"!==o[r]&&(t.supports.everythingExceptFlag=t.supports.everythingExceptFlag&&t.supports[o[r]]);t.supports.everythingExceptFlag=t.supports.everythingExceptFlag&&!t.supports.flag,t.DOMReady=!1,t.readyCallback=function(){t.DOMReady=!0},t.supports.everything||(n=function(){t.readyCallback()},a.addEventListener?(a.addEventListener("DOMContentLoaded",n,!1),e.addEventListener("load",n,!1)):(e.attachEvent("onload",n),a.attachEvent("onreadystatechange",function(){"complete"===a.readyState&&t.readyCallback()})),(e=t.source||{}).concatemoji?c(e.concatemoji):e.wpemoji&&e.twemoji&&(c(e.twemoji),c(e.wpemoji)))}(window,document,window._wpemojiSettings);
+</script>
+<style type="text/css">img.wp-smiley,
+img.emoji {
+	display: inline !important;
+	border: none !important;
+	box-shadow: none !important;
+	height: 1em !important;
+	width: 1em !important;
+	margin: 0 0.07em !important;
+	vertical-align: -0.1em !important;
+	background: none !important;
+	padding: 0 !important;
+}</style>
+<link rel="stylesheet" id="wp-block-library-css" href="./wp-includes/css/dist/block-library/style.min.css?ver=6.2.2" type="text/css" media="all">
+<style id="wp-block-library-inline-css" type="text/css">.has-text-align-justify{text-align:justify;}</style>
+<link rel="stylesheet" id="jetpack-videopress-video-block-view-css" href="./wp-content/plugins/jetpack/jetpack_vendor/automattic/jetpack-videopress/build/block-editor/blocks/video/view.css?minify=false#038;ver=34ae973733627b74a14e" type="text/css" media="all">
+<link rel="stylesheet" id="mediaelement-css" href="./wp-includes/js/mediaelement/mediaelementplayer-legacy.min.css?ver=4.2.17" type="text/css" media="all">
+<link rel="stylesheet" id="wp-mediaelement-css" href="./wp-includes/js/mediaelement/wp-mediaelement.min.css?ver=6.2.2" type="text/css" media="all">
+<link rel="stylesheet" id="classic-theme-styles-css" href="./wp-includes/css/classic-themes.min.css?ver=6.2.2" type="text/css" media="all">
+<style id="global-styles-inline-css" type="text/css">body{--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgba(6,147,227,1) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgba(252,185,0,1) 0%,rgba(255,105,0,1) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgba(255,105,0,1) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--duotone--dark-grayscale: url('#wp-duotone-dark-grayscale');--wp--preset--duotone--grayscale: url('#wp-duotone-grayscale');--wp--preset--duotone--purple-yellow: url('#wp-duotone-purple-yellow');--wp--preset--duotone--blue-red: url('#wp-duotone-blue-red');--wp--preset--duotone--midnight: url('#wp-duotone-midnight');--wp--preset--duotone--magenta-yellow: url('#wp-duotone-magenta-yellow');--wp--preset--duotone--purple-green: url('#wp-duotone-purple-green');--wp--preset--duotone--blue-orange: url('#wp-duotone-blue-orange');--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgba(255, 255, 255, 1), 6px 6px rgba(0, 0, 0, 1);--wp--preset--shadow--crisp: 6px 6px 0px rgba(0, 0, 0, 1);}:where(.is-layout-flex){gap: 0.5em;}body .is-layout-flow > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-flow > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignleft{float: left;margin-inline-start: 0;margin-inline-end: 2em;}body .is-layout-constrained > .alignright{float: right;margin-inline-start: 2em;margin-inline-end: 0;}body .is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}body .is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}body .is-layout-flex{flex-wrap: wrap;align-items: center;}body .is-layout-flex > *{margin: 0;}:where(.wp-block-columns.is-layout-flex){gap: 2em;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+.wp-block-navigation a:where(:not(.wp-element-button)){color: inherit;}
+:where(.wp-block-columns.is-layout-flex){gap: 2em;}
+.wp-block-pullquote{font-size: 1.5em;line-height: 1.6;}</style>
+<link rel="stylesheet" id="redux-extendify-styles-css" href="./wp-content/plugins/redux-framework/redux-core/assets/css/extendify-utilities.css?ver=4.4.1" type="text/css" media="all">
+<link rel="stylesheet" id="clammr-player-style-css" href="./wp-content/plugins/audio-player-by-clammr/css/clammr-audio-player.css?ver=6.2.2" type="text/css" media="all">
+<link rel="stylesheet" id="bootstrap-styles-css" href="./wp-content/themes/StrapPress_3.3.6/css/layouts/united.min.css?ver=3.3.6" type="text/css" media="all">
+<link rel="stylesheet" id="font-awesome-css" href="./wp-content/themes/StrapPress_3.3.6/css/font-awesome.min.css?ver=4.5.0" type="text/css" media="all">
+<link rel="stylesheet" id="magnific-css" href="./wp-content/themes/StrapPress_3.3.6/css/magnific.css?ver=0.9.4" type="text/css" media="all">
+<link rel="stylesheet" id="responsive-style-css" href="./wp-content/themes/StrapPress_3.3.6/style.css?ver=3.3.6" type="text/css" media="all">
+<link rel="stylesheet" id="jetpack_css-css" href="./wp-content/plugins/jetpack/css/jetpack.css?ver=12.2.1" type="text/css" media="all">
+<script type="text/javascript" src="./wp-includes/js/jquery/jquery.min.js?ver=3.6.4" id="jquery-core-js"></script>
+<script type="text/javascript" src="./wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.0" id="jquery-migrate-js"></script>
+<script type="text/javascript" id="mediaelement-core-js-before">var mejsL10n = {"language":"en","strings":{"mejs.download-file":"Download File","mejs.install-flash":"You are using a browser that does not have Flash player enabled or installed. Please turn on your Flash player plugin or download the latest version from https:\/\/get.adobe.com\/flashplayer\/","mejs.fullscreen":"Fullscreen","mejs.play":"Play","mejs.pause":"Pause","mejs.time-slider":"Time Slider","mejs.time-help-text":"Use Left\/Right Arrow keys to advance one second, Up\/Down arrows to advance ten seconds.","mejs.live-broadcast":"Live Broadcast","mejs.volume-help-text":"Use Up\/Down Arrow keys to increase or decrease volume.","mejs.unmute":"Unmute","mejs.mute":"Mute","mejs.volume-slider":"Volume Slider","mejs.video-player":"Video Player","mejs.audio-player":"Audio Player","mejs.captions-subtitles":"Captions\/Subtitles","mejs.captions-chapters":"Chapters","mejs.none":"None","mejs.afrikaans":"Afrikaans","mejs.albanian":"Albanian","mejs.arabic":"Arabic","mejs.belarusian":"Belarusian","mejs.bulgarian":"Bulgarian","mejs.catalan":"Catalan","mejs.chinese":"Chinese","mejs.chinese-simplified":"Chinese (Simplified)","mejs.chinese-traditional":"Chinese (Traditional)","mejs.croatian":"Croatian","mejs.czech":"Czech","mejs.danish":"Danish","mejs.dutch":"Dutch","mejs.english":"English","mejs.estonian":"Estonian","mejs.filipino":"Filipino","mejs.finnish":"Finnish","mejs.french":"French","mejs.galician":"Galician","mejs.german":"German","mejs.greek":"Greek","mejs.haitian-creole":"Haitian Creole","mejs.hebrew":"Hebrew","mejs.hindi":"Hindi","mejs.hungarian":"Hungarian","mejs.icelandic":"Icelandic","mejs.indonesian":"Indonesian","mejs.irish":"Irish","mejs.italian":"Italian","mejs.japanese":"Japanese","mejs.korean":"Korean","mejs.latvian":"Latvian","mejs.lithuanian":"Lithuanian","mejs.macedonian":"Macedonian","mejs.malay":"Malay","mejs.maltese":"Maltese","mejs.norwegian":"Norwegian","mejs.persian":"Persian","mejs.polish":"Polish","mejs.portuguese":"Portuguese","mejs.romanian":"Romanian","mejs.russian":"Russian","mejs.serbian":"Serbian","mejs.slovak":"Slovak","mejs.slovenian":"Slovenian","mejs.spanish":"Spanish","mejs.swahili":"Swahili","mejs.swedish":"Swedish","mejs.tagalog":"Tagalog","mejs.thai":"Thai","mejs.turkish":"Turkish","mejs.ukrainian":"Ukrainian","mejs.vietnamese":"Vietnamese","mejs.welsh":"Welsh","mejs.yiddish":"Yiddish"}};</script>
+<script type="text/javascript" src="./wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17" id="mediaelement-core-js"></script>
+<script type="text/javascript" src="./wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=6.2.2" id="mediaelement-migrate-js"></script>
+<script type="text/javascript" id="mediaelement-js-extra">
+/* <![CDATA[ */
+var _wpmejsSettings = {"pluginPath":"\/wp-includes\/js\/mediaelement\/","classPrefix":"mejs-","stretching":"responsive","audioShortcodeLibrary":"mediaelement","videoShortcodeLibrary":"mediaelement"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="./wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=6.2.2" id="wp-mediaelement-js"></script>
+<script type="text/javascript" src="./wp-content/plugins/audio-player-by-clammr/js/clammr-audio-player.js?ver=6.2.2" id="clammr-player-script-js"></script>
+<script type="text/javascript" src="./wp-content/themes/StrapPress_3.3.6/js/responsive-modernizr.js?ver=2.5.3" id="modernizr-js"></script>
+<script type="text/javascript" src="./wp-content/themes/StrapPress_3.3.6/js/magnific.min.js?ver=0.9.4" id="magnific-js"></script>
+<script type="text/javascript" src="./wp-content/themes/StrapPress_3.3.6/js/imagesloaded.pkgd.min.js?ver=6.2.2" id="imagesloaded-script-js"></script>
+<script type="text/javascript" src="./wp-content/themes/StrapPress_3.3.6/js/jquery.isotope.min.js?ver=6.2.2" id="isotope-script-js"></script>
+<script type="text/javascript" src="./wp-content/themes/StrapPress_3.3.6/js/bootstrap.js?ver=6.2.2" id="bootstrap-script-js"></script>
+<script type="text/javascript" src="./wp-content/themes/StrapPress_3.3.6/js/strap-extras.js?ver=6.2.2" id="strap-extras-script-js"></script>
+<link rel="https://api.w.org/" href="./wp-json/index.html">
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="./xmlrpc.php?rsd">
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="./wp-includes/wlwmanifest.xml">
+<meta name="generator" content="WordPress 6.2.2">
+<link rel="shortlink" href="https://wp.me/5B6q0">
+<meta name="generator" content="Redux 4.4.1">
+<script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)})(window,document,'script','//www.google-analytics.com/analytics.js','ga');ga('create', 'UA-47029214-1', 'auto', 'clammrTracker');ga('clammrTracker.send', 'event', 'WordpressPlugin', 'PluginLoaded',  window.location.hostname);</script><script type="text/javascript"><!--
+function powerpress_pinw(pinw_url){window.open(pinw_url, 'PowerPressPlayer','toolbar=0,status=0,resizable=1,width=460,height=320');	return false;}
+//--></script>
+<style>img#wpstats{display:none}</style>
+<link rel="apple-touch-icon" sizes="57x57" href="./wp-content/uploads/fbrfg/apple-touch-icon-57x57.png?v=5AArMYGako">
+<link rel="apple-touch-icon" sizes="60x60" href="./wp-content/uploads/fbrfg/apple-touch-icon-60x60.png?v=5AArMYGako">
+<link rel="apple-touch-icon" sizes="72x72" href="./wp-content/uploads/fbrfg/apple-touch-icon-72x72.png?v=5AArMYGako">
+<link rel="apple-touch-icon" sizes="76x76" href="./wp-content/uploads/fbrfg/apple-touch-icon-76x76.png?v=5AArMYGako">
+<link rel="apple-touch-icon" sizes="114x114" href="./wp-content/uploads/fbrfg/apple-touch-icon-114x114.png?v=5AArMYGako">
+<link rel="apple-touch-icon" sizes="120x120" href="./wp-content/uploads/fbrfg/apple-touch-icon-120x120.png?v=5AArMYGako">
+<link rel="apple-touch-icon" sizes="144x144" href="./wp-content/uploads/fbrfg/apple-touch-icon-144x144.png?v=5AArMYGako">
+<link rel="apple-touch-icon" sizes="152x152" href="./wp-content/uploads/fbrfg/apple-touch-icon-152x152.png?v=5AArMYGako">
+<link rel="apple-touch-icon" sizes="180x180" href="./wp-content/uploads/fbrfg/apple-touch-icon-180x180.png?v=5AArMYGako">
+<link rel="icon" type="image/png" href="./wp-content/uploads/fbrfg/favicon-32x32.png?v=5AArMYGako" sizes="32x32">
+<link rel="icon" type="image/png" href="./wp-content/uploads/fbrfg/android-chrome-192x192.png?v=5AArMYGako" sizes="192x192">
+<link rel="icon" type="image/png" href="./wp-content/uploads/fbrfg/favicon-96x96.png?v=5AArMYGako" sizes="96x96">
+<link rel="icon" type="image/png" href="./wp-content/uploads/fbrfg/favicon-16x16.png?v=5AArMYGako" sizes="16x16">
+<link rel="manifest" href="./wp-content/uploads/fbrfg/manifest.json?v=5AArMYGako">
+<link rel="mask-icon" href="./wp-content/uploads/fbrfg/safari-pinned-tab.svg?v=5AArMYGako" color="#e95420">
+<link rel="shortcut icon" href="./wp-content/uploads/fbrfg/favicon.ico?v=5AArMYGako">
+<meta name="apple-mobile-web-app-title" content="Ubuntu Podcast">
+<meta name="application-name" content="Ubuntu Podcast">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="msapplication-TileImage" content="/wp-content/uploads/fbrfg/mstile-144x144.png?v=5AArMYGako">
+<meta name="msapplication-config" content="/wp-content/uploads/fbrfg/browserconfig.xml?v=5AArMYGako">
+<meta name="theme-color" content="#ffffff"> <script type="text/javascript">
+    // <![CDATA[
+    jQuery(document).ready(function($){
+        $("a[rel='magnific']").magnificPopup({
+                type:'image'
+        });
+    });  
+    // ]]>
+    </script>
+
+<style type="text/css">body { padding-top: 70px; } body.admin-bar .navbar {position:fixed; top: 28px; z-index: 1000; height: 40px;}</style>
+<link rel="icon" href="./wp-content/uploads/2015/12/uplogo_388-150x150.png" sizes="32x32">
+<link rel="icon" href="./wp-content/uploads/2015/12/uplogo_388-300x300.png" sizes="192x192">
+<link rel="apple-touch-icon" href="./wp-content/uploads/2015/12/uplogo_388-300x300.png">
+<meta name="msapplication-TileImage" content="./wp-content/uploads/2015/12/uplogo_388-300x300.png">
+
+<!--[if lt IE 9]>
+      <script src=".//wp-content/themes/StrapPress_3.3.6/js/respond.min.js"></script>
+<![endif]-->
+</head>
+<body class="home blog">
+<header>
+<nav role="navigation">
+<div class="navbar navbar-default navbar-inverse navbar-fixed-top ">
+<div class="container">
+
+<div class="navbar-header">
+<button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-responsive-collapse">
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+<span class="icon-bar"></span>
+</button>
+<a class="navbar-brand" href="./index.html" title="Ubuntu Podcast" rel="homepage">Ubuntu Podcast</a>
+</div>
+<div class="navbar-collapse collapse navbar-responsive-collapse">
+<ul id="menu-the-podcast" class="nav navbar-nav">
+<li id="menu-item-355" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-355"><a href="./about/index.html">The Show</a></li>
+<li id="menu-item-366" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-366"><a href="./presenters/index.html">The Presenters</a></li>
+<li id="menu-item-354" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-354"><a href="./sponsors/index.html">The Sponsors</a></li>
+<li id="menu-item-923" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-923"><a href="./telegram/index.html">Telegram Chatter</a></li>
+</ul>
+<form class="navbar-form navbar-right" role="search" method="get" id="searchform" action=".//">
+<input name="s" id="s" type="text" class="form-control" placeholder="Search">
+</form>
+<div class="social-icons navbar-right">
+<a href="https://www.youtube.com/c/UbuntuPodcast" title="youtube" target="_blank">
+<i class="fa fa-youtube"></i>
+</a>
+<a href="https://twitter.com/ubuntupodcast" title="twitter" target="_blank">
+<i class="fa fa-twitter"></i>
+</a>
+<a href="https://www.facebook.com/UbuntuUKPodcast" title="facebook" target="_blank">
+<i class="fa fa-facebook"></i>
+</a>
+<a href="https://www.reddit.com/r/UbuntuPodcast/" title="reddit" target="_blank">
+<i class="fa fa-reddit"></i>
+</a>
+<a href="https://github.com/ubuntupodcast" title="github" target="_blank">
+<i class="fa fa-github"></i>
+</a>
+<a href="./feed/index.html" title="rss" target="_blank">
+<i class="fa fa-rss"></i>
+</a>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="container">
+<div id="wrapper" class="clearfix">
+<div class="row">
+<div class="col-lg-9">
+<div id="content">
+<article id="post-2191" class="post-2191 post type-post status-publish format-standard has-post-thumbnail hentry category-season-14 tag-podcast tag-ubuntu">
+<header>
+<h1><a href="./2023/04/16/linux-matters-is-coming/index.html" rel="bookmark" title="Permanent Link to Linux Matters is coming&#8230;">Linux Matters is coming&#8230;</a></h1>
+</header>
+<section class="post-meta">
+<i class="fa fa-clock-o"></i> <a href="./2023/04/16/linux-matters-is-coming/index.html" title="12:00" rel="bookmark">16th April 2023</a> <i class="fa fa-user"></i> <span class="author vcard"><a class="url fn n" href="./author/samantha/index.html" title="View all posts by Samantha">Samantha</a></span>
+</section>
+<section class="post-entry">
+<a href="./2023/04/16/linux-matters-is-coming/index.html" title="Linux Matters is coming&#8230;">
+<img width="1500" height="500" src="./wp-content/uploads/2023/04/Twitter-Banner-1500x500-1.png" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt decoding="async" srcset="./wp-content/uploads/2023/04/Twitter-Banner-1500x500-1.png 1500w, ./wp-content/uploads/2023/04/Twitter-Banner-1500x500-1-300x100.png 300w, ./wp-content/uploads/2023/04/Twitter-Banner-1500x500-1-1024x341.png 1024w, ./wp-content/uploads/2023/04/Twitter-Banner-1500x500-1-768x256.png 768w, ./wp-content/uploads/2023/04/Twitter-Banner-1500x500-1-250x83.png 250w, ./wp-content/uploads/2023/04/Twitter-Banner-1500x500-1-600x200.png 600w" sizes="(max-width: 1500px) 100vw, 1500px"> </a>
+<p>We&#8217;re delighted to tell you that we&#8217;ve got the band back together for a new podcast. <strong><a href="https://linuxmatters.sh/">Linux Matters</a></strong>.</p>
+<div class="powerpress_player" id="powerpress_player_5762">
+<!--[if lt IE 9]><script>document.createElement('audio');</script><![endif]-->
+<audio class="wp-audio-shortcode" id="audio-2191-1" preload="none" style="width: 100%;" controls="controls"><source type="audio/mpeg" src="https://traffic.libsyn.com/latenightlinux/LMP00-UPC.mp3?_=1"><a href="https://traffic.libsyn.com/latenightlinux/LMP00-UPC.mp3">https://traffic.libsyn.com/latenightlinux/LMP00-UPC.mp3</a></audio>
+</div>
+<p class="powerpress_links powerpress_links_mp3">Podcast: <a href="https://traffic.libsyn.com/latenightlinux/LMP00-UPC.mp3" class="powerpress_link_pinw" target="_blank" title="Play in new window" onclick="return powerpress_pinw('.//?powerpress_pinw=2191-podcast');" rel="nofollow">Play in new window</a> | <a href="https://traffic.libsyn.com/latenightlinux/LMP00-UPC.mp3" class="powerpress_link_d" title="Download" rel="nofollow" download="LMP00-UPC.mp3">Download</a></p>
+<p>So, while the podcast is new, the presenter lineup will be familiar to you.</p>
+<p>We’ll be back every two weeks, talking about Open Source, Technology, gaming, software development and all the Linux matters that matter.</p>
+<p>Stay tuned to this feed, and you’ll start getting the new epsiodes, or search for <em>Linux Matters</em> wherever you get your podcasts.</p>
+</section>
+<footer class="article-footer">
+<div class="post-data">
+Tagged with: <a class="btn btn-xs btn-default" href="./tag/podcast/index.html" rel="tag">Podcast</a> <a class="btn btn-xs btn-default" href="./tag/ubuntu/index.html" rel="tag">Ubuntu</a><br>
+</div>
+<div class="post-edit"></div>
+</footer>
+</article>
+<article id="post-2172" class="post-2172 post type-post status-publish format-audio has-post-thumbnail hentry category-season-14 tag-eof tag-podcast tag-ubuntu post_format-post-format-audio">
+<header>
+<h1><a href="./2021/09/30/s14e30-final-episode-recorded/index.html" rel="bookmark" title="Permanent Link to S14E30 &#8211; Final Episode Recorded">S14E30 &#8211; Final Episode Recorded</a></h1>
+</header>
+<section class="post-meta">
+<i class="fa fa-clock-o"></i> <a href="./2021/09/30/s14e30-final-episode-recorded/index.html" title="15:00" rel="bookmark">30th September 2021</a> <i class="fa fa-user"></i> <span class="author vcard"><a class="url fn n" href="./author/samantha/index.html" title="View all posts by Samantha">Samantha</a></span>
+</section>
+<section class="post-entry">
+<a href="./2021/09/30/s14e30-final-episode-recorded/index.html" title="S14E30 &#8211; Final Episode Recorded">
+<img width="960" height="600" src="./wp-content/uploads/2021/09/ubuntupodcast_s14e30_header.png" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt decoding="async" srcset="./wp-content/uploads/2021/09/ubuntupodcast_s14e30_header.png 960w, ./wp-content/uploads/2021/09/ubuntupodcast_s14e30_header-300x188.png 300w, ./wp-content/uploads/2021/09/ubuntupodcast_s14e30_header-768x480.png 768w, ./wp-content/uploads/2021/09/ubuntupodcast_s14e30_header-250x156.png 250w, ./wp-content/uploads/2021/09/ubuntupodcast_s14e30_header-600x375.png 600w" sizes="(max-width: 960px) 100vw, 960px"> </a>
+<p>This week we&#8217;ve been watching The Matrix, giving up Facebook and buying a new car. We make predictions for the next 14 years, bring you some command line love and go over your feedback to conclude this, the last episode of Ubuntu Podcast ever!</p>
+<p></p>
+<div class="powerpress_player" id="powerpress_player_5763"><audio class="wp-audio-shortcode" id="audio-2172-2" preload="none" style="width: 100%;" controls="controls"><source type="audio/mpeg" src="https://static.ubuntupodcast.org/ubuntupodcast/s14/e30/ubuntupodcast_s14e30.mp3?_=2"><a href="https://static.ubuntupodcast.org/ubuntupodcast/s14/e30/ubuntupodcast_s14e30.mp3">https://static.ubuntupodcast.org/ubuntupodcast/s14/e30/ubuntupodcast_s14e30.mp3</a></audio></div>
+<p class="powerpress_links powerpress_links_mp3">Podcast: <a href="https://static.ubuntupodcast.org/ubuntupodcast/s14/e30/ubuntupodcast_s14e30.mp3" class="powerpress_link_pinw" target="_blank" title="Play in new window" onclick="return powerpress_pinw('.//?powerpress_pinw=2172-podcast');" rel="nofollow">Play in new window</a> | <a href="https://static.ubuntupodcast.org/ubuntupodcast/s14/e30/ubuntupodcast_s14e30.mp3" class="powerpress_link_d" title="Download" rel="nofollow" download="ubuntupodcast_s14e30.mp3">Download</a></p>
+<p>It&#8217;s Season 14 Episode 30 of the Ubuntu Podcast! <a title="popey on Twitter" href="https://twitter.com/popey">Alan Pope</a>, <a title="Mark on Twitter" href="https://twitter.com/marxjohnson">Mark Johnson</a> and <a title="Martin on Twitter" href="https://twitter.com/m_wimpress">Martin Wimpress</a> are connected and speaking to your brain.</p>
+<p>In this week&#8217;s show:</p>
+<ul>
+<li>The Ubuntu Podcast After Party</li>
+</ul>
+<p><span class="embed-youtube" style="text-align:center; display: block;"><iframe class="youtube-player" width="550" height="310" src="https://www.youtube.com/embed/K8qWwVeTeQU?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en-GB&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation"></iframe></span></p>
+<ul>
+<li>We discuss what we&#8217;ve been up to recently:
+<ul>
+<li>Mark has been watching The Matrix.</li>
+<li>Martin has stopped using Facebook and WhatsApp.</li>
+<li>Alan has bought a car.</li>
+</ul>
+</li>
+<li>We discuss our predictions for the next 14 years!</li>
+<li>We share some command line lurve:
+<ul>
+<li>
+<code>gotop</code> &#8211; <a href="https://github.com/xxxserxxx/gotop">gotop</a>
+</li>
+</ul>
+</li>
+</ul>
+<pre><code class="language-bash">gotop
+</code></pre>
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/clnkcHT"><p><a href="https://imgur.com/a/clnkcHT">View post on imgur.com</a></p></blockquote>
+<p><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script></p>
+<ul>
+<li>We share some more command line lurve:
+<ul>
+<li>
+<code>btop++</code> &#8211; <a href="https://github.com/aristocratos/btop">A monitor of resources</a>
+</li>
+</ul>
+</li>
+</ul>
+<pre><code class="language-bash">btop
+</code></pre>
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/aT7yVRp"><p><a href="https://imgur.com/a/aT7yVRp">btop++</a></p></blockquote>
+<p><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script></p>
+<ul>
+<li>And we go over all your amazing feedback &#8211; thanks for sending it &#8211; please keep sending it!</li>
+<li>Image credit: <a href="https://unsplash.com/@etiennegirardet">Etienne Girardet</a>
+</li>
+<li>We are running <a title="Ubuntu Podcast on Patreon" href="https://patreon.com/ubuntupodcast/">a crowd funder to cover our audio production costs on Patreon</a>.</li>
+<li>You can listen to the <a title="Ubuntu Podcast on YouTube" href="https://youtube.com/c/UbuntuPodcast">Ubuntu Podcast back catalogue on YouTube</a>.</li>
+</ul>
+<p>That&#8217;s all for this week! If there&#8217;s a topic you&#8217;d like us to discuss, or you have any feedback on previous shows, please send your comments and suggestions to <a href="./cdn-cgi/l/email-protection/index.html#e093888f97a09582958e9495908f8483819394ce8f9287"><span class="__cf_email__" data-cfemail="fd8e95928abd889f889389888d92999e9c8e89d3928f9a">[email&#160;protected]</span></a> or <a title="Ubuntu Podcast on Twitter" href="https://twitter.com/ubuntupodcast">Tweet us</a> or <a title="Ubuntu Podcast on Mastodon" href="https://octodon.social/@ubuntupodcast">Toot us</a> or <a title="Ubuntu Podcast on Facebook" href="https://www.facebook.com/UbuntuUKPodcast">Comment on our Facebook page</a> or <a title="Ubuntu Podcast on Reddit" href="https://www.reddit.com/r/UbuntuPodcast/">comment on our sub-Reddit</a>.</p>
+<ul>
+<li>Join us in the <a title="Ubuntu Podcast Chatter group on Telegram" href="./telegram/index.html">Ubuntu Podcast Telegram</a> group.</li>
+</ul>
+</section>
+<footer class="article-footer">
+<div class="post-data">
+Tagged with: <a class="btn btn-xs btn-default" href="./tag/eof/index.html" rel="tag">EOF</a> <a class="btn btn-xs btn-default" href="./tag/podcast/index.html" rel="tag">Podcast</a> <a class="btn btn-xs btn-default" href="./tag/ubuntu/index.html" rel="tag">Ubuntu</a><br>
+</div>
+<div class="post-edit"></div>
+</footer>
+</article>
+<article id="post-2164" class="post-2164 post type-post status-publish format-audio has-post-thumbnail hentry category-season-14 tag-esm tag-firefox tag-gotek tag-iphone tag-linux tag-open-source tag-podcast tag-snap tag-technology tag-ubuntu post_format-post-format-audio">
+<header>
+<h1><a href="./2021/09/23/s14e29-penultimate-episode-recorded/index.html" rel="bookmark" title="Permanent Link to S14E29 &#8211; Penultimate Episode Recorded">S14E29 &#8211; Penultimate Episode Recorded</a></h1>
+</header>
+<section class="post-meta">
+<i class="fa fa-clock-o"></i> <a href="./2021/09/23/s14e29-penultimate-episode-recorded/index.html" title="15:00" rel="bookmark">23rd September 2021</a> <i class="fa fa-user"></i> <span class="author vcard"><a class="url fn n" href="./author/samantha/index.html" title="View all posts by Samantha">Samantha</a></span>
+</section>
+<section class="post-entry">
+<a href="./2021/09/23/s14e29-penultimate-episode-recorded/index.html" title="S14E29 &#8211; Penultimate Episode Recorded">
+<img width="960" height="600" src="./wp-content/uploads/2021/09/ubuntupodcast_s14e29_header.png" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt decoding="async" srcset="./wp-content/uploads/2021/09/ubuntupodcast_s14e29_header.png 960w, ./wp-content/uploads/2021/09/ubuntupodcast_s14e29_header-300x188.png 300w, ./wp-content/uploads/2021/09/ubuntupodcast_s14e29_header-768x480.png 768w, ./wp-content/uploads/2021/09/ubuntupodcast_s14e29_header-250x156.png 250w, ./wp-content/uploads/2021/09/ubuntupodcast_s14e29_header-600x375.png 600w" sizes="(max-width: 960px) 100vw, 960px"> </a>
+<p>This week we&#8217;ve been buying iPhones and playing with floppy disk emulators. We bring you new from the Ubuntu community and our favourite stories from past episodes of Ubuntu Podcast.</p>
+<p></p>
+<div class="powerpress_player" id="powerpress_player_5764"><audio class="wp-audio-shortcode" id="audio-2164-3" preload="none" style="width: 100%;" controls="controls"><source type="audio/mpeg" src="https://static.ubuntupodcast.org/ubuntupodcast/s14/e29/ubuntupodcast_s14e29.mp3?_=3"><a href="https://static.ubuntupodcast.org/ubuntupodcast/s14/e29/ubuntupodcast_s14e29.mp3">https://static.ubuntupodcast.org/ubuntupodcast/s14/e29/ubuntupodcast_s14e29.mp3</a></audio></div>
+<p class="powerpress_links powerpress_links_mp3">Podcast: <a href="https://static.ubuntupodcast.org/ubuntupodcast/s14/e29/ubuntupodcast_s14e29.mp3" class="powerpress_link_pinw" target="_blank" title="Play in new window" onclick="return powerpress_pinw('.//?powerpress_pinw=2164-podcast');" rel="nofollow">Play in new window</a> | <a href="https://static.ubuntupodcast.org/ubuntupodcast/s14/e29/ubuntupodcast_s14e29.mp3" class="powerpress_link_d" title="Download" rel="nofollow" download="ubuntupodcast_s14e29.mp3">Download</a></p>
+<p>It&#8217;s Season 14 Episode 29 of the Ubuntu Podcast! <a href="https://twitter.com/popey" title="popey on Twitter">Alan Pope</a>, <a href="https://twitter.com/marxjohnson" title="Mark on Twitter">Mark Johnson</a> and <a href="https://twitter.com/m_wimpress" title="Martin on Twitter">Martin Wimpress</a> are connected and speaking to your brain.</p>
+<p>In this week&#8217;s show:</p>
+<ul>
+<li>We discuss what we&#8217;ve been up to recently:
+<ul>
+<li>Martin has been <a href="https://www.apple.com/uk/iphone/">buying iPhones</a>.</li>
+<li>Alan has been playing with <a href="http://www.gotekemulator.com/">Gotek Emulator</a>.</li>
+</ul>
+</li>
+<li>We discuss the community news:
+<ul>
+<li><a href="https://fridge.ubuntu.com/2021/09/17/ubuntu-18-04-6-lts-released/">Ubuntu 18.04.6 LTS released</a></li>
+<li><a href="https://ubuntu.com/blog/ubuntu-14-04-and-16-04-lifecycle-extended-to-ten-years">Ubuntu 14.04 and 16.04 lifecycle extended to ten years</a></li>
+<li><a href="https://discourse.ubuntu.com/t/feature-freeze-exception-seeding-the-official-firefox-snap-in-ubuntu-desktop/24210">Ubuntu is switching the default Firefox install from deb to snap</a></li>
+</ul>
+</li>
+<li>We mention some events:
+<ul>
+<li>
+<a href="https://www.ubucon.asia/">UbuCon Asia 2021</a>: 25 to 26 of Sept 2021 &#8211; Online.</li>
+</ul>
+</li>
+<li>We discuss the news our favourite news stories from Ubuntu Podcasts past:
+<ul>
+<li><a href="https://www.youtube.com/watch?v=cK8i6aMG9VM">YouTuber Jim Sterling has revealed a workaround for YouTube&#8217;s Content ID system</a></li>
+<li><a href="http://podcast.ubuntu-uk.org/2008/07/31/s01e11-blowin-in-the-wind/">Season 1 Episode 11</a></li>
+<li><a href="https://www.youtube.com/watch?v=v_UyVmITiYQ">Google Wave</a></li>
+</ul>
+</li>
+<li>Image credit: <a href="https://unsplash.com/@lunarts">Volodymyr Hryshchenko</a>
+</li>
+<li>We are running <a href="https://patreon.com/ubuntupodcast/" title="Ubuntu Podcast on Patreon">a crowd funder to cover our audio production costs on Patreon</a>.</li>
+<li>You can listen to the <a href="https://youtube.com/c/UbuntuPodcast" title="Ubuntu Podcast on YouTube">Ubuntu Podcast back catalogue on YouTube</a>.</li>
+</ul>
+<p>That&#8217;s all for this week! If there&#8217;s a topic you&#8217;d like us to discuss, or you have any feedback on previous shows, please send your comments and suggestions to <a href="./cdn-cgi/l/email-protection/index.html#2152494e56615443544f5554514e45424052550f4e5346"><span class="__cf_email__" data-cfemail="b3c0dbdcc4f3c6d1c6ddc7c6c3dcd7d0d2c0c79ddcc1d4">[email&#160;protected]</span></a> or <a href="https://twitter.com/ubuntupodcast" title="Ubuntu Podcast on Twitter">Tweet us</a> or <a href="https://octodon.social/@ubuntupodcast" title="Ubuntu Podcast on Mastodon">Toot us</a> or <a href="https://www.facebook.com/UbuntuUKPodcast" title="Ubuntu Podcast on Facebook">Comment on our Facebook page</a> or <a href="https://www.reddit.com/r/UbuntuPodcast/" title="Ubuntu Podcast on Reddit">comment on our sub-Reddit</a>.</p>
+<ul>
+<li>Join us in the <a href="./telegram/index.html" title="Ubuntu Podcast Chatter group on Telegram">Ubuntu Podcast Telegram</a> group.</li>
+</ul>
+</section>
+<footer class="article-footer">
+<div class="post-data">
+Tagged with: <a class="btn btn-xs btn-default" href="./tag/esm/index.html" rel="tag">ESM</a> <a class="btn btn-xs btn-default" href="./tag/firefox/index.html" rel="tag">Firefox</a> <a class="btn btn-xs btn-default" href="./tag/gotek/index.html" rel="tag">Gotek</a> <a class="btn btn-xs btn-default" href="./tag/iphone/index.html" rel="tag">iPhone</a> <a class="btn btn-xs btn-default" href="./tag/linux/index.html" rel="tag">Linux</a> <a class="btn btn-xs btn-default" href="./tag/open-source/index.html" rel="tag">Open Source</a> <a class="btn btn-xs btn-default" href="./tag/podcast/index.html" rel="tag">Podcast</a> <a class="btn btn-xs btn-default" href="./tag/snap/index.html" rel="tag">Snap</a> <a class="btn btn-xs btn-default" href="./tag/technology/index.html" rel="tag">Technology</a> <a class="btn btn-xs btn-default" href="./tag/ubuntu/index.html" rel="tag">Ubuntu</a><br>
+</div>
+<div class="post-edit"></div>
+</footer>
+</article>
+<article id="post-2157" class="post-2157 post type-post status-publish format-audio has-post-thumbnail hentry category-season-14 tag-bash tag-linux tag-open-source tag-podcast tag-steam tag-technology tag-ubuntu tag-windows-terminal post_format-post-format-audio">
+<header>
+<h1><a href="./2021/09/16/s14e28-tanks-rewarding-gender/index.html" rel="bookmark" title="Permanent Link to S14E28 &#8211; Tanks Rewarding Gender">S14E28 &#8211; Tanks Rewarding Gender</a></h1>
+</header>
+<section class="post-meta">
+<i class="fa fa-clock-o"></i> <a href="./2021/09/16/s14e28-tanks-rewarding-gender/index.html" title="15:00" rel="bookmark">16th September 2021</a> <i class="fa fa-user"></i> <span class="author vcard"><a class="url fn n" href="./author/samantha/index.html" title="View all posts by Samantha">Samantha</a></span>
+</section>
+<section class="post-entry">
+<a href="./2021/09/16/s14e28-tanks-rewarding-gender/index.html" title="S14E28 &#8211; Tanks Rewarding Gender">
+<img width="960" height="600" src="./wp-content/uploads/2021/09/ubuntupodcast_s14e28_header.png" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt decoding="async" srcset="./wp-content/uploads/2021/09/ubuntupodcast_s14e28_header.png 960w, ./wp-content/uploads/2021/09/ubuntupodcast_s14e28_header-300x188.png 300w, ./wp-content/uploads/2021/09/ubuntupodcast_s14e28_header-768x480.png 768w, ./wp-content/uploads/2021/09/ubuntupodcast_s14e28_header-250x156.png 250w, ./wp-content/uploads/2021/09/ubuntupodcast_s14e28_header-600x375.png 600w" sizes="(max-width: 960px) 100vw, 960px"> </a>
+<p>This week we&#8217;ve been playing with Steam and the Windows Terminal. We look back at how Ubuntu and evolved over the years, bring you some command line love and go over all your feedback.</p>
+<p></p>
+<div class="powerpress_player" id="powerpress_player_5765"><audio class="wp-audio-shortcode" id="audio-2157-4" preload="none" style="width: 100%;" controls="controls"><source type="audio/mpeg" src="https://static.ubuntupodcast.org/ubuntupodcast/s14/e28/ubuntupodcast_s14e28.mp3?_=4"><a href="https://static.ubuntupodcast.org/ubuntupodcast/s14/e28/ubuntupodcast_s14e28.mp3">https://static.ubuntupodcast.org/ubuntupodcast/s14/e28/ubuntupodcast_s14e28.mp3</a></audio></div>
+<p class="powerpress_links powerpress_links_mp3">Podcast: <a href="https://static.ubuntupodcast.org/ubuntupodcast/s14/e28/ubuntupodcast_s14e28.mp3" class="powerpress_link_pinw" target="_blank" title="Play in new window" onclick="return powerpress_pinw('.//?powerpress_pinw=2157-podcast');" rel="nofollow">Play in new window</a> | <a href="https://static.ubuntupodcast.org/ubuntupodcast/s14/e28/ubuntupodcast_s14e28.mp3" class="powerpress_link_d" title="Download" rel="nofollow" download="ubuntupodcast_s14e28.mp3">Download</a></p>
+<p>It&#8217;s Season 14 Episode 28 of the Ubuntu Podcast! <a title="popey on Twitter" href="https://twitter.com/popey">Alan Pope</a>, <a title="Mark on Twitter" href="https://twitter.com/marxjohnson">Mark Johnson</a> and <a title="Martin on Twitter" href="https://twitter.com/m_wimpress">Martin Wimpress</a> are connected and speaking to your brain.</p>
+<p>In this week&#8217;s show:</p>
+<ul>
+<li>We discuss what we&#8217;ve been up to recently:
+<ul>
+<li>Mark has been using <a href="https://aka.ms/terminal">Windows Terminal</a>.</li>
+<li>Alan has been playing with <a href="https://store.steampowered.com/">steam</a>.</li>
+</ul>
+</li>
+<li>We have a little Ubuntu retrospective.</li>
+<li>We share a Command Line Lurve:
+<ul>
+<li>Bash web server &#8211; serve bash command output as a web page</li>
+</ul>
+</li>
+</ul>
+<pre><code class="language-bash">pip install ansi2html
+while true;
+do
+  echo -e "HTTP/1.1 200 OK\n\n$(top -n 1 | ansi2html)" | nc -l -k -p 8080 -q 1;
+done
+</code></pre>
+<ul>
+<li>And we go over all your amazing feedback &#8211; thanks for sending it &#8211; please keep sending it!</li>
+<li>Image credit: <a href="https://unsplash.com/@suuamr">Suu Amr</a>
+</li>
+<li>We are running <a title="Ubuntu Podcast on Patreon" href="https://patreon.com/ubuntupodcast/">a crowd funder to cover our audio production costs on Patreon</a>.</li>
+<li>You can listen to the <a title="Ubuntu Podcast on YouTube" href="https://youtube.com/c/UbuntuPodcast">Ubuntu Podcast back catalogue on YouTube</a>.</li>
+</ul>
+<p>That&#8217;s all for this week! If there&#8217;s a topic you&#8217;d like us to discuss, or you have any feedback on previous shows, please send your comments and suggestions to <a href="./cdn-cgi/l/email-protection/index.html#cdbea5a2ba8db8afb8a3b9b8bda2a9aeacbeb9e3a2bfaa"><span class="__cf_email__" data-cfemail="84f7ecebf3c4f1e6f1eaf0f1f4ebe0e7e5f7f0aaebf6e3">[email&#160;protected]</span></a> or <a title="Ubuntu Podcast on Twitter" href="https://twitter.com/ubuntupodcast">Tweet us</a> or <a title="Ubuntu Podcast on Mastodon" href="https://octodon.social/@ubuntupodcast">Toot us</a> or <a title="Ubuntu Podcast on Facebook" href="https://www.facebook.com/UbuntuUKPodcast">Comment on our Facebook page</a> or <a title="Ubuntu Podcast on Reddit" href="https://www.reddit.com/r/UbuntuPodcast/">comment on our sub-Reddit</a>.</p>
+<ul>
+<li>Join us in the <a title="Ubuntu Podcast Chatter group on Telegram" href="./telegram/index.html">Ubuntu Podcast Telegram</a> group.</li>
+</ul>
+</section>
+<footer class="article-footer">
+<div class="post-data">
+Tagged with: <a class="btn btn-xs btn-default" href="./tag/bash/index.html" rel="tag">Bash</a> <a class="btn btn-xs btn-default" href="./tag/linux/index.html" rel="tag">Linux</a> <a class="btn btn-xs btn-default" href="./tag/open-source/index.html" rel="tag">Open Source</a> <a class="btn btn-xs btn-default" href="./tag/podcast/index.html" rel="tag">Podcast</a> <a class="btn btn-xs btn-default" href="./tag/steam/index.html" rel="tag">Steam</a> <a class="btn btn-xs btn-default" href="./tag/technology/index.html" rel="tag">Technology</a> <a class="btn btn-xs btn-default" href="./tag/ubuntu/index.html" rel="tag">Ubuntu</a> <a class="btn btn-xs btn-default" href="./tag/windows-terminal/index.html" rel="tag">Windows Terminal</a><br>
+</div>
+<div class="post-edit"></div>
+</footer>
+</article>
+<article id="post-2146" class="post-2146 post type-post status-publish format-audio has-post-thumbnail hentry category-season-14 tag-linux tag-octava tag-open-source tag-openspades tag-podcast tag-technology tag-ubuntu post_format-post-format-audio">
+<header>
+<h1><a href="./2021/09/09/s14e27-drip-with-nods/index.html" rel="bookmark" title="Permanent Link to S14E27 &#8211; Drip With Nods">S14E27 &#8211; Drip With Nods</a></h1>
+</header>
+<section class="post-meta">
+<i class="fa fa-clock-o"></i> <a href="./2021/09/09/s14e27-drip-with-nods/index.html" title="15:00" rel="bookmark">9th September 2021</a> <i class="fa fa-user"></i> <span class="author vcard"><a class="url fn n" href="./author/samantha/index.html" title="View all posts by Samantha">Samantha</a></span>
+</section>
+<section class="post-entry">
+<a href="./2021/09/09/s14e27-drip-with-nods/index.html" title="S14E27 &#8211; Drip With Nods">
+<img width="960" height="600" src="./wp-content/uploads/2021/09/ubuntupodcast_s14e27_header.png" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt decoding="async" srcset="./wp-content/uploads/2021/09/ubuntupodcast_s14e27_header.png 960w, ./wp-content/uploads/2021/09/ubuntupodcast_s14e27_header-300x188.png 300w, ./wp-content/uploads/2021/09/ubuntupodcast_s14e27_header-768x480.png 768w, ./wp-content/uploads/2021/09/ubuntupodcast_s14e27_header-250x156.png 250w, ./wp-content/uploads/2021/09/ubuntupodcast_s14e27_header-600x375.png 600w" sizes="(max-width: 960px) 100vw, 960px"> </a>
+<p>This week we&#8217;ve been buying technology from Russia and playing OpenSpades. We announce that the Ubuntu Podcast is ending and round up our favourite stories from the tech news.</p>
+<p></p>
+<div class="powerpress_player" id="powerpress_player_5766"><audio class="wp-audio-shortcode" id="audio-2146-5" preload="none" style="width: 100%;" controls="controls"><source type="audio/mpeg" src="https://static.ubuntupodcast.org/ubuntupodcast/s14/e27/ubuntupodcast_s14e27.mp3?_=5"><a href="https://static.ubuntupodcast.org/ubuntupodcast/s14/e27/ubuntupodcast_s14e27.mp3">https://static.ubuntupodcast.org/ubuntupodcast/s14/e27/ubuntupodcast_s14e27.mp3</a></audio></div>
+<p class="powerpress_links powerpress_links_mp3">Podcast: <a href="https://static.ubuntupodcast.org/ubuntupodcast/s14/e27/ubuntupodcast_s14e27.mp3" class="powerpress_link_pinw" target="_blank" title="Play in new window" onclick="return powerpress_pinw('.//?powerpress_pinw=2146-podcast');" rel="nofollow">Play in new window</a> | <a href="https://static.ubuntupodcast.org/ubuntupodcast/s14/e27/ubuntupodcast_s14e27.mp3" class="powerpress_link_d" title="Download" rel="nofollow" download="ubuntupodcast_s14e27.mp3">Download</a></p>
+<p>It&#8217;s Season 14 Episode 27 of the Ubuntu Podcast! <a title="popey on Twitter" href="https://twitter.com/popey">Alan Pope</a>, <a title="Mark on Twitter" href="https://twitter.com/marxjohnson">Mark Johnson</a> and <a title="Martin on Twitter" href="https://twitter.com/m_wimpress">Martin Wimpress</a> are connected and speaking to your brain.</p>
+<p>In this week&#8217;s show:</p>
+<ul>
+<li>We discuss what we&#8217;ve been up to recently:
+<ul>
+<li>Martin has been buying technology from mother Russia &#x1f1f7;&#x1f1fa; &#8211; <a href="https://www.oktava-shop.com/Small-and-medium-diaphragm-condenser-mics/Oktava-MK-012-01.html?language=en">Oktava MK 012</a>
+</li>
+<li>Alan has been playing <a href="https://popeyspad.es/posts/2021/09/server-update/">OpenSpades</a>
+</li>
+</ul>
+</li>
+<li>We discuss the community news:
+<ul>
+<li>
+<strong>The Ubuntu Podcast is ending.</strong>
+<ul>
+<li>The final episode will be Season 14 Episode 30 and will be released on Thursday, September 30th 2021.</li>
+<li>Online afterparty with listners on Friday, October 1st 2021 (details to follow).</li>
+<li>
+<a href="./donate/index.html">Patreon and PayPal</a> donations will remain open until the payments for September 2021 are processed, then both will be terminated.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>We discuss the news:
+<ul>
+<li><a href="https://www.kickstarter.com/projects/babyengineering/computer-engineering-for-babies">Computer Engineering for Babies Book</a></li>
+<li><a href="https://www.cnbc.com/2021/09/01/how-to-use-twitter-super-follows-to-earn-money.html">Twitter figures out a business model</a></li>
+<li><a href="https://petapixel.com/2021/08/30/googles-new-ai-photo-upscaling-tech-is-jaw-dropping/">Google announces new photo upscaling tech</a></li>
+</ul>
+</li>
+<li>Image credit: <a href="https://unsplash.com/@luis_tosta">Luis Tosta</a>
+</li>
+<li>We are running <a title="Ubuntu Podcast on Patreon" href="https://patreon.com/ubuntupodcast/">a crowd funder to cover our audio production costs on Patreon</a>.</li>
+<li>You can listen to the <a title="Ubuntu Podcast on YouTube" href="https://youtube.com/c/UbuntuPodcast">Ubuntu Podcast back catalogue on YouTube</a>.</li>
+</ul>
+<p>That&#8217;s all for this week! If there&#8217;s a topic you&#8217;d like us to discuss, or you have any feedback on previous shows, please send your comments and suggestions to <a href="./cdn-cgi/l/email-protection/index.html#6c1f04031b2c190e190218191c03080f0d1f1842031e0b"><span class="__cf_email__" data-cfemail="07746f6870477265726973727768636466747329687560">[email&#160;protected]</span></a> or <a title="Ubuntu Podcast on Twitter" href="https://twitter.com/ubuntupodcast">Tweet us</a> or <a title="Ubuntu Podcast on Mastodon" href="https://octodon.social/@ubuntupodcast">Toot us</a> or <a title="Ubuntu Podcast on Facebook" href="https://www.facebook.com/UbuntuUKPodcast">Comment on our Facebook page</a> or <a title="Ubuntu Podcast on Reddit" href="https://www.reddit.com/r/UbuntuPodcast/">comment on our sub-Reddit</a>.</p>
+<ul>
+<li>Join us in the <a title="Ubuntu Podcast Chatter group on Telegram" href="./telegram/index.html">Ubuntu Podcast Telegram</a> group.</li>
+</ul>
+</section>
+<footer class="article-footer">
+<div class="post-data">
+Tagged with: <a class="btn btn-xs btn-default" href="./tag/linux/index.html" rel="tag">Linux</a> <a class="btn btn-xs btn-default" href="./tag/octava/index.html" rel="tag">Octava</a> <a class="btn btn-xs btn-default" href="./tag/open-source/index.html" rel="tag">Open Source</a> <a class="btn btn-xs btn-default" href="./tag/openspades/index.html" rel="tag">OpenSpades</a> <a class="btn btn-xs btn-default" href="./tag/podcast/index.html" rel="tag">Podcast</a> <a class="btn btn-xs btn-default" href="./tag/technology/index.html" rel="tag">Technology</a> <a class="btn btn-xs btn-default" href="./tag/ubuntu/index.html" rel="tag">Ubuntu</a><br>
+</div>
+<div class="post-edit"></div>
+</footer>
+</article>
+<nav>
+<ul class="pager">
+<li class="previous"><a href="./page/2/index.html">&#8249; Older posts</a></li>
+<li class="next">
+</ul>
+</nav>
+</div>
+</div>
+<div class="col-lg-3">
+<aside id="widgets" class="well">
+<div id="media_image-2" class="widget-wrapper widget_media_image"><img width="150" height="150" src="./wp-content/uploads/2016/02/uplogo_250-150x150.png" class="image wp-image-421 aligncenter attachment-0x0 size-0x0" alt decoding="async" style="max-width: 100%; height: auto;" srcset="./wp-content/uploads/2016/02/uplogo_250-150x150.png 150w, ./wp-content/uploads/2016/02/uplogo_250-200x200.png 200w, ./wp-content/uploads/2016/02/uplogo_250.png 250w" sizes="(max-width: 150px) 100vw, 150px"></div>
+<div id="nav_menu-2" class="widget-wrapper widget_nav_menu">
+<div class="widget-title">About the Podcast</div>
+<div class="menu-the-podcast-container"><ul id="menu-the-podcast-1" class="menu">
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-355"><a href="./about/index.html">The Show</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-366"><a href="./presenters/index.html">The Presenters</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-354"><a href="./sponsors/index.html">The Sponsors</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-923"><a href="./telegram/index.html">Telegram Chatter</a></li>
+</ul></div>
+</div>
+<div id="media_image-3" class="widget-wrapper widget_media_image">
+<div class="widget-title">Sponsors</div>
+<div style="width: 250px" class="wp-caption alignnone">
+<a href="https://bitfolk.com/" target="_blank" rel="noopener"><img width="240" height="72" src="./wp-content/uploads/2016/02/bitfolk-1.png" class="image wp-image-420 aligncenter attachment-full size-full" alt="Bitfolk.com" decoding="async" style="max-width: 100%; height: auto;" title="Bitfolk.com"></a><p class="wp-caption-text">no-nonsense VPS hosting</p>
+</div>
+</div>
+<div id="media_image-4" class="widget-wrapper widget_media_image">
+<div class="widget-title">Joe Ressington</div>
+<div style="width: 310px" class="wp-caption alignnone">
+<a href="https://joeress.com/"><img width="300" height="300" src="./wp-content/uploads/2020/05/photo_2020-05-27_22-56-35-300x300.jpg" class="image wp-image-1720  attachment-medium size-medium" alt="JoeRess" decoding="async" style="max-width: 100%; height: auto;" title="Joe Ressington" srcset="./wp-content/uploads/2020/05/photo_2020-05-27_22-56-35-300x300.jpg 300w, ./wp-content/uploads/2020/05/photo_2020-05-27_22-56-35-1024x1024.jpg 1024w, ./wp-content/uploads/2020/05/photo_2020-05-27_22-56-35-150x150.jpg 150w, ./wp-content/uploads/2020/05/photo_2020-05-27_22-56-35-768x768.jpg 768w, ./wp-content/uploads/2020/05/photo_2020-05-27_22-56-35-200x200.jpg 200w, ./wp-content/uploads/2020/05/photo_2020-05-27_22-56-35-400x400.jpg 400w, ./wp-content/uploads/2020/05/photo_2020-05-27_22-56-35.jpg 1280w" sizes="(max-width: 300px) 100vw, 300px"></a><p class="wp-caption-text">Pro podcasting production services</p>
+</div>
+</div>
+<div id="recent-posts-2" class="widget-wrapper widget_recent_entries">
+<div class="widget-title">Recent Posts</div>
+<ul>
+<li>
+<a href="./2023/04/16/linux-matters-is-coming/index.html">Linux Matters is coming&#8230;</a>
+</li>
+<li>
+<a href="./2021/09/30/s14e30-final-episode-recorded/index.html">S14E30 &#8211; Final Episode Recorded</a>
+</li>
+<li>
+<a href="./2021/09/23/s14e29-penultimate-episode-recorded/index.html">S14E29 &#8211; Penultimate Episode Recorded</a>
+</li>
+<li>
+<a href="./2021/09/16/s14e28-tanks-rewarding-gender/index.html">S14E28 &#8211; Tanks Rewarding Gender</a>
+</li>
+<li>
+<a href="./2021/09/09/s14e27-drip-with-nods/index.html">S14E27 &#8211; Drip With Nods</a>
+</li>
+</ul>
+</div>
+<div id="recent-comments-2" class="widget-wrapper widget_recent_comments">
+<div class="widget-title">Recent Comments</div>
+<ul id="recentcomments">
+<li class="recentcomments">
+<span class="comment-author-link">Torin Doyle</span> on <a href="./2023/04/16/linux-matters-is-coming/index.html#comment-9489">Linux Matters is coming&#8230;</a>
+</li>
+<li class="recentcomments">
+<span class="comment-author-link">Kenneth L</span> on <a href="./2023/04/16/linux-matters-is-coming/index.html#comment-9488">Linux Matters is coming&#8230;</a>
+</li>
+<li class="recentcomments">
+<span class="comment-author-link">Torin Doyle</span> on <a href="./2021/09/23/s14e29-penultimate-episode-recorded/index.html#comment-9456">S14E29 &#8211; Penultimate Episode Recorded</a>
+</li>
+<li class="recentcomments">
+<span class="comment-author-link">Torin Doyle</span> on <a href="./2021/09/30/s14e30-final-episode-recorded/index.html#comment-9455">S14E30 &#8211; Final Episode Recorded</a>
+</li>
+<li class="recentcomments">
+<span class="comment-author-link">Torin Doyle</span> on <a href="./2021/09/23/s14e29-penultimate-episode-recorded/index.html#comment-9454">S14E29 &#8211; Penultimate Episode Recorded</a>
+</li>
+</ul>
+</div>
+<div id="categories-2" class="widget-wrapper widget_categories">
+<div class="widget-title">Categories</div>
+<ul>
+<li class="cat-item cat-item-3">
+<a href="./category/season-08/index.html">Season 08</a>
+</li>
+<li class="cat-item cat-item-30">
+<a href="./category/season-09/index.html">Season 09</a>
+</li>
+<li class="cat-item cat-item-333">
+<a href="./category/season-10/index.html">Season 10</a>
+</li>
+<li class="cat-item cat-item-522">
+<a href="./category/season-11/index.html">Season 11</a>
+</li>
+<li class="cat-item cat-item-746">
+<a href="./category/season-12/index.html">Season 12</a>
+</li>
+<li class="cat-item cat-item-906">
+<a href="./category/season-13/index.html">Season 13</a>
+</li>
+<li class="cat-item cat-item-1069">
+<a href="./category/season-14/index.html">Season 14</a>
+</li>
+</ul>
+</div>
+<div id="archives-2" class="widget-wrapper widget_archive">
+<div class="widget-title">Archives</div>
+<ul>
+<li><a href="./2023/04/index.html">April 2023</a></li>
+<li><a href="./2021/09/index.html">September 2021</a></li>
+<li><a href="./2021/08/index.html">August 2021</a></li>
+<li><a href="./2021/07/index.html">July 2021</a></li>
+<li><a href="./2021/06/index.html">June 2021</a></li>
+<li><a href="./2021/05/index.html">May 2021</a></li>
+<li><a href="./2021/04/index.html">April 2021</a></li>
+<li><a href="./2021/03/index.html">March 2021</a></li>
+<li><a href="./2020/12/index.html">December 2020</a></li>
+<li><a href="./2020/11/index.html">November 2020</a></li>
+<li><a href="./2020/10/index.html">October 2020</a></li>
+<li><a href="./2020/09/index.html">September 2020</a></li>
+<li><a href="./2020/08/index.html">August 2020</a></li>
+<li><a href="./2020/07/index.html">July 2020</a></li>
+<li><a href="./2020/06/index.html">June 2020</a></li>
+<li><a href="./2020/05/index.html">May 2020</a></li>
+<li><a href="./2020/04/index.html">April 2020</a></li>
+<li><a href="./2020/03/index.html">March 2020</a></li>
+<li><a href="./2019/12/index.html">December 2019</a></li>
+<li><a href="./2019/11/index.html">November 2019</a></li>
+<li><a href="./2019/10/index.html">October 2019</a></li>
+<li><a href="./2019/09/index.html">September 2019</a></li>
+<li><a href="./2019/08/index.html">August 2019</a></li>
+<li><a href="./2019/07/index.html">July 2019</a></li>
+<li><a href="./2019/06/index.html">June 2019</a></li>
+<li><a href="./2019/05/index.html">May 2019</a></li>
+<li><a href="./2019/04/index.html">April 2019</a></li>
+<li><a href="./2019/01/index.html">January 2019</a></li>
+<li><a href="./2018/12/index.html">December 2018</a></li>
+<li><a href="./2018/11/index.html">November 2018</a></li>
+<li><a href="./2018/10/index.html">October 2018</a></li>
+<li><a href="./2018/09/index.html">September 2018</a></li>
+<li><a href="./2018/08/index.html">August 2018</a></li>
+<li><a href="./2018/07/index.html">July 2018</a></li>
+<li><a href="./2018/06/index.html">June 2018</a></li>
+<li><a href="./2018/05/index.html">May 2018</a></li>
+<li><a href="./2018/04/index.html">April 2018</a></li>
+<li><a href="./2018/03/index.html">March 2018</a></li>
+<li><a href="./2017/12/index.html">December 2017</a></li>
+<li><a href="./2017/11/index.html">November 2017</a></li>
+<li><a href="./2017/10/index.html">October 2017</a></li>
+<li><a href="./2017/09/index.html">September 2017</a></li>
+<li><a href="./2017/08/index.html">August 2017</a></li>
+<li><a href="./2017/07/index.html">July 2017</a></li>
+<li><a href="./2017/06/index.html">June 2017</a></li>
+<li><a href="./2017/05/index.html">May 2017</a></li>
+<li><a href="./2017/04/index.html">April 2017</a></li>
+<li><a href="./2017/03/index.html">March 2017</a></li>
+<li><a href="./2017/02/index.html">February 2017</a></li>
+<li><a href="./2016/12/index.html">December 2016</a></li>
+<li><a href="./2016/11/index.html">November 2016</a></li>
+<li><a href="./2016/10/index.html">October 2016</a></li>
+<li><a href="./2016/09/index.html">September 2016</a></li>
+<li><a href="./2016/08/index.html">August 2016</a></li>
+<li><a href="./2016/07/index.html">July 2016</a></li>
+<li><a href="./2016/06/index.html">June 2016</a></li>
+<li><a href="./2016/05/index.html">May 2016</a></li>
+<li><a href="./2016/04/index.html">April 2016</a></li>
+<li><a href="./2016/03/index.html">March 2016</a></li>
+<li><a href="./2016/02/index.html">February 2016</a></li>
+<li><a href="./2015/12/index.html">December 2015</a></li>
+<li><a href="./2015/11/index.html">November 2015</a></li>
+<li><a href="./2015/10/index.html">October 2015</a></li>
+<li><a href="./2015/09/index.html">September 2015</a></li>
+<li><a href="./2015/08/index.html">August 2015</a></li>
+<li><a href="./2015/07/index.html">July 2015</a></li>
+<li><a href="./2015/06/index.html">June 2015</a></li>
+<li><a href="./2015/05/index.html">May 2015</a></li>
+<li><a href="./2015/04/index.html">April 2015</a></li>
+<li><a href="./2015/03/index.html">March 2015</a></li>
+</ul>
+</div>
+<div id="tag_cloud-2" class="widget-wrapper widget_tag_cloud">
+<div class="widget-title">Tags</div>
+<div class="tagcloud">
+<a href="./tag/chrome/index.html" class="tag-cloud-link tag-link-210 tag-link-position-1" style="font-size: 8.4545454545455pt;" aria-label="Chrome (7 items)">Chrome</a>
+<a href="./tag/debian/index.html" class="tag-cloud-link tag-link-32 tag-link-position-2" style="font-size: 10.090909090909pt;" aria-label="Debian (11 items)">Debian</a>
+<a href="./tag/dell/index.html" class="tag-cloud-link tag-link-56 tag-link-position-3" style="font-size: 9.3636363636364pt;" aria-label="Dell (9 items)">Dell</a>
+<a href="./tag/elementary/index.html" class="tag-cloud-link tag-link-154 tag-link-position-4" style="font-size: 9.7272727272727pt;" aria-label="elementary (10 items)">elementary</a>
+<a href="./tag/entroware/index.html" class="tag-cloud-link tag-link-19 tag-link-position-5" style="font-size: 10.727272727273pt;" aria-label="Entroware (13 items)">Entroware</a>
+<a href="./tag/fedora/index.html" class="tag-cloud-link tag-link-186 tag-link-position-6" style="font-size: 8.4545454545455pt;" aria-label="Fedora (7 items)">Fedora</a>
+<a href="./tag/firefox/index.html" class="tag-cloud-link tag-link-23 tag-link-position-7" style="font-size: 11.454545454545pt;" aria-label="Firefox (16 items)">Firefox</a>
+<a href="./tag/foss-talk-live/index.html" class="tag-cloud-link tag-link-62 tag-link-position-8" style="font-size: 11pt;" aria-label="FOSS Talk Live (14 items)">FOSS Talk Live</a>
+<a href="./tag/gnome/index.html" class="tag-cloud-link tag-link-251 tag-link-position-9" style="font-size: 12.818181818182pt;" aria-label="GNOME (23 items)">GNOME</a>
+<a href="./tag/google/index.html" class="tag-cloud-link tag-link-72 tag-link-position-10" style="font-size: 8.4545454545455pt;" aria-label="Google (7 items)">Google</a>
+<a href="./tag/gtk/index.html" class="tag-cloud-link tag-link-156 tag-link-position-11" style="font-size: 8pt;" aria-label="Gtk (6 items)">Gtk</a>
+<a href="./tag/kde/index.html" class="tag-cloud-link tag-link-122 tag-link-position-12" style="font-size: 13.272727272727pt;" aria-label="KDE (26 items)">KDE</a>
+<a href="./tag/kde-neon/index.html" class="tag-cloud-link tag-link-103 tag-link-position-13" style="font-size: 8.4545454545455pt;" aria-label="KDE Neon (7 items)">KDE Neon</a>
+<a href="./tag/lenovo/index.html" class="tag-cloud-link tag-link-245 tag-link-position-14" style="font-size: 8pt;" aria-label="Lenovo (6 items)">Lenovo</a>
+<a href="./tag/librem-5/index.html" class="tag-cloud-link tag-link-463 tag-link-position-15" style="font-size: 8.4545454545455pt;" aria-label="Librem 5 (7 items)">Librem 5</a>
+<a href="./tag/linux/index.html" class="tag-cloud-link tag-link-7 tag-link-position-16" style="font-size: 22pt;" aria-label="Linux (242 items)">Linux</a>
+<a href="./tag/mate/index.html" class="tag-cloud-link tag-link-250 tag-link-position-17" style="font-size: 8.9090909090909pt;" aria-label="MATE (8 items)">MATE</a>
+<a href="./tag/microbit/index.html" class="tag-cloud-link tag-link-99 tag-link-position-18" style="font-size: 8pt;" aria-label="micro:bit (6 items)">micro:bit</a>
+<a href="./tag/microsoft/index.html" class="tag-cloud-link tag-link-55 tag-link-position-19" style="font-size: 11.181818181818pt;" aria-label="Microsoft (15 items)">Microsoft</a>
+<a href="./tag/mir/index.html" class="tag-cloud-link tag-link-216 tag-link-position-20" style="font-size: 11pt;" aria-label="Mir (14 items)">Mir</a>
+<a href="./tag/mozilla/index.html" class="tag-cloud-link tag-link-12 tag-link-position-21" style="font-size: 10.090909090909pt;" aria-label="Mozilla (11 items)">Mozilla</a>
+<a href="./tag/nextcloud/index.html" class="tag-cloud-link tag-link-189 tag-link-position-22" style="font-size: 8.4545454545455pt;" aria-label="nextcloud (7 items)">nextcloud</a>
+<a href="./tag/nvidia/index.html" class="tag-cloud-link tag-link-334 tag-link-position-23" style="font-size: 9.7272727272727pt;" aria-label="nvidia (10 items)">nvidia</a>
+<a href="./tag/oggcamp/index.html" class="tag-cloud-link tag-link-18 tag-link-position-24" style="font-size: 13pt;" aria-label="OggCamp (24 items)">OggCamp</a>
+<a href="./tag/open-source/index.html" class="tag-cloud-link tag-link-8 tag-link-position-25" style="font-size: 22pt;" aria-label="Open Source (242 items)">Open Source</a>
+<a href="./tag/plasma/index.html" class="tag-cloud-link tag-link-485 tag-link-position-26" style="font-size: 8.9090909090909pt;" aria-label="Plasma (8 items)">Plasma</a>
+<a href="./tag/podcast/index.html" class="tag-cloud-link tag-link-6 tag-link-position-27" style="font-size: 22pt;" aria-label="Podcast (244 items)">Podcast</a>
+<a href="./tag/purism/index.html" class="tag-cloud-link tag-link-464 tag-link-position-28" style="font-size: 9.7272727272727pt;" aria-label="Purism (10 items)">Purism</a>
+<a href="./tag/raspberry-pi/index.html" class="tag-cloud-link tag-link-15 tag-link-position-29" style="font-size: 14.545454545455pt;" aria-label="Raspberry Pi (36 items)">Raspberry Pi</a>
+<a href="./tag/redhat/index.html" class="tag-cloud-link tag-link-75 tag-link-position-30" style="font-size: 8pt;" aria-label="RedHat (6 items)">RedHat</a>
+<a href="./tag/snap/index.html" class="tag-cloud-link tag-link-98 tag-link-position-31" style="font-size: 11.727272727273pt;" aria-label="Snap (17 items)">Snap</a>
+<a href="./tag/snapcraft/index.html" class="tag-cloud-link tag-link-147 tag-link-position-32" style="font-size: 10.727272727273pt;" aria-label="Snapcraft (13 items)">Snapcraft</a>
+<a href="./tag/sputnik/index.html" class="tag-cloud-link tag-link-140 tag-link-position-33" style="font-size: 8.4545454545455pt;" aria-label="Sputnik (7 items)">Sputnik</a>
+<a href="./tag/steam/index.html" class="tag-cloud-link tag-link-74 tag-link-position-34" style="font-size: 11.454545454545pt;" aria-label="Steam (16 items)">Steam</a>
+<a href="./tag/technology/index.html" class="tag-cloud-link tag-link-9 tag-link-position-35" style="font-size: 21.909090909091pt;" aria-label="Technology (240 items)">Technology</a>
+<a href="./tag/thinkpad/index.html" class="tag-cloud-link tag-link-330 tag-link-position-36" style="font-size: 8.4545454545455pt;" aria-label="Thinkpad (7 items)">Thinkpad</a>
+<a href="./tag/ubports/index.html" class="tag-cloud-link tag-link-568 tag-link-position-37" style="font-size: 8.4545454545455pt;" aria-label="ubports (7 items)">ubports</a>
+<a href="./tag/ubucon/index.html" class="tag-cloud-link tag-link-91 tag-link-position-38" style="font-size: 12.636363636364pt;" aria-label="UbuCon (22 items)">UbuCon</a>
+<a href="./tag/ubuntu/index.html" class="tag-cloud-link tag-link-5 tag-link-position-39" style="font-size: 22pt;" aria-label="Ubuntu (243 items)">Ubuntu</a>
+<a href="./tag/ubuntu-mate/index.html" class="tag-cloud-link tag-link-69 tag-link-position-40" style="font-size: 11.181818181818pt;" aria-label="Ubuntu MATE (15 items)">Ubuntu MATE</a>
+<a href="./tag/ubuntu-studio/index.html" class="tag-cloud-link tag-link-104 tag-link-position-41" style="font-size: 8pt;" aria-label="Ubuntu Studio (6 items)">Ubuntu Studio</a>
+<a href="./tag/ubuntu-touch/index.html" class="tag-cloud-link tag-link-151 tag-link-position-42" style="font-size: 8.9090909090909pt;" aria-label="Ubuntu Touch (8 items)">Ubuntu Touch</a>
+<a href="./tag/unity/index.html" class="tag-cloud-link tag-link-125 tag-link-position-43" style="font-size: 9.7272727272727pt;" aria-label="Unity (10 items)">Unity</a>
+<a href="./tag/wsl/index.html" class="tag-cloud-link tag-link-391 tag-link-position-44" style="font-size: 10.090909090909pt;" aria-label="WSL (11 items)">WSL</a>
+<a href="./tag/xubuntu/index.html" class="tag-cloud-link tag-link-114 tag-link-position-45" style="font-size: 8.4545454545455pt;" aria-label="Xubuntu (7 items)">Xubuntu</a>
+</div>
+</div>
+</aside>
+</div> 
+</div> </div>
+</div>
+<footer id="footer" class="clearfix">
+<div class="container">
+<hr>
+<div id="footer-wrapper">
+<div class="row">
+<div class="col-lg-6">
+</div>
+<div class="col-lg-6">
+<div class="social-icons">
+<a href="https://www.youtube.com/c/UbuntuPodcast" title="youtube" target="_blank">
+<i class="fa fa-youtube"></i>
+</a>
+<a href="https://twitter.com/ubuntupodcast" title="twitter" target="_blank">
+<i class="fa fa-twitter"></i>
+</a>
+<a href="https://www.facebook.com/UbuntuUKPodcast" title="facebook" target="_blank">
+<i class="fa fa-facebook"></i>
+</a>
+<a href="https://www.reddit.com/r/UbuntuPodcast/" title="reddit" target="_blank">
+<i class="fa fa-reddit"></i>
+</a>
+<a href="https://github.com/ubuntupodcast" title="github" target="_blank">
+<i class="fa fa-github"></i>
+</a>
+<a href="./feed/index.html" title="rss" target="_blank">
+<i class="fa fa-rss"></i>
+</a>
+</div>
+</div>
+</div>
+<div class="row">
+<div class="col-lg-4 copyright">
+<small>Copyright © 2020 <a href="http://ubuntu-uk.org/" target="_blank">Ubuntu UK Local Community Team</a>. Some rights reserved. The contents of this site (including audio) is released under a <a href="http://creativecommons.org/licenses/by-sa/3.0/" target="_blank">Creative Commons Attribution-Share Alike</a> license.</small> </div> 
+<div class="col-lg-4 scroll-top hidden-print"><a href="#scroll-top" title="scroll to top"><i class="fa fa-chevron-up"></i></a></div>
+<div class="col-lg-4 powered">
+<small><a href="http://ubuntu.com/" target="_blank">Ubuntu</a> is a registered trademark of <a href="http://canonical.com/" target="_blank">Canonical Ltd</a> and is used with their permission.</small>
+</div>
+</div>
+</div>
+</div> 
+</footer>
+<script data-cfasync="false" src="./cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>jQuery(document).ready(function () {clammrPlugin.MediaPlayer.init('.clammr-player audio');});</script><script type="text/javascript" src="./wp-content/themes/StrapPress_3.3.6/js/responsive-scripts.js?ver=1.1.0" id="responsive-scripts-js"></script>
+<script type="text/javascript" src="./wp-content/themes/StrapPress_3.3.6/js/responsive-plugins.js?ver=1.1.0" id="responsive-plugins-js"></script>
+<script defer type="text/javascript" src="https://stats.wp.com/e-202325.js" id="jetpack-stats-js"></script>
+<script type="text/javascript" id="jetpack-stats-js-after">_stq = window._stq || [];
+_stq.push([ "view", {v:'ext',blog:'82724492',post:'0',tz:'1',srv:'ubuntupodcast.org',j:'1:12.2.1'} ]);
+_stq.push([ "clickTrackerInit", "82724492", "0" ]);</script>
+<script type="text/javascript" src="./wp-content/plugins/powerpress/player.min.js?ver=6.2.2" id="powerpress-player-js"></script>
+</body>
+</html>

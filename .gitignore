@@ -1,0 +1,20 @@
+# OS metadata and local Python environments
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+__pycache__/
+*.py[cod]
+.venv/
+# Transient locks, jobs, staging and personal uploads created after handoff
+.writer.lock
+.downloads.writer.lock
+.build-*
+.handoff-edit-*
+.studio-check-*
+pool/_scratch/
+studio/state/
+pool/uploads/
+pool/prepared/**/up_*.flac
+pool/metadata/entries/up_*.json
+/runs/

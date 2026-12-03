@@ -1,0 +1,2424 @@
+[
+  {
+    "id": "sintel_mix",
+    "role": "film_mix",
+    "title": "Sintel – stereo master",
+    "credit": "© Blender Foundation | www.sintel.org",
+    "license": "CC BY 3.0",
+    "page": "https://durian.blender.org/download/",
+    "urls": [
+      "https://media.xiph.org/sintel/sintel-master-st.flac"
+    ],
+    "ext": "flac"
+  },
+  {
+    "id": "sintel_me",
+    "role": "film_me",
+    "title": "Sintel – music and effects stereo master",
+    "credit": "© Blender Foundation | www.sintel.org",
+    "license": "CC BY 3.0",
+    "page": "https://durian.blender.org/download/",
+    "urls": [
+      "https://media.xiph.org/sintel/sintel-m+e-st.flac"
+    ],
+    "ext": "flac"
+  },
+  {
+    "id": "sintel_trailer",
+    "role": "trailer",
+    "title": "Sintel – official trailer audio",
+    "credit": "© Blender Foundation | www.sintel.org",
+    "license": "CC BY 3.0",
+    "page": "https://durian.blender.org/download/",
+    "urls": [
+      "https://media.xiph.org/sintel/sintel_trailer-audio.flac"
+    ],
+    "ext": "flac"
+  },
+  {
+    "id": "tos_mix",
+    "role": "film_mix",
+    "title": "Tears of Steel – DVD stereo mix",
+    "credit": "© Blender Foundation | mango.blender.org",
+    "license": "CC BY 3.0",
+    "page": "https://mango.blender.org/download/",
+    "urls": [
+      "https://download.blender.org/demo/movies/ToS/TOS_DVDSTEREOMIX.aif",
+      "https://media.xiph.org/tearsofsteel/TOS_DVDSTEREOMIX.aif"
+    ],
+    "ext": "aif"
+  },
+  {
+    "id": "tos_me",
+    "role": "film_me",
+    "title": "Tears of Steel – DVD music and effects without dialogue",
+    "credit": "© Blender Foundation | mango.blender.org",
+    "license": "CC BY 3.0",
+    "page": "https://mango.blender.org/download/",
+    "urls": [
+      "https://download.blender.org/demo/movies/ToS/TOS_MUSIC+FX_NO_DIALOGUE.aif"
+    ],
+    "ext": "aif"
+  },
+  {
+    "id": "elephants_dream",
+    "role": "film_mix",
+    "title": "Elephants Dream – open movie",
+    "credit": "© Blender Foundation / Netherlands Media Art Institute / www.elephantsdream.org",
+    "license": "CC BY 3.0 US (archive item)",
+    "page": "https://archive.org/details/ElephantsDream",
+    "urls": [
+      "https://archive.org/download/ElephantsDream/ed_1024.mp4"
+    ],
+    "ext": "mp4"
+  },
+  {
+    "id": "kenney_digital",
+    "role": "electronic_sfx_pack",
+    "title": "63 Digital Sound Effects",
+    "credit": "Kenney (kenney.nl)",
+    "license": "CC0 1.0",
+    "page": "https://opengameart.org/content/63-digital-sound-effects-lasers-phasers-space-etc",
+    "urls": [
+      "https://opengameart.org/sites/default/files/Digital_SFX_Set.zip"
+    ],
+    "ext": "zip"
+  },
+  {
+    "id": "kenney_ui",
+    "role": "electronic_sfx_pack",
+    "title": "51 UI Sound Effects",
+    "credit": "Kenney (kenney.nl)",
+    "license": "CC0 1.0",
+    "page": "https://opengameart.org/content/51-ui-sound-effects-buttons-switches-and-clicks",
+    "urls": [
+      "https://opengameart.org/sites/default/files/UI_SFX_Set.zip"
+    ],
+    "ext": "zip"
+  },
+  {
+    "id": "kenney_rpg",
+    "role": "game_foley_pack",
+    "title": "50 RPG Sound Effects",
+    "credit": "Kenney (kenney.nl)",
+    "license": "CC0 1.0",
+    "page": "https://opengameart.org/content/50-rpg-sound-effects",
+    "urls": [
+      "https://opengameart.org/sites/default/files/RPGsounds_Kenney.zip"
+    ],
+    "ext": "zip"
+  },
+  {
+    "id": "applause_studio",
+    "role": "applause",
+    "title": "Applause Edited 1 (HQ preview)",
+    "credit": "Sadiquecat / Freesound",
+    "license": "CC0 1.0",
+    "page": "https://freesound.org/people/Sadiquecat/sounds/777707/",
+    "urls": [
+      "https://cdn.freesound.org/previews/777/777707_5287430-hq.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_fluidscape",
+    "role": "instrumental",
+    "title": "Fluidscape",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fluidscape.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_ever_mindful",
+    "role": "instrumental",
+    "title": "Ever Mindful",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ever%20Mindful.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_concentration",
+    "role": "instrumental",
+    "title": "Concentration",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Concentration.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_dream_culture",
+    "role": "instrumental",
+    "title": "Dream Culture",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dream%20Culture.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_meditation_impromptu_01",
+    "role": "instrumental",
+    "title": "Meditation Impromptu 01",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meditation%20Impromptu%2001.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_monkeys_spinning_monkeys",
+    "role": "instrumental",
+    "title": "Monkeys Spinning Monkeys",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Monkeys%20Spinning%20Monkeys.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_carefree",
+    "role": "instrumental",
+    "title": "Carefree",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_local_forecast",
+    "role": "instrumental",
+    "title": "Local Forecast",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Local%20Forecast.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_wallpaper",
+    "role": "instrumental",
+    "title": "Wallpaper",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wallpaper.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_pamgaea",
+    "role": "instrumental",
+    "title": "Pamgaea",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pamgaea.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_long_road_ahead",
+    "role": "instrumental",
+    "title": "Long Road Ahead",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Road%20Ahead.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_sneaky_snitch",
+    "role": "instrumental",
+    "title": "Sneaky Snitch",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sneaky%20Snitch.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_airport_lounge",
+    "role": "instrumental",
+    "title": "Airport Lounge",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Airport%20Lounge.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_easy_lemon",
+    "role": "instrumental",
+    "title": "Easy Lemon",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Easy%20Lemon.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_8bit_dungeon_level",
+    "role": "instrumental",
+    "title": "8bit Dungeon Level",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/8bit%20Dungeon%20Level.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_8bit_dungeon_boss",
+    "role": "instrumental",
+    "title": "8bit Dungeon Boss",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/8bit%20Dungeon%20Boss.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_almost_in_f",
+    "role": "instrumental",
+    "title": "Almost in F",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Almost%20in%20F.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_comfortable_mystery",
+    "role": "instrumental",
+    "title": "Comfortable Mystery",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Comfortable%20Mystery.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_mesmerize",
+    "role": "instrumental",
+    "title": "Mesmerize",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mesmerize.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "km_deliberate_thought",
+    "role": "instrumental",
+    "title": "Deliberate Thought",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/music.html",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deliberate%20Thought.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "jw_release",
+    "role": "vocal_music",
+    "title": "Release",
+    "credit": "Josh Woodward",
+    "license": "CC BY 3.0",
+    "page": "https://archive.org/details/jamendo-158415",
+    "urls": [
+      "https://archive.org/download/jamendo-158415/01-1341625-Josh%20Woodward-Release.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "jw_knock",
+    "role": "vocal_music",
+    "title": "Knock",
+    "credit": "Josh Woodward",
+    "license": "CC BY 3.0",
+    "page": "https://archive.org/details/jamendo-158415",
+    "urls": [
+      "https://archive.org/download/jamendo-158415/02-1341627-Josh%20Woodward-Knock.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "jw_after_the_flames",
+    "role": "vocal_music",
+    "title": "After the Flames",
+    "credit": "Josh Woodward",
+    "license": "CC BY 3.0",
+    "page": "https://archive.org/details/jamendo-158415",
+    "urls": [
+      "https://archive.org/download/jamendo-158415/03-1341628-Josh%20Woodward-After%20the%20Flames.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "jw_my_favorite_regret",
+    "role": "vocal_music",
+    "title": "My Favorite Regret",
+    "credit": "Josh Woodward",
+    "license": "CC BY 3.0",
+    "page": "https://archive.org/details/jamendo-158415",
+    "urls": [
+      "https://archive.org/download/jamendo-158415/04-1341629-Josh%20Woodward-My%20Favorite%20Regret.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "jw_the_nest",
+    "role": "vocal_music",
+    "title": "The Nest",
+    "credit": "Josh Woodward",
+    "license": "CC BY 3.0",
+    "page": "https://archive.org/details/jamendo-158415",
+    "urls": [
+      "https://archive.org/download/jamendo-158415/06-1341626-Josh%20Woodward-The%20Nest.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "jw_with_a_whimper",
+    "role": "vocal_music",
+    "title": "With a Whimper",
+    "credit": "Josh Woodward",
+    "license": "CC BY 3.0",
+    "page": "https://archive.org/details/jamendo-158415",
+    "urls": [
+      "https://archive.org/download/jamendo-158415/08-1341630-Josh%20Woodward-With%20a%20Whimper.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "jw_fallow",
+    "role": "vocal_music",
+    "title": "Fallow",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/josh-woodward-fallow",
+    "urls": [
+      "https://archive.org/download/josh-woodward-fallow/JoshWoodward-Fallow.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "jw_fallow_novox",
+    "role": "instrumental",
+    "title": "Fallow (no vocals)",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/josh-woodward-fallow",
+    "urls": [
+      "https://archive.org/download/josh-woodward-fallow/JoshWoodward-Fallow-NoVox.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "hpr3876",
+    "role": "podcast",
+    "title": "HPR 3876 – Recording An Episode For Hacker Public Radio",
+    "credit": "Ryuno-Ki / Hacker Public Radio",
+    "license": "CC BY-SA 4.0",
+    "page": "https://hackerpublicradio.org/eps/hpr3876/index.html",
+    "urls": [
+      "https://archive.org/download/hpr3876/hpr3876.mp3",
+      "https://hub.hackerpublicradio.org/ccdn.php?filename=/eps/hpr3876/hpr3876.mp3"
+    ],
+    "ext": "mp3",
+    "interior_only": true
+  },
+  {
+    "id": "hpr4472",
+    "role": "podcast",
+    "title": "HPR 4472 – Cheap Yellow Display Project",
+    "credit": "Trey / Hacker Public Radio",
+    "license": "CC BY-SA 4.0",
+    "page": "https://hackerpublicradio.org/eps/hpr4472/index.html",
+    "urls": [
+      "https://archive.org/download/hpr4472/hpr4472.mp3",
+      "https://hub.hackerpublicradio.org/ccdn.php?filename=/eps/hpr4472/hpr4472.mp3"
+    ],
+    "ext": "mp3",
+    "interior_only": true
+  },
+  {
+    "id": "hpr4476",
+    "role": "podcast",
+    "title": "HPR 4476 – Does AI cause brain damage?",
+    "credit": "Trollercoaster / Hacker Public Radio",
+    "license": "CC BY-SA 4.0",
+    "page": "https://hackerpublicradio.org/eps/hpr4476/index.html",
+    "urls": [
+      "https://archive.org/download/hpr4476/hpr4476.mp3",
+      "https://hub.hackerpublicradio.org/ccdn.php?filename=/eps/hpr4476/hpr4476.mp3"
+    ],
+    "ext": "mp3",
+    "interior_only": true
+  },
+  {
+    "id": "hpr4484",
+    "role": "podcast",
+    "title": "HPR 4484 – When Your Dentist Uses ChatControl Logic",
+    "credit": "Trollercoaster / Hacker Public Radio",
+    "license": "CC BY-SA 4.0",
+    "page": "https://hackerpublicradio.org/eps/hpr4484/index.html",
+    "urls": [
+      "https://archive.org/download/hpr4484/hpr4484.mp3",
+      "https://hub.hackerpublicradio.org/ccdn.php?filename=/eps/hpr4484/hpr4484.mp3"
+    ],
+    "ext": "mp3",
+    "interior_only": true
+  },
+  {
+    "id": "hpr4498",
+    "role": "podcast",
+    "title": "HPR 4498 – Living the Tux Life Episode 1",
+    "credit": "Al / Hacker Public Radio",
+    "license": "CC BY-SA 4.0",
+    "page": "https://hackerpublicradio.org/eps/hpr4498/index.html",
+    "urls": [
+      "https://archive.org/download/hpr4498/hpr4498.mp3",
+      "https://hub.hackerpublicradio.org/ccdn.php?filename=/eps/hpr4498/hpr4498.mp3"
+    ],
+    "ext": "mp3",
+    "interior_only": true
+  },
+  {
+    "id": "hpr4309",
+    "role": "interview",
+    "title": "HPR 4309 – Talking with Yorik",
+    "credit": "Trollercoaster / Hacker Public Radio",
+    "license": "CC BY-SA 4.0",
+    "page": "https://hackerpublicradio.org/eps/hpr4309/index.html",
+    "urls": [
+      "https://archive.org/download/hpr4309/hpr4309.mp3",
+      "https://hub.hackerpublicradio.org/ccdn.php?filename=/eps/hpr4309/hpr4309.mp3"
+    ],
+    "ext": "mp3",
+    "interior_only": true
+  },
+  {
+    "id": "hpr4343",
+    "role": "interview",
+    "title": "HPR 4343 – Interviewing the Redot engine Founder",
+    "credit": "Celeste / Hacker Public Radio",
+    "license": "CC BY-SA 4.0",
+    "page": "https://hackerpublicradio.org/eps/hpr4343/index.html",
+    "urls": [
+      "https://archive.org/download/hpr4343/hpr4343.mp3",
+      "https://hub.hackerpublicradio.org/ccdn.php?filename=/eps/hpr4343/hpr4343.mp3"
+    ],
+    "ext": "mp3",
+    "interior_only": true
+  },
+  {
+    "id": "hpr4242",
+    "role": "interview",
+    "title": "HPR 4242 – Interview with Lorenzo 'kelset' Sciandra",
+    "credit": "Ken Fallon / Hacker Public Radio",
+    "license": "CC BY-SA 4.0",
+    "page": "https://hackerpublicradio.org/eps/hpr4242/index.html",
+    "urls": [
+      "https://archive.org/download/hpr4242/hpr4242.mp3",
+      "https://hub.hackerpublicradio.org/ccdn.php?filename=/eps/hpr4242/hpr4242.mp3"
+    ],
+    "ext": "mp3",
+    "interior_only": true
+  },
+  {
+    "id": "hpr4411",
+    "role": "interview",
+    "title": "HPR 4411 – The Pachli project",
+    "credit": "thelovebug / Hacker Public Radio",
+    "license": "CC BY-SA 4.0",
+    "page": "https://hackerpublicradio.org/eps/hpr4411/index.html",
+    "urls": [
+      "https://archive.org/download/hpr4411/hpr4411.mp3",
+      "https://hub.hackerpublicradio.org/ccdn.php?filename=/eps/hpr4411/hpr4411.mp3"
+    ],
+    "ext": "mp3",
+    "interior_only": true
+  },
+  {
+    "id": "hpr3244",
+    "role": "interview",
+    "title": "HPR 3244 – Interview with Anco Scholte ter Horst CEO of Freedom Internet",
+    "credit": "Ken Fallon / Hacker Public Radio",
+    "license": "CC BY-SA 4.0",
+    "page": "https://hackerpublicradio.org/eps/hpr3244/index.html",
+    "urls": [
+      "https://archive.org/download/hpr3244/hpr3244.mp3",
+      "https://hub.hackerpublicradio.org/ccdn.php?filename=/eps/hpr3244/hpr3244.mp3"
+    ],
+    "ext": "mp3",
+    "interior_only": true
+  },
+  {
+    "id": "lbj_dirksen",
+    "role": "telephone",
+    "title": "LBJ and Everett Dirksen, 31 Oct 1968",
+    "credit": "Lyndon B. Johnson Presidential Library / National Archives and Records Administration",
+    "license": "See LBJ Library collection rights note (possibly copyright restricted)",
+    "page": "https://www.lbjlibrary.org/object/audio/telephone-conversation-13614-sound-recording-lbj-and-everett-dirksen-10311968-409pm",
+    "urls": [
+      "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2021-08/187903-aud-tel-wh-13614.mp3"
+    ],
+    "ext": "mp3",
+    "usage": "archive_only"
+  },
+  {
+    "id": "lbj_conference",
+    "role": "telephone",
+    "title": "Presidential conference call, 16 Oct 1968",
+    "credit": "Lyndon B. Johnson Presidential Library / National Archives and Records Administration",
+    "license": "See LBJ Library collection rights note (possibly copyright restricted)",
+    "page": "https://www.lbjlibrary.org/object/audio/telephone-conversation-13547-sound-recording-conference-call-lbj-10161968-1141am",
+    "urls": [
+      "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2021-07/187903-aud-tel-wh-13547.mp3"
+    ],
+    "ext": "mp3",
+    "usage": "archive_only"
+  },
+  {
+    "id": "cosmos_stems",
+    "role": "film_stem_pack",
+    "title": "Cosmos Laundromat: First Cycle – production audio tracks",
+    "credit": "(CC) Blender Foundation | studio.blender.org",
+    "license": "CC BY 4.0",
+    "page": "https://studio.blender.org/projects/cosmos-laundromat/gallery/?asset=1497",
+    "urls": [
+      "https://studio.blender.org/download-source/files/3e/3e3dd93f9ccb9fa7aa85523e6036e0bd93831703/3e3dd93f9ccb9fa7aa85523e6036e0bd93831703.zip?download=1"
+    ],
+    "ext": "zip",
+    "max_bytes": 1850000000,
+    "min_bytes": 1000000000
+  },
+  {
+    "id": "spring_fx",
+    "role": "film_stem_pack",
+    "title": "Spring – stereo master without music",
+    "credit": "(CC) Blender Foundation | studio.blender.org",
+    "license": "CC BY 4.0",
+    "page": "https://studio.blender.org/projects/spring/gallery/?asset=539",
+    "urls": [
+      "https://studio.blender.org/download-source/files/b6/b63f4d59017f44e393dae0bdfd48a797/b63f4d59017f44e393dae0bdfd48a797.zip?download=1"
+    ],
+    "ext": "zip",
+    "min_bytes": 80000000
+  },
+  {
+    "id": "eso_fettu",
+    "role": "documentary_stem_pack",
+    "title": "From Earth to the Universe v2 – split English stereo audio",
+    "credit": "ESO/Theofanis N. Matsopoulos (matsopoulos.blogspot.gr). Narration: Sara Mendes Da Costa. Original score: Johan B. Monell (www.johanmonell.com).",
+    "license": "CC BY 4.0 (ESO film narration)",
+    "page": "https://www.eso.org/public/videos/eso-fettu/",
+    "urls": [
+      "https://www.eso.org/public/archives/videos/broadcastaudio/eso-fettu_split_stereo_en.zip"
+    ],
+    "ext": "zip",
+    "max_bytes": 1200000000,
+    "min_bytes": 1000000,
+    "zip_select": "narration[^/]*\\.wav$"
+  },
+  {
+    "id": "ocean_hull",
+    "role": "narration_reading",
+    "title": "The Atom and the Ocean, chapter 2: Seeking Answers",
+    "credit": "E. W. Seabrook Hull / LibriVox volunteers",
+    "license": "LibriVox public domain (US)",
+    "page": "https://archive.org/details/atom_and_ocean_2201_librivox",
+    "urls": [
+      "https://archive.org/download/atom_and_ocean_2201_librivox/atomandocean_02_hull_128kb.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "birds_sutton",
+    "role": "narration_reading",
+    "title": "An Introduction to the Birds of Pennsylvania, chapter 2",
+    "credit": "George Miksch Sutton / LibriVox volunteers",
+    "license": "LibriVox public domain (US)",
+    "page": "https://archive.org/details/introbirdsofpa_2311_librivox",
+    "urls": [
+      "https://archive.org/download/introbirdsofpa_2311_librivox/birdsofpennsylvania_02_sutton_128kb.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "astronomy_wheeler",
+    "role": "narration_reading",
+    "title": "The Science – History of the Universe, vol. 1, chapter 1",
+    "credit": "Francis Rolt-Wheeler / LibriVox volunteers",
+    "license": "LibriVox public domain (US)",
+    "page": "https://archive.org/details/the_science_history_of_the_universe_vol_1_1510_librivox",
+    "urls": [
+      "https://archive.org/download/the_science_history_of_the_universe_vol_1_1510_librivox/histofuniversevol1_01_wheeler_128kb.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "cullah_i_got_one_thing",
+    "role": "vocal_music",
+    "title": "I Got One Thing",
+    "credit": "Cullah / All the Cullahs of the Rainbow",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/pandacd-20-all-the-cullahs-of-the-rainbow",
+    "urls": [
+      "https://archive.org/download/pandacd-20-all-the-cullahs-of-the-rainbow/02%20-%20I%20Got%20One%20Thing.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "cullah_possibilities",
+    "role": "vocal_music",
+    "title": "Possibilities",
+    "credit": "Cullah / All the Cullahs of the Rainbow",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/pandacd-20-all-the-cullahs-of-the-rainbow",
+    "urls": [
+      "https://archive.org/download/pandacd-20-all-the-cullahs-of-the-rainbow/03%20-%20Possibilities.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "cullah_mc_cullah_s_dream",
+    "role": "vocal_music",
+    "title": "MC Cullah's Dream",
+    "credit": "Cullah / All the Cullahs of the Rainbow",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/pandacd-20-all-the-cullahs-of-the-rainbow",
+    "urls": [
+      "https://archive.org/download/pandacd-20-all-the-cullahs-of-the-rainbow/04%20-MC%20Cullahs%20Dream.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "kellee_fact_is",
+    "role": "vocal_music",
+    "title": "Fact Is (J. Glaze and Udachi remix)",
+    "credit": "Kellee Maize / J. Glaze and Udachi (archive item credits)",
+    "license": "CC BY 4.0 (archive item)",
+    "page": "https://archive.org/details/vaibhav-archive-music-kellee-maize-j.-glaze-udachi",
+    "urls": [
+      "https://archive.org/download/vaibhav-archive-music-kellee-maize-j.-glaze-udachi/fact-is-remix-j.-glaze-and-udachi-remix_train-00661-of-00972-81.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "kellee_owl_time",
+    "role": "vocal_music",
+    "title": "Owl Time (J. Glaze and Udachi remix)",
+    "credit": "Kellee Maize / J. Glaze and Udachi (archive item credits)",
+    "license": "CC BY 4.0 (archive item)",
+    "page": "https://archive.org/details/vaibhav-archive-music-kellee-maize-j.-glaze-udachi",
+    "urls": [
+      "https://archive.org/download/vaibhav-archive-music-kellee-maize-j.-glaze-udachi/owl-time-j.-glaze-and-udachi-remix_train-00661-of-00972-79.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "lbj_medicare",
+    "role": "telephone",
+    "title": "Medicare strategy telephone call, 23 Mar 1965, recording 7141",
+    "credit": "LBJ Library",
+    "license": "Public domain (item rights field)",
+    "page": "https://lbjlibrary.org/object/audio/telephone-conversation-7141-sound-recording-lbj-and-john-mccormack",
+    "urls": [
+      "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2018-07/Medicare_audio_for_web.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "room_apartment",
+    "role": "room_tone",
+    "title": "Room Tone Small Apartment (HQ preview)",
+    "credit": "artemditkovsky / Freesound",
+    "license": "CC0 1.0",
+    "page": "https://freesound.org/people/artemditkovsky/sounds/860933/",
+    "urls": [
+      "https://cdn.freesound.org/previews/860/860933_9079786-hq.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "lbj_mlk",
+    "role": "telephone",
+    "title": "Telephone conversation 6737, voting rights, 15 Jan 1965",
+    "credit": "LBJ Library",
+    "license": "Public domain (item rights field)",
+    "page": "https://www.lbjlibrary.org/object/audio/telephone-conversation-lbj-and-mlk-discuss-voting-rights-act",
+    "urls": [
+      "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2017-10/Audio_lbj_mlk_01151965_No6737.mp3"
+    ],
+    "ext": "mp3"
+  },
+  {
+    "id": "lbj_russell",
+    "role": "telephone",
+    "title": "Telephone conversation 3519, Sen. Richard Russell",
+    "credit": "LBJ Library",
+    "license": "Public domain (item rights field)",
+    "page": "https://www.lbjlibrary.org/object/audio/may-27-1964-president-johnson-and-sen-richard-russell-also-chairman-senate-committee",
+    "urls": [
+      "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2018-08/clip_lbj_wh6405_10_3519.wav"
+    ],
+    "ext": "wav"
+  },
+  {
+    "id": "lbj_bundy",
+    "role": "telephone",
+    "title": "Telephone conversation 3522, McGeorge Bundy",
+    "credit": "LBJ Library",
+    "license": "Public domain (item rights field)",
+    "page": "https://www.lbjlibrary.org/object/audio/may-27-1964-president-johnson-expresses-anguish-over-vietnam-war-his-national-security",
+    "urls": [
+      "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2018-08/clip_lbj_wh6405_10_3522_Bundy.wav"
+    ],
+    "ext": "wav"
+  },
+  {
+    "id": "lbj_mcnamara_july",
+    "role": "telephone",
+    "title": "Telephone conversation 8302, Sec. McNamara",
+    "credit": "LBJ Library",
+    "license": "Public domain (item rights field)",
+    "page": "https://www.lbjlibrary.org/object/audio/july-2-1965-president-johnson-and-secretary-defense-robert-mcnamara-discuss-troop",
+    "urls": [
+      "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2018-08/clip_lbj_wh6507_01_8302_McNamara.wav"
+    ],
+    "ext": "wav"
+  },
+  {
+    "id": "lbj_mcnamara_sept",
+    "role": "telephone",
+    "title": "Telephone conversation 5593, Sec. McNamara",
+    "credit": "LBJ Library",
+    "license": "Public domain (item rights field)",
+    "page": "https://www.lbjlibrary.org/object/audio/sept-18-1964-secretary-defense-robert-mcnamara-gives-president-johnson-report-and",
+    "urls": [
+      "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2018-08/clip_lbj_wh6409_11_5593_McNamara_0.wav"
+    ],
+    "ext": "wav"
+  },
+  {
+    "id": "lbj_truman",
+    "role": "telephone",
+    "title": "Telephone conversation 6847, Harry Truman",
+    "credit": "LBJ Library",
+    "license": "Public domain (item rights field)",
+    "page": "https://www.lbjlibrary.org/object/audio/feb-15-1965-president-johnson-calls-former-president-harry-truman-asking-advice-war",
+    "urls": [
+      "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2018-08/clip_lbj_wh6502_03_6847_Truman.wav"
+    ],
+    "ext": "wav"
+  },
+  {
+    "id": "lbj_kennedy",
+    "role": "telephone",
+    "title": "Telephone conversation with Sen. Robert F. Kennedy",
+    "credit": "LBJ Library",
+    "license": "Public domain (item rights field)",
+    "page": "https://www.lbjlibrary.org/object/audio/may-28-1965-senator-robert-f-kennedy-discusses-vietnam-war-strategy-president-johnson",
+    "urls": [
+      "https://lbj-prod-staticfiles-4pgcba8v8q69.s3.amazonaws.com/artifacts/audio/2018-08/clip_lbj_wh6405_10_3539_R_Kennedy.wav"
+    ],
+    "ext": "wav"
+  },
+  {
+    "id": "spring_credits",
+    "role": "source_credits",
+    "title": "Spring – official credits without music",
+    "credit": "(CC) Blender Foundation | studio.blender.org",
+    "license": "CC BY 4.0; preserve official credits",
+    "page": "https://studio.blender.org/projects/spring/gallery/?asset=539",
+    "urls": [
+      "https://studio.blender.org/download-source/files/28/28c5879fc2774f21afc627b72a6a7345/28c5879fc2774f21afc627b72a6a7345.zip?download=1"
+    ],
+    "ext": "zip",
+    "usage": "archive_only"
+  },
+  {
+    "id": "km_space_jazz",
+    "role": "instrumental",
+    "title": "Space Jazz",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2100030",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Space%20Jazz.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_grand_dark_waltz_allegretto",
+    "role": "instrumental",
+    "title": "Grand Dark Waltz Allegretto",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2100019",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Grand%20Dark%20Waltz%20Allegretto.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_devonshire_waltz_andante",
+    "role": "instrumental",
+    "title": "Devonshire Waltz Andante",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2100015",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Devonshire%20Waltz%20Andante.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_deep_and_dirty",
+    "role": "instrumental",
+    "title": "Deep and Dirty",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900021",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deep%20and%20Dirty.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_kalimba_relaxation_music",
+    "role": "instrumental",
+    "title": "Kalimba Relaxation Music",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900039",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Kalimba%20Relaxation%20Music.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_half_mystery",
+    "role": "instrumental",
+    "title": "Half Mystery",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900009",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Half%20Mystery.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_symmetry",
+    "role": "instrumental",
+    "title": "Symmetry",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900006",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Symmetry.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_silver_flame",
+    "role": "instrumental",
+    "title": "Silver Flame",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700058",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Silver%20Flame.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_nightdreams",
+    "role": "instrumental",
+    "title": "Nightdreams",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700054",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Nightdreams.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_soaring",
+    "role": "instrumental",
+    "title": "Soaring",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600040",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Soaring.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_jazz_brunch",
+    "role": "instrumental",
+    "title": "Jazz Brunch",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700074",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Jazz%20Brunch.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_clean_soul",
+    "role": "instrumental",
+    "title": "Clean Soul",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300033",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clean%20Soul.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_eastminster",
+    "role": "instrumental",
+    "title": "Eastminster",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100719",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eastminster.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_controlled_chaos",
+    "role": "instrumental",
+    "title": "Controlled Chaos",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200059",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Controlled%20Chaos.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": [
+      "game_music"
+    ]
+  },
+  {
+    "id": "km_northern_glade",
+    "role": "instrumental",
+    "title": "Northern Glade",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1800017",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Magic%20Scout%20-%20Nothern%20Glade.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_funkorama",
+    "role": "instrumental",
+    "title": "Funkorama",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100474",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Funkorama.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_pixelland",
+    "role": "instrumental",
+    "title": "Pixelland",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500076",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pixelland.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": [
+      "game_music"
+    ]
+  },
+  {
+    "id": "km_hyperfun",
+    "role": "instrumental",
+    "title": "Hyperfun",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400038",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hyperfun.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": [
+      "game_music"
+    ]
+  },
+  {
+    "id": "km_cipher",
+    "role": "instrumental",
+    "title": "Cipher",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100844",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cipher2.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": [
+      "game_music"
+    ]
+  },
+  {
+    "id": "km_artifact",
+    "role": "instrumental",
+    "title": "Artifact",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100324",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Artifact.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": [
+      "game_music"
+    ]
+  },
+  {
+    "id": "km_fretless",
+    "role": "instrumental",
+    "title": "Fretless",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500074",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fretless.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_daily_beetle",
+    "role": "instrumental",
+    "title": "Daily Beetle",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500025",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Daily%20Beetle.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_fuzzball_parade",
+    "role": "instrumental",
+    "title": "Fuzzball Parade",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900017",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fuzzball%20Parade.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": [
+      "game_music"
+    ]
+  },
+  {
+    "id": "km_a_very_brady_special",
+    "role": "instrumental",
+    "title": "A Very Brady Special",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900060",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/A%20Very%20Brady%20Special.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_hand_balance_redux",
+    "role": "instrumental",
+    "title": "Hand Balance Redux",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100370",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hand%20Balance%20Redux.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_realizer",
+    "role": "instrumental",
+    "title": "Realizer",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900024",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Realizer.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_firebrand",
+    "role": "instrumental",
+    "title": "Firebrand",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100830",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Firebrand.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": [
+      "game_music"
+    ]
+  },
+  {
+    "id": "km_unwritten_return",
+    "role": "instrumental",
+    "title": "Unwritten Return",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500037",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unwritten%20Return.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "km_the_britons",
+    "role": "instrumental",
+    "title": "The Britons",
+    "credit": "Kevin MacLeod (incompetech.com)",
+    "license": "CC BY 4.0",
+    "page": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2600004",
+    "urls": [
+      "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Britons.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "tags": []
+  },
+  {
+    "id": "film_his_girl_friday",
+    "role": "archive_feature",
+    "title": "His Girl Friday",
+    "credit": "Directed by Howard Hawks",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/his_girl_friday",
+    "urls": [
+      "https://archive.org/download/his_girl_friday/his_girl_friday.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "film_thestranger_0",
+    "role": "archive_feature",
+    "title": "The Stranger",
+    "credit": "Directed by Orson Welles",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/TheStranger_0",
+    "urls": [
+      "https://archive.org/download/TheStranger_0/The_Stranger.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "film_scarletstreet",
+    "role": "archive_feature",
+    "title": "Scarlet Street",
+    "credit": "Directed by Fritz Lang",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/ScarletStreet",
+    "urls": [
+      "https://archive.org/download/ScarletStreet/Scarlet_Street.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "film_meet_john_doe",
+    "role": "archive_feature",
+    "title": "Meet John Doe",
+    "credit": "Directed by Frank Capra",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/meet_john_doe",
+    "urls": [
+      "https://archive.org/download/meet_john_doe/meet_john_doe.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "film_impact",
+    "role": "archive_feature",
+    "title": "Impact",
+    "credit": "Directed by Arthur Lubin",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/impact",
+    "urls": [
+      "https://archive.org/download/impact/impact.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "film_penny_serenade",
+    "role": "archive_feature",
+    "title": "Penny Serenade",
+    "credit": "Directed by George Stevens",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/penny_serenade",
+    "urls": [
+      "https://archive.org/download/penny_serenade/penny_serenade.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "film_detour",
+    "role": "archive_feature",
+    "title": "Detour",
+    "credit": "Directed by Edgar G. Ulmer",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/Detour",
+    "urls": [
+      "https://archive.org/download/Detour/Detour.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "film_hitch_hiker",
+    "role": "archive_feature",
+    "title": "The Hitch-Hiker",
+    "credit": "Directed by Ida Lupino",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/Hitch_Hiker",
+    "urls": [
+      "https://archive.org/download/Hitch_Hiker/Hitch-Hiker.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "film_the_little_shop_of_horrors_mpeg",
+    "role": "archive_feature",
+    "title": "The Little Shop of Horrors",
+    "credit": "Directed by Roger Corman",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/The_Little_Shop_of_Horrors.mpeg",
+    "urls": [
+      "https://archive.org/download/The_Little_Shop_of_Horrors.mpeg/The_Little_Shop_of_Horrors.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "doc_aboutban1935",
+    "role": "archive_documentary",
+    "title": "About Bananas",
+    "credit": "Castle Films",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/AboutBan1935",
+    "urls": [
+      "https://archive.org/download/AboutBan1935/AboutBan1935.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "doc_isforato1953",
+    "role": "archive_documentary",
+    "title": "A is for Atom",
+    "credit": "Sutherland (John) Productions",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/isforAto1953",
+    "urls": [
+      "https://archive.org/download/isforAto1953/isforAto1953.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "doc_principles_of_electricity",
+    "role": "archive_documentary",
+    "title": "Principles of Electricity",
+    "credit": "Prelinger Archives",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/principles_of_electricity",
+    "urls": [
+      "https://archive.org/download/principles_of_electricity/principles_of_electricity.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "doc_howtheey1941",
+    "role": "archive_documentary",
+    "title": "How the Eye Functions",
+    "credit": "Bosse (Karl Kurt)",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/HowtheEy1941",
+    "urls": [
+      "https://archive.org/download/HowtheEy1941/HowtheEy1941.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "doc_howawatc1949",
+    "role": "archive_documentary",
+    "title": "How a Watch Works",
+    "credit": "Handy (Jam) Organization",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/HowaWatc1949",
+    "urls": [
+      "https://archive.org/download/HowaWatc1949/HowaWatc1949.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "doc_atom_and_biological_science",
+    "role": "archive_documentary",
+    "title": "Atom and Biological Science, The",
+    "credit": "Prelinger Archives",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/atom_and_biological_science",
+    "urls": [
+      "https://archive.org/download/atom_and_biological_science/atom_and_biological_science.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "doc_howtheea1940",
+    "role": "archive_documentary",
+    "title": "How the Ear Functions",
+    "credit": "Bosse (Karl Kurt)",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/HowtheEa1940",
+    "urls": [
+      "https://archive.org/download/HowtheEa1940/HowtheEa1940.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "doc_howyouse1936",
+    "role": "archive_documentary",
+    "title": "How You See It",
+    "credit": "Handy (Jam) Organization",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/HowYouSe1936",
+    "urls": [
+      "https://archive.org/download/HowYouSe1936/HowYouSe1936.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "doc_howtexti1948",
+    "role": "archive_documentary",
+    "title": "How Textile Mills Are Modernizing",
+    "credit": "Wolff (Raphael G.) Studios",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/HowTexti1948",
+    "urls": [
+      "https://archive.org/download/HowTexti1948/HowTexti1948.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "doc_howmotionpic",
+    "role": "archive_documentary",
+    "title": "How Motion Pictures Move And Talk",
+    "credit": "Prelinger Archives",
+    "license": "Public domain (archive item designation)",
+    "page": "https://archive.org/details/HowMotionPic",
+    "urls": [
+      "https://archive.org/download/HowMotionPic/HowMotionPic.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "rights_url": "http://creativecommons.org/licenses/publicdomain/"
+  },
+  {
+    "id": "exp_josh_woodward_as_i_am_novox",
+    "role": "instrumental",
+    "title": "As I Am (NoVox)",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees-NoVox",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-AsIAm-NoVox.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_as_i_am"
+  },
+  {
+    "id": "exp_josh_woodward_beyond_the_sky_novox",
+    "role": "instrumental",
+    "title": "Beyond the Sky (NoVox)",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees-NoVox",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-BeyondTheSky-NoVox.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_beyond_the_sky"
+  },
+  {
+    "id": "exp_josh_woodward_bully_novox",
+    "role": "instrumental",
+    "title": "Bully (NoVox)",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees-NoVox",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-Bully-NoVox.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_bully"
+  },
+  {
+    "id": "exp_josh_woodward_flickering_flame_novox",
+    "role": "instrumental",
+    "title": "Flickering Flame (NoVox)",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees-NoVox",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-FlickeringFlame-NoVox.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_flickering_flame"
+  },
+  {
+    "id": "exp_josh_woodward_half_life_novox",
+    "role": "instrumental",
+    "title": "Half-Life (NoVox)",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees-NoVox",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-HalfLife-NoVox.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_half_life"
+  },
+  {
+    "id": "exp_josh_woodward_here_lies_novox",
+    "role": "instrumental",
+    "title": "Here Lies (NoVox)",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees-NoVox",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-HereLies-NoVox.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_here_lies"
+  },
+  {
+    "id": "exp_josh_woodward_same_boat_novox",
+    "role": "instrumental",
+    "title": "Same Boat (NoVox)",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees-NoVox",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-SameBoat-NoVox.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_same_boat"
+  },
+  {
+    "id": "exp_josh_woodward_shade_novox",
+    "role": "instrumental",
+    "title": "Shade (NoVox)",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees-NoVox",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-Shade-NoVox.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_shade"
+  },
+  {
+    "id": "exp_josh_woodward_the_maze_novox",
+    "role": "instrumental",
+    "title": "The Maze (NoVox)",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees-NoVox",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-TheMaze-NoVox.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_the_maze"
+  },
+  {
+    "id": "exp_josh_woodward_the_rival_within_novox",
+    "role": "instrumental",
+    "title": "The Rival Within (NoVox)",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees-NoVox",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-TheRivalWithin-NoVox.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_the_rival_within"
+  },
+  {
+    "id": "exp_josh_woodward_vanishing_note_novox",
+    "role": "instrumental",
+    "title": "Vanishing Note (NoVox)",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees-NoVox",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-VanishingNote-NoVox.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_vanishing_note"
+  },
+  {
+    "id": "exp_josh_woodward_with_no_goodbye_novox",
+    "role": "instrumental",
+    "title": "With No Goodbye (NoVox)",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees-NoVox",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees-NoVox/JoshWoodward-WithNoGoodbye-NoVox.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_with_no_goodbye"
+  },
+  {
+    "id": "exp_josh_woodward_here_lies",
+    "role": "vocal_music",
+    "title": "Here Lies",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees/JoshWoodward-TheShadeFromOurTrees-01-HereLies.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_here_lies"
+  },
+  {
+    "id": "exp_josh_woodward_same_boat",
+    "role": "vocal_music",
+    "title": "Same Boat",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees/JoshWoodward-TheShadeFromOurTrees-04-SameBoat.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_same_boat"
+  },
+  {
+    "id": "exp_josh_woodward_as_i_am",
+    "role": "vocal_music",
+    "title": "As I Am",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees/JoshWoodward-TheShadeFromOurTrees-06-AsIAm.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_as_i_am"
+  },
+  {
+    "id": "exp_josh_woodward_the_rival_within",
+    "role": "vocal_music",
+    "title": "The Rival Within",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees/JoshWoodward-TheShadeFromOurTrees-07-TheRivalWithin.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_the_rival_within"
+  },
+  {
+    "id": "exp_josh_woodward_beyond_the_sky",
+    "role": "vocal_music",
+    "title": "Beyond the Sky",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees/JoshWoodward-TheShadeFromOurTrees-09-BeyondTheSky.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_beyond_the_sky"
+  },
+  {
+    "id": "exp_josh_woodward_vanishing_note",
+    "role": "vocal_music",
+    "title": "Vanishing Note",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/JoshWoodward-TheShadeFromOurTrees",
+    "urls": [
+      "https://archive.org/download/JoshWoodward-TheShadeFromOurTrees/JoshWoodward-TheShadeFromOurTrees-11-VanishingNote.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_vanishing_note"
+  },
+  {
+    "id": "exp_cullah_wander_and_ramble",
+    "role": "vocal_music",
+    "title": "Wander and Ramble",
+    "credit": "Cullah",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/pandacd-563-cullahnary-school",
+    "urls": [
+      "https://archive.org/download/pandacd-563-cullahnary-school/02%20-%20Wander%20and%20Ramble.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "cullah_wander_and_ramble"
+  },
+  {
+    "id": "exp_cullah_soul_challenger",
+    "role": "vocal_music",
+    "title": "Soul Challenger",
+    "credit": "Cullah",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/pandacd-563-cullahnary-school",
+    "urls": [
+      "https://archive.org/download/pandacd-563-cullahnary-school/03%20-%20Soul%20Challenger.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "cullah_soul_challenger"
+  },
+  {
+    "id": "exp_cullah_break_the_sun",
+    "role": "vocal_music",
+    "title": "Break The Sun",
+    "credit": "Cullah",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/pandacd-563-cullahnary-school",
+    "urls": [
+      "https://archive.org/download/pandacd-563-cullahnary-school/04%20-%20Break%20The%20Sun.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "cullah_break_the_sun"
+  },
+  {
+    "id": "exp_cullah_a_place_i_know",
+    "role": "vocal_music",
+    "title": "A Place I Know",
+    "credit": "Cullah",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/pandacd-563-cullahnary-school",
+    "urls": [
+      "https://archive.org/download/pandacd-563-cullahnary-school/06%20-%20A%20Place%20I%20Know.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "cullah_a_place_i_know"
+  },
+  {
+    "id": "exp_cullah_please_bring_me_shelter",
+    "role": "vocal_music",
+    "title": "Please Bring Me Shelter",
+    "credit": "Cullah",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/pandacd-563-cullahnary-school",
+    "urls": [
+      "https://archive.org/download/pandacd-563-cullahnary-school/07%20-%20Please%20Bring%20Me%20Shelter.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "cullah_please_bring_me_shelter"
+  },
+  {
+    "id": "exp_cullah_two_eyes",
+    "role": "vocal_music",
+    "title": "Two Eyes",
+    "credit": "Cullah",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/pandacd-563-cullahnary-school",
+    "urls": [
+      "https://archive.org/download/pandacd-563-cullahnary-school/09%20-%20Two%20Eyes.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "cullah_two_eyes"
+  },
+  {
+    "id": "exp_cullah_i_m_a_lonely_soul",
+    "role": "vocal_music",
+    "title": "I'm a Lonely Soul",
+    "credit": "Cullah",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/pandacd-563-cullahnary-school",
+    "urls": [
+      "https://archive.org/download/pandacd-563-cullahnary-school/11%20-%20I%27m%20a%20Lonely%20Soul.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "cullah_i_m_a_lonely_soul"
+  },
+  {
+    "id": "exp_josh_woodward_another_drunken_verse",
+    "role": "vocal_music",
+    "title": "Another Drunken Verse",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/josh-woodward-sandcastles",
+    "urls": [
+      "https://archive.org/download/josh-woodward-sandcastles/JoshWoodward-AnotherDrunkenVerse.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_another_drunken_verse"
+  },
+  {
+    "id": "exp_josh_woodward_better_days",
+    "role": "vocal_music",
+    "title": "Better Days",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/josh-woodward-sandcastles",
+    "urls": [
+      "https://archive.org/download/josh-woodward-sandcastles/JoshWoodward-BetterDays.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_better_days"
+  },
+  {
+    "id": "exp_josh_woodward_built_to_last",
+    "role": "vocal_music",
+    "title": "Built to Last",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/josh-woodward-sandcastles",
+    "urls": [
+      "https://archive.org/download/josh-woodward-sandcastles/JoshWoodward-BuiltToLast.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_built_to_last"
+  },
+  {
+    "id": "exp_josh_woodward_little_miss_lovely_eyes",
+    "role": "vocal_music",
+    "title": "Little Miss Lovely Eyes",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/josh-woodward-sandcastles",
+    "urls": [
+      "https://archive.org/download/josh-woodward-sandcastles/JoshWoodward-LittleMissLovelyEyes.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_little_miss_lovely_eyes"
+  },
+  {
+    "id": "exp_josh_woodward_saboteurs",
+    "role": "vocal_music",
+    "title": "Saboteurs",
+    "credit": "Josh Woodward",
+    "license": "CC BY 4.0",
+    "page": "https://archive.org/details/josh-woodward-sandcastles",
+    "urls": [
+      "https://archive.org/download/josh-woodward-sandcastles/JoshWoodward-Saboteurs.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "work_key": "josh_woodward_saboteurs"
+  },
+  {
+    "id": "jj_game",
+    "role": "game_music_pack",
+    "title": "5 Chiptunes (Action)",
+    "credit": "Juhani Junkala / SubspaceAudio",
+    "license": "CC0 1.0",
+    "page": "https://opengameart.org/content/5-chiptunes-action",
+    "urls": [
+      "https://opengameart.org/sites/default/files/5%20Action%20Chiptunes%20By%20Juhani%20Junkala.zip"
+    ],
+    "ext": "zip",
+    "edition": "expansion"
+  },
+  {
+    "id": "jj_game2",
+    "role": "game_music_pack",
+    "title": "4 Chiptunes (Adventure)",
+    "credit": "Juhani Junkala / SubspaceAudio",
+    "license": "CC0 1.0",
+    "page": "https://opengameart.org/content/4-chiptunes-adventure",
+    "urls": [
+      "https://opengameart.org/sites/default/files/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%20WAV.zip"
+    ],
+    "ext": "zip",
+    "edition": "expansion"
+  },
+  {
+    "id": "jj_sfx",
+    "role": "retro_effects_pack",
+    "title": "The Essential Retro Video Game Sound Effects Collection",
+    "credit": "Juhani Junkala / SubspaceAudio",
+    "license": "CC0 1.0",
+    "page": "https://opengameart.org/content/512-sound-effects-8-bit-style",
+    "urls": [
+      "https://opengameart.org/sites/default/files/The%20Essential%20Retro%20Video%20Game%20Sound%20Effects%20Collection%20%5B512%20sounds%5D.zip"
+    ],
+    "ext": "zip",
+    "edition": "expansion"
+  },
+  {
+    "id": "eff_about_face_recognition",
+    "role": "interview",
+    "title": "About Face (Recognition)",
+    "credit": "Electronic Frontier Foundation • How to Fix the Internet",
+    "license": "CC BY 4.0 (spoken program; music credits in episode notes)",
+    "page": "https://www.eff.org/how-to-fix-the-internet-podcast",
+    "urls": [
+      "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/8d50564d-31d3-45bb-b0ab-4b9704d85c8a/audio/09b8cdc9-64ae-4864-883c-0e991cd896f7/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "series": "How to Fix the Internet",
+    "notes": "Full episode credits in publisher feed, pool/metadata/expansion/eff.txt"
+  },
+  {
+    "id": "eff_who_inserted_the_creepy",
+    "role": "interview",
+    "title": "Who Inserted the Creepy?",
+    "credit": "Electronic Frontier Foundation • How to Fix the Internet",
+    "license": "CC BY 4.0 (spoken program; music credits in episode notes)",
+    "page": "https://www.eff.org/how-to-fix-the-internet-podcast",
+    "urls": [
+      "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/1465fa17-86dd-4673-9aad-b14fe8f2f4f4/audio/2621878c-3d61-4447-9018-0b1aa4f241b0/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "series": "How to Fix the Internet",
+    "notes": "Full episode credits in publisher feed, pool/metadata/expansion/eff.txt"
+  },
+  {
+    "id": "eff_people_with_disabilities_are_the_original_hackers",
+    "role": "interview",
+    "title": "People with Disabilities are the Original Hackers",
+    "credit": "Electronic Frontier Foundation • How to Fix the Internet",
+    "license": "CC BY 4.0 (spoken program; music credits in episode notes)",
+    "page": "https://www.eff.org/how-to-fix-the-internet-podcast",
+    "urls": [
+      "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/3a41f44e-6468-48d9-a138-4a208b2f29b9/audio/22035a59-d93c-4d5d-9f31-a904981cffc1/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "series": "How to Fix the Internet",
+    "notes": "Full episode credits in publisher feed, pool/metadata/expansion/eff.txt"
+  },
+  {
+    "id": "eff_dr_seuss_warned_us",
+    "role": "interview",
+    "title": "Dr. Seuss Warned Us",
+    "credit": "Electronic Frontier Foundation • How to Fix the Internet",
+    "license": "CC BY 4.0 (spoken program; music credits in episode notes)",
+    "page": "https://www.eff.org/how-to-fix-the-internet-podcast",
+    "urls": [
+      "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/4264fe11-5fac-4bed-aa20-22a63ea5e721/audio/c015e60a-8f07-4601-be44-4341c11e2853/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "series": "How to Fix the Internet",
+    "notes": "Full episode credits in publisher feed, pool/metadata/expansion/eff.txt"
+  },
+  {
+    "id": "eff_safer_sex_work_makes_a_safer_internet",
+    "role": "interview",
+    "title": "Safer Sex Work Makes a Safer Internet",
+    "credit": "Electronic Frontier Foundation • How to Fix the Internet",
+    "license": "CC BY 4.0 (spoken program; music credits in episode notes)",
+    "page": "https://www.eff.org/how-to-fix-the-internet-podcast",
+    "urls": [
+      "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/3f3eb8fb-9e61-4334-a4ab-037e562d3022/audio/f06fbfdb-5418-4221-b258-1463dd3866be/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "series": "How to Fix the Internet",
+    "notes": "Full episode credits in publisher feed, pool/metadata/expansion/eff.txt"
+  },
+  {
+    "id": "eff_losing_until_we_win_realistic_revolution_in_science_fiction",
+    "role": "interview",
+    "title": "Losing Until We Win: Realistic Revolution in Science Fiction",
+    "credit": "Electronic Frontier Foundation • How to Fix the Internet",
+    "license": "CC BY 4.0 (spoken program; music credits in episode notes)",
+    "page": "https://www.eff.org/how-to-fix-the-internet-podcast",
+    "urls": [
+      "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/6e0fd809-b0d9-44b7-8a1b-7134f54d9383/audio/2f9e616f-171a-4e5e-ac6b-9325d6190713/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "series": "How to Fix the Internet",
+    "notes": "Full episode credits in publisher feed, pool/metadata/expansion/eff.txt"
+  },
+  {
+    "id": "eff_so_you_think_you_re_a_critical_thinker",
+    "role": "interview",
+    "title": "So You Think You're a Critical Thinker",
+    "credit": "Electronic Frontier Foundation • How to Fix the Internet",
+    "license": "CC BY 4.0 (spoken program; music credits in episode notes)",
+    "page": "https://www.eff.org/how-to-fix-the-internet-podcast",
+    "urls": [
+      "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/3376f266-0f25-49f2-9a35-9df6b5682331/audio/2042abff-4f27-4c56-84d0-4b0ee5819169/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "series": "How to Fix the Internet",
+    "notes": "Full episode credits in publisher feed, pool/metadata/expansion/eff.txt"
+  },
+  {
+    "id": "eff_making_the_invisible_visible",
+    "role": "interview",
+    "title": "Making the Invisible Visible",
+    "credit": "Electronic Frontier Foundation • How to Fix the Internet",
+    "license": "CC BY 4.0 (spoken program; music credits in episode notes)",
+    "page": "https://www.eff.org/how-to-fix-the-internet-podcast",
+    "urls": [
+      "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/04c961d3-fe06-4b98-bf70-067432bacfc3/audio/59d94099-b958-4b37-a7f4-fd1dd4fbcfc3/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "series": "How to Fix the Internet",
+    "notes": "Full episode credits in publisher feed, pool/metadata/expansion/eff.txt"
+  },
+  {
+    "id": "eff_the_right_to_imagine_your_own_future",
+    "role": "interview",
+    "title": "The Right to Imagine Your Own Future",
+    "credit": "Electronic Frontier Foundation • How to Fix the Internet",
+    "license": "CC BY 4.0 (spoken program; music credits in episode notes)",
+    "page": "https://www.eff.org/how-to-fix-the-internet-podcast",
+    "urls": [
+      "https://cdn.simplecast.com/audio/1c515ea8-cb6d-4f72-8d17-bc9b7a566869/episodes/61de2f6f-5a34-4190-b5c7-328a0f785d6f/audio/38ddf1e6-a2e5-41fa-828b-031363d4e7d4/default_tc.mp3?aid=rss_feed&feed=r0ih__Uy"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "series": "How to Fix the Internet",
+    "notes": "Full episode credits in publisher feed, pool/metadata/expansion/eff.txt"
+  },
+  {
+    "id": "ubuntu_14_30",
+    "role": "podcast",
+    "title": "S14E30 – Final Episode Recorded",
+    "credit": "Ubuntu Podcast • Alan Pope, Mark Johnson, Martin Wimpress",
+    "license": "CC BY-SA 3.0",
+    "page": "https://ubuntupodcast.org/2021/09/30/s14e30-final-episode-recorded/index.html",
+    "urls": [
+      "https://static.ubuntupodcast.org/ubuntupodcast/s14/e30/ubuntupodcast_s14e30.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "series": "Ubuntu Podcast",
+    "rights_url": "https://ubuntupodcast.org/about/"
+  },
+  {
+    "id": "ubuntu_14_29",
+    "role": "podcast",
+    "title": "S14E29 – Penultimate Episode Recorded",
+    "credit": "Ubuntu Podcast • Alan Pope, Mark Johnson, Martin Wimpress",
+    "license": "CC BY-SA 3.0",
+    "page": "https://ubuntupodcast.org/2021/09/23/s14e29-penultimate-episode-recorded/index.html",
+    "urls": [
+      "https://static.ubuntupodcast.org/ubuntupodcast/s14/e29/ubuntupodcast_s14e29.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "series": "Ubuntu Podcast",
+    "rights_url": "https://ubuntupodcast.org/about/"
+  },
+  {
+    "id": "ubuntu_14_28",
+    "role": "podcast",
+    "title": "S14E28 – Tanks Rewarding Gender",
+    "credit": "Ubuntu Podcast • Alan Pope, Mark Johnson, Martin Wimpress",
+    "license": "CC BY-SA 3.0",
+    "page": "https://ubuntupodcast.org/2021/09/16/s14e28-tanks-rewarding-gender/index.html",
+    "urls": [
+      "https://static.ubuntupodcast.org/ubuntupodcast/s14/e28/ubuntupodcast_s14e28.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "series": "Ubuntu Podcast",
+    "rights_url": "https://ubuntupodcast.org/about/"
+  },
+  {
+    "id": "ubuntu_14_27",
+    "role": "podcast",
+    "title": "S14E27 – Drip With Nods",
+    "credit": "Ubuntu Podcast • Alan Pope, Mark Johnson, Martin Wimpress",
+    "license": "CC BY-SA 3.0",
+    "page": "https://ubuntupodcast.org/2021/09/09/s14e27-drip-with-nods/index.html",
+    "urls": [
+      "https://static.ubuntupodcast.org/ubuntupodcast/s14/e27/ubuntupodcast_s14e27.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion",
+    "series": "Ubuntu Podcast",
+    "rights_url": "https://ubuntupodcast.org/about/"
+  },
+  {
+    "id": "gwo_603",
+    "role": "podcast",
+    "title": "GNU World Order 603 – nethack from the y software set of Slackware Linux.",
+    "credit": "Klaatu • GNU World Order",
+    "license": "CC BY-SA 4.0",
+    "page": "https://gnuworldorder.info/#603",
+    "urls": [
+      "https://gnuworldorder.info/audiophile/gnuWorldOrder_603_ogg.ogg"
+    ],
+    "ext": "ogg",
+    "edition": "expansion",
+    "series": "GNU World Order"
+  },
+  {
+    "id": "gwo_602",
+    "role": "podcast",
+    "title": "GNU World Order 602 – strfile , fortune , adventure , arithmetic , atc , backgammon and teachgammon , banner , battlestar , bcd and morse and ppt ,",
+    "credit": "Klaatu • GNU World Order",
+    "license": "CC BY-SA 4.0",
+    "page": "https://gnuworldorder.info/#602",
+    "urls": [
+      "https://gnuworldorder.info/audiophile/gnuWorldOrder_602_ogg.ogg"
+    ],
+    "ext": "ogg",
+    "edition": "expansion",
+    "series": "GNU World Order"
+  },
+  {
+    "id": "gwo_601",
+    "role": "podcast",
+    "title": "GNU World Order 601 – thunar , thunar-volman , tumbler , xfce4-appfinder , xfce4-clipman-plugin , xfce4-dev-tools , xfce4-notifyd , xfce4-panel , x",
+    "credit": "Klaatu • GNU World Order",
+    "license": "CC BY-SA 4.0",
+    "page": "https://gnuworldorder.info/#601",
+    "urls": [
+      "https://gnuworldorder.info/audiophile/gnuWorldOrder_601_ogg.ogg"
+    ],
+    "ext": "ogg",
+    "edition": "expansion",
+    "series": "GNU World Order"
+  },
+  {
+    "id": "gwo_600",
+    "role": "podcast",
+    "title": "GNU World Order 600 – xlockmore , xmms , xpaint , xpdf , xsane , xscreensaver , xsnow , Greybird , elementary-xfce , exo , garcon , libxfce4ui , li",
+    "credit": "Klaatu • GNU World Order",
+    "license": "CC BY-SA 4.0",
+    "page": "https://gnuworldorder.info/#600",
+    "urls": [
+      "https://gnuworldorder.info/audiophile/gnuWorldOrder_600_ogg.ogg"
+    ],
+    "ext": "ogg",
+    "edition": "expansion",
+    "series": "GNU World Order"
+  },
+  {
+    "id": "gwo_599",
+    "role": "podcast",
+    "title": "GNU World Order 599 – seamonkey , seyon , ssr , vim-gvim , windowmaker , x11-ssh-askpass , x3270 , xaos , xgames , xine-lib , xine-ui from the xap ",
+    "credit": "Klaatu • GNU World Order",
+    "license": "CC BY-SA 4.0",
+    "page": "https://gnuworldorder.info/#599",
+    "urls": [
+      "https://gnuworldorder.info/audiophile/gnuWorldOrder_599_ogg.ogg"
+    ],
+    "ext": "ogg",
+    "edition": "expansion",
+    "series": "GNU World Order"
+  },
+  {
+    "id": "jfk_attorney_general",
+    "role": "telephone",
+    "title": "JFK telephone call – Attorney General (March 2, 1962)",
+    "credit": "John F. Kennedy Presidential Library and Museum",
+    "license": "US presidential recording; JFK Library collection rights",
+    "page": "https://www.jfkpresidentsdesk.org/phone/",
+    "urls": [
+      "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/attorney%20general.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion"
+  },
+  {
+    "id": "jfk_senator_edward_m_kennedy",
+    "role": "telephone",
+    "title": "JFK telephone call – Senator Edward M. Kennedy (March 7, 1963)",
+    "credit": "John F. Kennedy Presidential Library and Museum",
+    "license": "US presidential recording; JFK Library collection rights",
+    "page": "https://www.jfkpresidentsdesk.org/phone/",
+    "urls": [
+      "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/Senator%20Edward%20M%20Kennedy.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion"
+  },
+  {
+    "id": "jfk_director_of_the_peace_corps",
+    "role": "telephone",
+    "title": "JFK telephone call – Director of the Peace Corps (April 2, 1963)",
+    "credit": "John F. Kennedy Presidential Library and Museum",
+    "license": "US presidential recording; JFK Library collection rights",
+    "page": "https://www.jfkpresidentsdesk.org/phone/",
+    "urls": [
+      "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/Director%20of%20the%20Peace%20Corps.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion"
+  },
+  {
+    "id": "jfk_secretary_of_defense",
+    "role": "telephone",
+    "title": "JFK telephone call – Secretary of Defense (April 2, 1963)",
+    "credit": "John F. Kennedy Presidential Library and Museum",
+    "license": "US presidential recording; JFK Library collection rights",
+    "page": "https://www.jfkpresidentsdesk.org/phone/",
+    "urls": [
+      "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/Secretary%20of%20Defense.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion"
+  },
+  {
+    "id": "jfk_nasa_astronaut",
+    "role": "telephone",
+    "title": "JFK telephone call – NASA Astronaut (May 16, 1963)",
+    "credit": "John F. Kennedy Presidential Library and Museum",
+    "license": "US presidential recording; JFK Library collection rights",
+    "page": "https://www.jfkpresidentsdesk.org/phone/",
+    "urls": [
+      "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/NASA%20Astronaut.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion"
+  },
+  {
+    "id": "jfk_president_truman",
+    "role": "telephone",
+    "title": "JFK telephone call – President Truman (July 24, 1963)",
+    "credit": "John F. Kennedy Presidential Library and Museum",
+    "license": "US presidential recording; JFK Library collection rights",
+    "page": "https://www.jfkpresidentsdesk.org/phone/",
+    "urls": [
+      "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/President%20Truman.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion"
+  },
+  {
+    "id": "jfk_deputy_secretary_of_defense",
+    "role": "telephone",
+    "title": "JFK telephone call – Deputy Secretary of Defense (October 23, 1962)",
+    "credit": "John F. Kennedy Presidential Library and Museum",
+    "license": "US presidential recording; JFK Library collection rights",
+    "page": "https://www.jfkpresidentsdesk.org/phone/",
+    "urls": [
+      "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/Deputy%20Secretary%20of%20Defense.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion"
+  },
+  {
+    "id": "jfk_president_eisenhower",
+    "role": "telephone",
+    "title": "JFK telephone call – President Eisenhower (October 28, 1962)",
+    "credit": "John F. Kennedy Presidential Library and Museum",
+    "license": "US presidential recording; JFK Library collection rights",
+    "page": "https://www.jfkpresidentsdesk.org/phone/",
+    "urls": [
+      "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/President%20Eisenhower.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion"
+  },
+  {
+    "id": "jfk_special_assistant_to_the_president",
+    "role": "telephone",
+    "title": "JFK telephone call – Special Assistant to the President (March 22, 1963)",
+    "credit": "John F. Kennedy Presidential Library and Museum",
+    "license": "US presidential recording; JFK Library collection rights",
+    "page": "https://www.jfkpresidentsdesk.org/phone/",
+    "urls": [
+      "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/Special%20Assistant%20to%20the%20President.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion"
+  },
+  {
+    "id": "jfk_governor_ross_barnett",
+    "role": "telephone",
+    "title": "JFK telephone call – Governor Ross Barnett (September 28, 1962)",
+    "credit": "John F. Kennedy Presidential Library and Museum",
+    "license": "US presidential recording; JFK Library collection rights",
+    "page": "https://www.jfkpresidentsdesk.org/phone/",
+    "urls": [
+      "https://www.jfkpresidentsdesk.org/phone/Phone%20Final.hyperesources/Governor%20Ross%20Barnett.mp3"
+    ],
+    "ext": "mp3",
+    "edition": "expansion"
+  }
+]

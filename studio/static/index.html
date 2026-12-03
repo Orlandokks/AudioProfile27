@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#123c3b"><title>声样 · 音频生成工作台</title>
+<link rel="icon" href="./mark.svg" type="image/svg+xml"><link rel="stylesheet" href="./studio.css"><script defer src="./studio.js"></script></head>
+<body>
+<header><div class="bar shell"><a class="brand" href="#studio" aria-label="声样工作台首页"><span class="mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><b>声样</b><span class="brand-en">Audio Studio</span></a>
+<nav aria-label="主导航"><button type="button" id="navStudio" class="nav active">生成工作台</button><button type="button" id="navLibrary" class="nav">样本库</button><button type="button" id="navHelp" class="nav">使用说明</button></nav>
+<span id="connection" class="connection"><i></i><span>正在连接</span></span></div></header>
+<main class="shell">
+<section class="hero"><div class="hero-copy"><h1 id="heading">音频生成工作台</h1><p id="tagline">按场景选择素材，生成可以试听和复现的音频样本。</p>
+<div class="counts"><span><b id="statRules">—</b> 类场景</span><span><b id="statAssets">—</b> 份可选素材</span><span><b id="statWavs">—</b> 条成品</span></div></div>
+<div class="monitor" aria-label="场景参考试听"><div class="monitor-top"><span><i class="signal"></i><strong id="monitorLabel">场景参考试听</strong></span><span class="mono" id="monitorId">WAV</span></div>
+<div class="wave-row"><button id="heroPlay" class="circle" aria-label="播放参考样本" disabled><span class="play-glyph"></span></button>
+<div class="wavebox"><canvas id="wave" aria-hidden="true"></canvas><input id="seek" type="range" min="0" max="1000" value="0" aria-label="参考样本播放位置"></div></div>
+<div class="monitor-foot"><span id="monitorTitle">正在载入音频</span><span class="mono"><span id="elapsed">0:00</span> / <span id="heroDuration">—</span></span></div><audio preload="metadata" id="heroAudio"></audio></div></section>
+<div id="alerts" aria-live="polite"></div><noscript>本工作台需要启用 JavaScript。</noscript>
+<section id="studioPanel" aria-labelledby="heading"><div class="work-grid"><div class="modules">
+<section class="card"><div class="section-title"><span class="tile icon-grid" aria-hidden="true">▦</span><h2>场景与规则</h2></div>
+<label class="sr" for="row">选择原表场景</label><select id="row"></select>
+<div class="rule"><span id="profile" class="profile"></span><div><strong id="ruleTitle"></strong><p id="ruleDesc"></p></div></div></section>
+<section class="card"><div class="card-head"><div class="section-title"><span class="tile" aria-hidden="true">≋</span><h2>素材编排</h2></div><button class="text-button" id="resetSelection">恢复自动选材</button></div>
+<p class="sub">自动选材会优先轮换作品；也可以为每个位置指定素材。</p><div id="slots" class="slot-stack"></div></section>
+</div><aside class="card settings"><div class="section-title"><span class="tile" aria-hidden="true">☷</span><h2>生成设置</h2></div>
+<label class="label" for="count">样本数量</label><div class="stepper"><button id="minus" aria-label="减少样本">−</button><input id="count" type="number" min="1" max="24" value="1"><button id="plus" aria-label="增加样本">＋</button></div>
+<div id="parameterHolder" hidden><label class="label" for="parameter" id="parameterLabel">场景参数</label><select id="parameter"></select></div>
+<label class="label" for="seed">随机种子 <span>可选</span></label><input type="text" inputmode="numeric" id="seed" placeholder="自动生成" autocomplete="off">
+<div class="spec"><span>WAV</span><span>48 kHz</span><span>立体声</span><span>16-bit PCM</span></div>
+<button id="generate" class="primary"><span aria-hidden="true">▶</span> 生成音频样本</button>
+<div id="jobbox" class="job" role="status" hidden><strong id="jobText"></strong><progress id="progress" max="100" value="0"></progress><small id="jobMeta"></small></div>
+</aside></div>
+<section id="result" class="card result" hidden><div class="card-head"><h2>本批生成结果</h2><button id="viewResults" class="text-button">在样本库中查看</button></div><div id="resultLinks"></div></section></section>
+<section id="libraryPanel" hidden><div class="card"><div class="card-head"><div class="section-title"><span class="tile" aria-hidden="true">▤</span><h2>样本库</h2></div><a id="batchIndex" class="text-button">下载批次索引</a></div>
+<div class="filters"><label>生成批次<select id="run"></select></label><label>原表场景<select id="libRow"></select></label><label>试听样本<select id="case"></select></label></div>
+<div id="caseSheet"></div></div></section>
+<footer><span>声样 · Audio Profile Studio</span><span>本地项目 <b class="mono">AudioProfile27</b></span></footer></main>
+
+<dialog id="picker"><div class="dialog-inner"><div class="card-head"><div><small class="eyebrow">素材选择</small><h2 id="pickerTitle">选择素材</h2></div><button type="button" class="close" data-close="picker" aria-label="关闭素材选择">×</button></div>
+<div class="tabs" aria-label="选材方式"><button id="pickPool" class="sel">现有素材</button><button id="pickUpload">上传素材</button></div>
+<p id="slotHint" class="sub"></p><div id="panePool"><label for="query" class="sr">搜索素材</label><input id="query" type="search" placeholder="搜索作品、节目、作者或素材编号"><div class="pool-controls"><span id="found"></span><button type="button" id="clearPicks" class="text-button">清空选择</button></div><div id="choices" class="choices"></div></div>
+<div id="paneUpload" hidden><label class="label" for="upRole">这份声音是什么类型？</label><select id="upRole"></select><label class="drop" id="drop" for="files"><span aria-hidden="true">＋</span><strong>选择素材文件，或拖到这里</strong><small>音频，或含音轨的 MP4、MOV、MKV、WebM<br>单个文件最多 1 GiB、120 分钟</small></label><input id="files" class="sr" type="file" multiple accept=".mp3,.wav,.flac,.ogg,.m4a,.aac,.aif,.aiff,.opus,.mp4,.mov,.mkv,.webm">
+<details><summary>填写署名和授权信息</summary><label class="label" for="upCredit">作者或录音者</label><input id="upCredit" maxlength="160"><label class="label" for="upRights">授权说明</label><input id="upRights" maxlength="180"></details>
+<p id="upStatus" role="status" class="sub">文件会导入此项目的本地素材池。</p></div>
+<div id="pickerPlayer" hidden><strong id="pickTrack"></strong><audio id="pickAudio" controls preload="metadata"></audio></div>
+<div class="dialog-footer"><span id="pickTotal"></span><button type="button" class="primary small" id="apply">应用选择</button></div></div></dialog>
+<dialog id="help"><div class="dialog-inner"><div class="card-head"><h2>如何制作一批样本</h2><button class="close" data-close="help" aria-label="关闭说明">×</button></div>
+<dl class="help-list"><dt>选择场景</dt><dd>按原表第 5–27 行选择目标。场景卡说明拼接顺序、配乐或回切条件，以及设备应输出的 Profile。</dd>
+<dt>安排素材</dt><dd>保留自动选材，或点开每个位置选择一份或多份素材。选多份时生成器会轮换使用，可逐条试听。上传前请选准确的素材类型。对白与无配乐电影应使用对应的干净录音。</dd>
+<dt>生成与复现</dt><dd>设定数量，点击生成。完成后可试听、跳转到剪辑点，下载 WAV 和 JSON 配方，也可从批次索引追溯来源。保存的配方可精确重放；自动选材还会考虑此前的生成历史。</dd>
+<dt>设备回切测试</dt><dd>第 13、27 行提供音乐结束后 30 秒的检查点。网页显示表中预期，设备表现需播放成品后实测。</dd></dl></div></dialog>
+</body></html>

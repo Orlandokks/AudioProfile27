@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+  <head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="chrome=1,IE=edge" />
+	<title>Phone Recordings | The President's Desk | JFK Library</title>
+     <meta name = "description" content = "Listen to phone calls between President John F. Kennedy and others during the Kennedy administration." />
+    <meta content="Phone Recordings | The President's Desk | JFK Library" property="og:title" />
+    <meta content="website" property="og:type" />
+    <meta content="The President's Desk | JFK Library" property="og:site_name" />
+    <meta content="Listen to phone calls between President John F. Kennedy and others during the Kennedy administration."/>
+	<style>
+		html {
+			height:100%;
+		}
+		body {
+			background-color:#FFF;
+			margin:0;
+			height:100%;
+		}
+		
+	::-webkit-scrollbar-track
+{
+	
+	border-radius: 10px;
+	background-color: rgba(0,0,0,0.0);
+}
+
+::-webkit-scrollbar
+{
+	width: 12px;
+	background-color: rgba(0,0,0,0.0);
+}
+
+::-webkit-scrollbar-thumb
+{
+	border-radius: 10px;
+	background-color: rgba(0,0,0,0.3);
+}		
+	</style>
+	<!-- copy these lines to your document head: -->
+
+	<meta name="viewport" content="user-scalable=yes, viewport-fit=cover, width=device-width" />
+	<link href='https://fonts.googleapis.com/css?family=Special+Elite&subset=latin' rel='stylesheet' type='text/css'>
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-5ZZ6JQS');</script>
+<!-- End Google Tag Manager -->
+	
+
+	<!-- end copy -->
+  </head>
+  <body>
+	  
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5ZZ6JQS"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+	  
+	<!-- copy these lines to your document: -->
+
+	<div id="phonefinal_hype_container" class="HYPE_document" style="margin:auto;position:relative;width:100%;height:100%;overflow:hidden;">
+	<div style= "width: 100% !important; height: 100% !important; background-image:url(preloader.gif);background-position:center;" ></div>	
+	<script type="text/javascript" charset="utf-8" src="Phone%20Final.hyperesources/phonefinal_hype_generated_script.js?24266"></script>
+	</div>
+
+	<!-- end copy -->
+	
+
+
+	<!-- text content for search engines: -->
+
+	<div style="display:none" aria-hidden=true>
+
+		<div>
+</div>
+		<div>President Eisenhower | Oct 28, 1962</div>
+		<div></div>
+		<div>click the transcript tab
+to reveal audio transcript
+</div>
+		<div>click to play or stop a conversation</div>
+		<div>BACK</div>
+		<div>Attorney General  |  March 2, 1962</div>
+		<div>click to go to
+different sets of calls</div>
+		<div>Help</div>
+		<div>RFK: Hello. Jack?
+JFK: Yeah.
+RFK: The thing, of course, to remember on this . . . I don't know how much you're gonna get into it, but the thing to remember on this . . . is this, uh, what you did on that day, Tuesday, for Wednesday, was something that was added to the plan.
+JFK: Yeah. Oh, yeah.
+RFK: And not something that was taken away or was in . . . a plan that was made inadequate by some deficiency in . . . in, uh, withdrawal of something . . .
+JFK: Yeah. That's right.
+RFK: That you added that on Tuesday . . .
+JFK: Yeah.
+RFK: And it's never been planned before and this . . . plan specifically said this wouldn't be done.
+JFK: Yeah.
+RFK: It was something that you added in order to help.
+JFK: You heard about, uh . . .
+RFK: But I, you know, if somebody's gonna say something in the Senate about it . . .
+JFK: Yeah. Well, you know how they are. Make everything look lousy these days. You know, Rowland Evans said that he talked to Dirksen. Dirksen said, “I don't quite get this." He said."[2 words?] . . . What? [laughing] What, you know, just say I don't know, they . . . I think the Kennedys are planning something to trap us into this thing [laughter] 'cause they're pretty smart down there."
+RFK: Well, that's what we have . . . We haven't figured how to close the trap yet.
+JFK: Yeah. That's right. We haven't quite figured out . . .
+RFK: Uh, well, we'll learn it.
+JFK: It just shows you, boy, what that press is, doesn't it?
+RFK: But, God. Still, the poll.
+JFK: What?
+RFK: What . . . you're down to seventy percent?
+JFK: When?
+RFK: Huh?
+JFK: When was this?
+RFK: The Gallup Poll.
+JFK: When was that?
+RFK: Oh, about two days ago?
+JFK: No. I didn't see it.
+RFK: Yeah. It went seventy-six percent to seventy.
+JFK: Yeah.
+RFK: But, with your popularity seventy percent now, . . .
+JFK: Yeah.
+RFK: . . . you'd break fifty-fifty with a Republican.
+JFK: What?
+RFK: Seventy percent . . . Eighteen percent are against you.
+JFK: Yeah?
+RFK: Well, I mean, I don't get what the . . . the press must be doing you some good.
+JFK: Then what, you'd break fifty-fifty?
+RFK: Do fifty-fifty with a Republican.
+JFK: Oh, you mean on approval/disapproval?
+RFK: Yeah. And then the, uh, independents.
+JFK: I didn't see that poll. Was this in the Post?
+RFK: I don't know what paper. I read it going up in the plane Wednesday or Thursday.
+JFK: I see.
+RFK: You think you got troubles, you ought to see what's happening to Nelson Rockefeller.
+JFK: Why? What?
+RFK: Well, you know, all the bars . . . They call every drink a Nelson cocktail ... a Rockefeller cocktail. Everything's the same except it's fifteen percent more.
+JFK: Do they really?
+RFK: Oh, and all . . . You walk along the streets, and out in the front . . .
+JFK: Yeah.
+RFK: . . . it says, “Come in and buy a Nelson . . . a Rockefeller cocktail.” Everything costs fifteen percent more. In every bar. How would you like that following you around?
+</div>
+		<div>March 2, 1962</div>
+		<div>Attorney General</div>
+		<div>Director of the Peace Corps | Apr 2, 1963</div>
+		<div>Director of the Peace Corps</div>
+		<div>Senator Edward M. Kennedy</div>
+		<div>President Truman | July 24, 1963</div>
+		<div>NASA Astronaut</div>
+		<div>Secretary of Defense</div>
+		<div>Deputy Secretary of Defense  |  Oct 23, 1962</div>
+		<div>Special Assistant to the President | March 22, 1963</div>
+		<div>click to play a featured
+conversation
+</div>
+		<div>The President’s Desk  ➤  Telephone</div>
+		<div>Secretary of Defense  |  April 2, 1963</div>
+		<div>Governor Ross Barnett | Sept 28, 1962</div>
+		<div>Telephone</div>
+		<div>></div>
+		<div>Senator Edward M. Kennedy  |  Mar 7, 1963</div>
+		<div>This experience is best viewed in widescreen format</div>
+		<div>click the overview tab
+to reveal call summaries
+</div>
+		<div>Beginning in 1939 and ending with the Nixon administration in 1974, taping systems have played an intriguing role in U.S. presidential history. John F. Kennedy was the first president to extensively record both his meetings and telephone conversations. In all, President Kennedy selectively recorded over twelve hours of telephone conversations using a Dictaphone system. These recordings capture discussions on many sensitive domestic and foreign policy matters. The system was a closely-held secret. Most of President Kennedy’s top aides were unaware of the system until its existence became known during the U. S. Senate hearings on Watergate in 1973.
+
+</div>
+		<div>Please widen or shorten your browser window</div>
+		<div>Congratulatory Call to NASA Astronaut  |  May 16, 1963</div>
+		<div>click to pause a conversation</div>
+		<div>The President's Phone Calls
+</div>
+		<div>Attorney General | March 2, 1962</div>
+
+	</div>
+
+	<!-- end text content: -->
+
+  </body>
+</html>
+
+<script src="../pleaserotate.js">
+</script>
